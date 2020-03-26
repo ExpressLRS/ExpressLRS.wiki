@@ -1,6 +1,6 @@
 Welcome to the ExpressLRS wiki!
 
-[https://discord.gg/dS6ReFY](Join our Discord.  It is active and the best place to ask questions.)
+[Join our Discord.  It is active and the best place to ask questions.](https://discord.gg/dS6ReFY)
 
 [Downloading and setting up ExpressLRS, VS Code, and PlatformIO](Downloading-and-setting-up-ExpressLRS-VS-Code-and-PlatformIO)
 
