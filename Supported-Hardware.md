@@ -23,6 +23,8 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 * Limited to 10mW power output (sub-optimal, recommend buying the v2 instead)
 * Supports 400000 baud between opentx and the module without mods
 * Need to 3D print a JR module [enclosure](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/STL), mount a pin header, and add a voltage reg to build a complete module:
+
 <img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/img/ttgo_lora_wiring_diagram.png" width="50%"> <img src="https://www.thethingsnetwork.org/forum/uploads/default/original/3X/b/1/b1ce3ae5f8ae7f51a38bb6969a36fc3750f58ce8.jpeg" width="50%">
+
 * Where to buy: https://www.aliexpress.com/item/4000059700341.html
 
