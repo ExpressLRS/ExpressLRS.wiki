@@ -6,5 +6,5 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 ### FrSky R9M (2018 model)
 
-![=250x](https://www.frsky-rc.com/wp-content/uploads/2017/07/R9M1-F.jpg)
+<img src="https://www.frsky-rc.com/wp-content/uploads/2017/07/R9M1-F.jpg" width="40%">
 
