@@ -6,12 +6,14 @@ Once you have set up your [toolchain](https://github.com/AlessandroAU/ExpressLRS
 2. Solder 4x patch wires to these 4 pads:
 **<TODO add image of pads to repo and link here>**
 3. Connect your STLink v2 to the 4 wires as follows:
+
 | STLink | R9M |
 |--------|-----|
 | 3.3V   | +   |
 | Clock  | C   |
 | Data   | D   |
 | GND    | -   |
+
 4. 
 
 ## TTGO LoRa v1 and v2
