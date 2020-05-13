@@ -11,7 +11,7 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 * STLink v2 required for flashing firmware
 * Firmware cannot be flashed back to FrSky after flashing ExpressLRS (one way trip)
 * Supports a number of power levels, up to a max of 2W
-* Only supports 115200 baud between opentx and the module, unless you do an "inverter mode", which is as simple as adding a pullup resistor
+* Only supports 115200 baud between opentx and the module, unless you do an "inverter mod", which is as simple as adding a pullup resistor
 * Works out of the box, with minimal soldering required.
 * Where to buy: local RC groups will be your best bet.
 
