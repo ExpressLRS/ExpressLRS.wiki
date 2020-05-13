@@ -1,6 +1,6 @@
 # Hardware
 
-ExpressLRS can be flashed to a range of different targets for both the transmitter module (TX) and the receiver (RX). This page describes the hardware options, and their differences. See Flashing ExpressLRS for info on how to get ExpressLRS onto these targets.
+ExpressLRS can be flashed to a range of different targets for both the transmitter module (TX) and the receiver (RX). This page describes the hardware options, and their differences. See [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) for info on how to get ExpressLRS onto these targets.
 
 # Supported TX Modules
 
