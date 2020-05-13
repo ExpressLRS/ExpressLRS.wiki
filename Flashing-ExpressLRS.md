@@ -4,7 +4,7 @@ Once you have set up your [toolchain](https://github.com/AlessandroAU/ExpressLRS
 
 1. Remove the top cover, unscrew the antenna SMA, and remove the PCB from the base enclosure
 2. Solder 4x patch wires to these 4 pads:
-**<TODO add image of pads to repo and link here>**
+**TODO add image of pads to repo and link here**
 3. Connect your STLink v2 to the 4 wires as follows:
 
 | STLink | R9M |
