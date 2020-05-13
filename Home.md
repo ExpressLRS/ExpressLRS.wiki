@@ -2,7 +2,7 @@ Welcome to the ExpressLRS wiki!
 
 [Join our Discord.  It is active and the best place to ask questions.](https://discord.gg/dS6ReFY)
 
-[Downloading and setting up ExpressLRS, VS Code, and PlatformIO](Downloading-and-setting-up-ExpressLRS-VS-Code-and-PlatformIO)
+[Downloading and setting up the toolchain (VSCode and PlatformIO)](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO))
 
 [Flashing an r9 Tx and Rx](Flashing-and-r9-Tx-and-Rx)
 
