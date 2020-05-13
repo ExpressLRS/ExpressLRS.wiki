@@ -40,3 +40,35 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 <img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/img/ttgo_lora_wiring_diagram.png" width="50%">
 
 * Where to buy: https://www.ebay.ca/itm/TTGO-LORA32-V2-0-868-915Mhz-ESP32-LoRa-OLED-0-96-Inch-SD-Card-Blue-Display/152833890220?ssPageName=STRK%3AMEBIDX%3AIT&var=452561357921&_trksid=p2057872.m2749.l2649
+
+## Custom made ESP32 PCB + RFM95 or E19
+<img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/img/IMG_20181025_210516.jpg" width="30%">
+
+* Uses the ESP32, and a RFM95 module (for 50mW) or an E19 module (for ~250mW)
+* Requires ordering PCBs from gerbers, a voltage reg, a few passives, some connectors, an ESP32, and an RFM95
+* RFM95 limited to 50mW power output, E19 limited to ~250mW
+* Supports 400000 baud between opentx and the module without mods
+* Needs to be hand built from scratch:
+
+<img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/img/module_inhousing.jpg" width="50%">
+
+# Supported RX Modules
+
+## FrSky R9 Mini, or R9MM
+<img src="https://oscarliang.com/ctt/uploads/2018/10/r9mm-mini-rx-receiver-difference-closeup-silkscreen.jpg" width="80%">
+
+* Uses the STM32F301, and the sx1276
+* STLink v2 required for flashing firmware
+* Firmware cannot be flashed back to FrSky after flashing ExpressLRS (one way trip)
+* Smallest ExpressLRS compatible RX
+* Works out of the box, with minimal soldering required, however the pads for flashing can be difficult to solder to.
+* Where to buy: local RC groups will be your best bet.
+
+## Custom made ESP8266 RX
+<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/Mini_Rx_v0.1/img/front.jpg" width="20%">
+
+* Multiple RX PCB designs [available](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB)
+* Uses the ESP-01F module, and a RFM95 module
+* Requires ordering PCBs from gerbers, a reg IC, a few passives, ESP-01F, and an RFM95
+* Needs to be hand built from scratch
+* For a full BOM, see [BOM](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/PCB/20x20_RX/BOM.xlsx)
