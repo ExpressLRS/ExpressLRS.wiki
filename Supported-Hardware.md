@@ -6,6 +6,7 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 ## FrSky R9M (2018 model)
 <img src="https://www.frsky-rc.com/wp-content/uploads/2017/07/R9M1-F.jpg" width="30%">
+
 * Uses the STM32F301, and the sx1276 with a power amp
 * STLink v2 required for flashing firmware
 * Firmware cannot be flashed back to FrSky after flashing ExpressLRS (one way trip)
@@ -16,6 +17,7 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 ## TTGO LoRa v1
 <img src="https://www.thethingsnetwork.org/forum/uploads/default/original/3X/b/1/b1ce3ae5f8ae7f51a38bb6969a36fc3750f58ce8.jpeg" width="30%">
+
 * Uses the ESP32, and the sx1276
 * No extra hardware required for flashing firmware (except a USB cable)
 * Limited to 10mW power output (sub-optimal, recommend buying the v2 instead)
