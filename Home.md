@@ -1,11 +1,14 @@
 Welcome to the ExpressLRS wiki!
 
+### Discord
 [Join our Discord.  It is active and the best place to ask questions.](https://discord.gg/dS6ReFY)
 
+### Toolchain
 [Downloading and setting up the toolchain (VSCode and PlatformIO)](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO))
 
+### Hardware
 [Supported Hardware](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware)
 
-[Flashing an r9 Tx and Rx](Flashing-and-r9-Tx-and-Rx)
+[Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS)
 
 [Building an Esp based Tx and Rx](Building-an-Esp-based-Tx-and-Rx)
