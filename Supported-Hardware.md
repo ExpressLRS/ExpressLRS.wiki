@@ -71,4 +71,4 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 * Uses the ESP-01F module, and a RFM95 module
 * Requires ordering PCBs from gerbers, a reg IC, a few passives, ESP-01F, and an RFM95
 * Needs to be hand built from scratch
-* For a full BOM, see [BOM](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/PCB/20x20_RX/BOM.xlsx)
+* For a full BOM, see [BOM](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/PCB/20x20_RX_0805_SMD/BOM.xlsx)
