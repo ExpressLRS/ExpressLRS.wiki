@@ -1,7 +1,21 @@
-# Feature Demos:
+## Feature Demos:
 
+Binding demo [incomplete]: https://www.youtube.com/watch?v=gM4ij81_JEQ
+Logging TX serial debug to a websocket: https://www.youtube.com/watch?v=jFou_fsjWbs
 
-# Range tests
+## Range tests
 
+6km flight on 100hz: https://www.youtube.com/watch?v=kN89mINbmQc
+5km on 100hz: https://www.youtube.com/watch?v=PtPKxvaykJM&t=5s
+Testing various packet rates on 5": https://www.youtube.com/watch?v=UmiRitJbL2A
 
-# Other
+## Racing tests
+
+Testing R9M at 200hz on the track: https://www.youtube.com/watch?v=RL9pvI6fkeE
+
+## Hardware
+
+First flight using R9mm RX: https://www.youtube.com/watch?v=SUpA07SlhVY&t=50s
+
+## Other
+
