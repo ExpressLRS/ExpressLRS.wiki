@@ -1,5 +1,6 @@
 ## Feature Demos:
 
+* Setting VTX channels from VRX via ExpressLRS: https://www.youtube.com/watch?v=9FwjIUFY_4k
 * Binding demo [incomplete]: https://www.youtube.com/watch?v=gM4ij81_JEQ
 * Logging TX serial debug to a websocket: https://www.youtube.com/watch?v=jFou_fsjWbs
 
