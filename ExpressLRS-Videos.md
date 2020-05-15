@@ -17,6 +17,7 @@
 ## Hardware
 
 * First flight using R9mm RX: https://www.youtube.com/watch?v=SUpA07SlhVY&t=50s
+* Using an R9MM receiver as a transmitter module: https://www.youtube.com/watch?v=1Q4wTrNDtXk
 
 ## Other
 
