@@ -13,6 +13,9 @@ Welcome to the ExpressLRS wiki!
 
 [Building an Esp based Tx and Rx](Building-an-Esp-based-Tx-and-Rx)
 
+### Binding
+[Binding](Binding)
+
 ### Videos
 A list of our progress videos for various milestones achievements, and range testing can be found here:
 [ExpressLRS Videos](https://github.com/AlessandroAU/ExpressLRS/wiki/ExpressLRS-Videos)
