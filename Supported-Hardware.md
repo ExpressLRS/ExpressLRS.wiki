@@ -64,6 +64,9 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 * Works out of the box, with minimal soldering required, however the pads for flashing can be difficult to solder to.
 * Where to buy: local RC groups will be your best bet.
 
+Example wiring to FC, uses ch3 and ch4 on the r9mm to connect to FC's rx and tx:
+![](https://cdn.discordapp.com/attachments/596350022191415320/716345659871068160/received_2602162796671070.png)
+
 ## Custom made ESP8266 RX
 <img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/Mini_Rx_v0.1/img/front.jpg" width="60%">
 
