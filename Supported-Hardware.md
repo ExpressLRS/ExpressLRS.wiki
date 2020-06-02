@@ -68,10 +68,13 @@ Example wiring to FC, uses ch3 and ch4 on the r9mm to connect to FC's rx and tx:
 ![](https://cdn.discordapp.com/attachments/596350022191415320/716345659871068160/received_2602162796671070.png)
 
 ## Custom made ESP8266 RX
-<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/Mini_Rx_v0.1/img/front.jpg" width="60%">
+<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/Mini_Rx_v0.1/img/front.jpg" width="50%" alt="Mini_Rx_v0.1">
+<img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/PCB/20x20_RX_0805_SMD/img/populated_side_1.jpg" width="30%" alt="20x20_RX_0805_SMD">
 
 * Multiple RX PCB designs [available](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB)
 * Uses the ESP-01F module, and a RFM95 module
 * Requires ordering PCBs from gerbers, a reg IC, a few passives, ESP-01F, and an RFM95
 * Needs to be hand built from scratch
+* The mini has the smallest form factor, lightest weight and lowest cost per pcb
+* The 20x20_RX_0805_SMD is convenient for 20x20 stacks and is easier to build
 * For a full BOM, see [BOM](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/PCB/20x20_RX_0805_SMD/BOM.xlsx)
