@@ -9,6 +9,7 @@
 * 6km flight on 100hz: https://www.youtube.com/watch?v=kN89mINbmQc
 * 5km on 100hz: https://www.youtube.com/watch?v=PtPKxvaykJM&t=5s
 * Testing various packet rates on 5": https://www.youtube.com/watch?v=UmiRitJbL2A
+* Testing RX with no antenna connected at 200Hz (50mW on TX): https://youtu.be/e-kvrZaXBd0
 
 ## Racing tests
 
