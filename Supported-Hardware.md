@@ -11,7 +11,9 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 * STLink v2 required for flashing firmware
 * Firmware cannot be flashed back to FrSky after flashing ExpressLRS (one way trip)
 * Supports a number of power levels, up to a max of 2W
-* Only supports 115200 baud between opentx and the module, unless you do an "inverter mod", which is as simple as adding a pullup resistor
+* Only supports 115200 baud between opentx and the module, [unless you do an "inverter mod", which is as simple as adding a pullup resistor.](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS#inverter-mod-to-enable-400k-baud)
+  * The X9D only does 400k and does not allow lowering the buad rate to 115200. **The inverter mod is mandatory**.
+  * The QX7 can be switched between 400k and 115200 buad rates in the OpenTX hardware menu.  Express will work fine on 115200, but if you use 400k the inverter mod is required.
 * Works out of the box, with minimal soldering required.
 * Where to buy: local RC groups will be your best bet.
 
