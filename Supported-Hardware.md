@@ -13,7 +13,7 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 * Supports a number of power levels, up to a max of 2W
 * Only supports 115200 baud between opentx and the module, [unless you do an "inverter mod", which is as simple as adding a pullup resistor.](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS#inverter-mod-to-enable-400k-baud)
   * The X9D only does 400k and does not allow lowering the buad rate to 115200. **The inverter mod is mandatory**.
-  * The QX7 can be switched between 400k and 115200 buad rates in the OpenTX hardware menu.  Express will work fine on 115200, but if you use 400k the inverter mod is required.
+  * The QX7 can be switched between 400k and 115200 buad rates in the OpenTX hardware menu.  Express will work fine on 115200, but if you use 400k the inverter mod is required on the r9m AND on the [QX7](https://blog.seidel-philipp.de/fixed-inverter-mod-for-tbs-crossfire-and-frsky-qx7/).
 * Works out of the box, with minimal soldering required.
 * Where to buy: local RC groups will be your best bet.
 
