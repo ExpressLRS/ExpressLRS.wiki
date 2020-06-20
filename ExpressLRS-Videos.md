@@ -17,6 +17,7 @@
 
 ## Hardware
 
+* First flight using 2.4Ghz LoRa (SX1280): https://www.youtube.com/watch?v=-AOFZXIuZ6M
 * First flight using R9mm RX: https://www.youtube.com/watch?v=SUpA07SlhVY&t=50s
 * Using an R9MM receiver as a transmitter module: https://www.youtube.com/watch?v=1Q4wTrNDtXk
 
