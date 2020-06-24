@@ -12,3 +12,19 @@ On some transmitters, the baud rate for comms between the opentx and the Express
 The ADC filter is enabled by default in OpenTX, and is known to cause issues with RC Command data. This can result in "jagged" RC command responses in blackbox logs, caused by sequential RC packets that have the same command value (which were "smoothed" by the ADC filter).
 We recommend turning the ADC filter OFF in OpenTX:
 https://www.youtube.com/watch?v=ESr2H_EZ89Q
+
+# Betaflight
+## Serial Setup
+As with any serial based receiver, you need to attach the TX/RX pads to a UART on your flight controller, then enable the corresponding UART as a serial receiver in Betaflight:
+![](https://icantfly.xyz/wp-content/uploads/2019/01/image-58.png)
+
+## Protocol
+Similar to in OpenTX, we use the CRSF protocol to communicate between the ExpressLRS receiver and Betaflight, so on the "Configuration" tab, you need to select "Serial-based receiver" on the "Receiver" panel, and select "CRSF" as the protocol. Telemetry is optional here, as we only send a limited subset of values back to the TX in ExpressLRS.
+![](https://icantfly.xyz/wp-content/uploads/2019/01/image-59.png)
+
+## Modes
+By default, ExpressLRS uses one-bit switches for the AUX channels. This means a three position switch will only send two positions (fully off, or 1000, and fully on, or 2000) to Betaflight on the AUX channels. Set your modes appropriately if you are using one-bit switches, or enable one of the other switch modes in ExpressLRS. There are options that enable 3-pos switches if desired.
+![](https://oscarliang.com/ctt/uploads/2018/09/betaflight-configurator-modes-tab-empty.jpg)
+
+## Blackbox
+Blackbox is extremely useful for evaluating the performance of the RF link for a flight. Set your BB debug mode to RC_SMOOTHING_RATE, which will capture the rate that RC packets are being received by Betaflight from the RX.
