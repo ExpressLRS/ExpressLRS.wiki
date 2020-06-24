@@ -13,6 +13,9 @@ Welcome to the ExpressLRS wiki!
 
 [Building an Esp based Tx and Rx](Building-an-Esp-based-Tx-and-Rx)
 
+### Setup
+[OpenTX and Betaflight Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup)
+
 ### Binding
 [Binding](Binding)
 
