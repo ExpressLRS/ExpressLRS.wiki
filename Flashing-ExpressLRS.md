@@ -1,5 +1,9 @@
 Once you have set up your [toolchain](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO)), you're ready to flash ExpressLRS to some [hardware](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware).
 
+# Flashing R9M and R9MM via FTDI (USB to Serial adapter)
+See [this page](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter) for instructions for flashing ExpressLRS to R9 hardware if you don't have an STLinkv2.
+
+# Flashing R9M and R9MM via STLinkv2
 Before flashing any FrSky r9 hardware you may need to disable 'Read out Protection'.  To do this download the [ST-LINK Utility (STSW-LINK004)](https://www.st.com/en/development-tools/stsw-link004.html) and follow this quick [how to video](https://youtu.be/SEYQ1HpRmk0).
 
 ## FrSky R9M (2018 model)
