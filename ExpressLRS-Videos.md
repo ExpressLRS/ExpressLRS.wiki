@@ -22,4 +22,4 @@
 * Using an R9MM receiver as a transmitter module: https://www.youtube.com/watch?v=1Q4wTrNDtXk
 
 ## Other
-
+* Comparing CRSF and ELRS Link Quality on the same track: https://youtu.be/3yA_3R2F_XI
