@@ -4,10 +4,12 @@ Traditional binding with buttons
 
 # Multi Bind
 
-If you have multiple Tx modules and receiver that you would like all to be bound, before flashing uncomment and change the below `MY_UID` to a random string of 6 number between 0-255.  Now all of your Tx modules and receivers will be bound after flashing.
+Binding is done by entering a unique Binding Phrase in the user_defines.txt file.  After flashing your tx modules and receivers they will automatically be bound.
 
 https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/user_defines.txt
 
-`### Set your UID here. Must be 6 bytes!`
+`### STEP3: ###`
 
-`-DMY_UID=0xBA,0xBE,0xCA,0xFE,0xAC,0xDC`
+`### Set your custom binding phrase here. This unique string is used to pair your ExpressLRS tx and rx. ###`
+
+`-DMY_BINDING_PHRASE="default ExpressLRS binding phrase"`
