@@ -28,3 +28,23 @@ By default, ExpressLRS uses one-bit switches for the AUX channels. This means a 
 
 ## Blackbox
 Blackbox is extremely useful for evaluating the performance of the RF link for a flight. Set your BB debug mode to RC_SMOOTHING_RATE, which will capture the rate that RC packets are being received by Betaflight from the RX.
+
+## Feedforward tweaks
+
+Initial suggestions for tuning FF for the higher packet rates that ExpressLRS uses. Set these in the BF CLI:
+
+racer: 
+
+`set ff_interpolate_sp = ON`
+
+`set ff_boost = 0`
+
+`set ff_smooth_factor = 0`
+
+General freestyle etc:
+
+`set ff_interpolate_sp = ON`
+
+`set ff_boost = 0`
+
+`set ff_smooth_factor = 37`
