@@ -41,10 +41,5 @@ Please replace the target symbol if using 8285 boards.
 
 You have to solder wires connecting `UART1`, `nreset`, and `boot0` pins. 
 
-**WORK IN PROGRESS**
-
-<img src="https://media.discordapp.net/attachments/596350022191415320/735303077036294184/IMG_20200620_0408312.jpg?width=1092&height=1456"  width="250"/>
-
-3.3V (?) can be pulled from the AMS1117's large pin, `x` can be pulled from R21, `y` can be pulled from from R26, and I can't trace the rest.
-
-Flashing can be done using platformio, with the target `x`
+![solder map](https://cdn.discordapp.com/attachments/733424557636976692/736369710240890940/unknown.png)
+![alessandros version](https://media.discordapp.net/attachments/596350022191415320/735303077036294184/IMG_20200620_0408312.jpg)
