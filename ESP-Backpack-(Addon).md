@@ -43,3 +43,9 @@ You have to solder wires connecting `UART1`, `nreset`, and `boot0` pins.
 
 ![solder map](https://cdn.discordapp.com/attachments/733424557636976692/736369710240890940/unknown.png)
 ![alessandros version](https://media.discordapp.net/attachments/596350022191415320/735303077036294184/IMG_20200620_0408312.jpg)
+
+## Connect via WiFi
+
+**WORK IN PROGRESS**
+
+![web frontend](https://cdn.discordapp.com/attachments/733424557636976692/736343201153024091/unknown.png)
