@@ -1,6 +1,4 @@
-# ESP Backpack
-
-Addon for R9M modules to allow
+Addon for **R9M modules** to allow
 
 * Logging to Browser and via Websocket
 * Flashing ESP Backpack (self)
