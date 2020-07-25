@@ -32,7 +32,7 @@ This module needs a more complex circuit to get flashed:
 
 ![](https://image.easyeda.com/histories/61110e5f31b344acaa668114f65cce9a.png)
 
-### PlatformIO
+## PlatformIO
 
 The platformio sub-project is in [`src/ESPbackpack`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/ESPbackpack), please get into there first.
 
