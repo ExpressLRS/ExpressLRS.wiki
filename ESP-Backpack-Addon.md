@@ -9,7 +9,7 @@ This is a convenience feature for development purposes and "power users" - solde
 
 ## Parts
 
-- USB to Serial Dongle (aka FTDI Stick
+- USB to Serial Dongle (aka FTDI Stick)
 - R9M (previously flashed with ExpressLRS) 📡 
 - any ESP 8266/8285 based chip should work, recommended are
   - ESP01F for quick install (internal resistors ease initial flashing, but wire antenna)
