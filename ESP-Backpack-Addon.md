@@ -17,9 +17,7 @@ This is a convenience feature for development purposes and "power users" - solde
 - thin silicone wire, or coated copper solids
 - depending on your soldering skill using flux and leaded solder is recommended
 
-## Flashing
-
-The platformio sub-project is in [`src/ESPbackpack`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/ESPbackpack), please get into there first.
+## Board
 
 ### ESP8285
 
@@ -35,6 +33,8 @@ This module needs a more complex circuit to get flashed:
 ![](https://image.easyeda.com/histories/61110e5f31b344acaa668114f65cce9a.png)
 
 ### PlatformIO
+
+The platformio sub-project is in [`src/ESPbackpack`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/ESPbackpack), please get into there first.
 
 Now, please call
 
