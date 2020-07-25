@@ -46,20 +46,22 @@ or optionally specify the serial adapter to be used
 pio run -e ESP_BACKPACK_ESP8266 -t upload --upload-port /dev/cu.SLAB_USBtoUART
 ```
 
-Please replace the value of parameter `-e` for 8285 boards to `ESP_BACKPACK_ESP8285`
+For 8285 please set the value of parameter `-e` to `ESP_BACKPACK_ESP8285`.
 
 ## Connecting to R9M Module
 
 Let's get together:
 
-* 🔌 Solder wires connecting `RX1`, `TX1`, `NRESET`, and `BOOT0` pins
+* Solder wires connecting `RX1`, `TX1`, `NRESET`, and `BOOT0` pins 🔌 
 * ❗ Removing transistor `J6` is not required in contrary to as shown on the picture
-* 💁 Please note the alternative location to reach `TX1` to keep you from having to solder on the chip's leg
+* Please note the alternative location to reach `TX1` to keep you from having to solder on the chip's leg 💁
 
 ![solder map](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/r9m_backpack_pins.jpg)
 ![alessandros version](https://media.discordapp.net/attachments/596350022191415320/735303077036294184/IMG_20200620_0408312.jpg)
 
 ## Connect via WiFi
+
+Initially, the module will open an accesspoint for you to connect and change the settings to your desire.
 
 **WORK IN PROGRESS**
 
