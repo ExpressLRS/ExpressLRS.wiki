@@ -34,9 +34,9 @@ This module needs a more complex circuit to get flashed:
 
 ![](https://image.easyeda.com/histories/61110e5f31b344acaa668114f65cce9a.png)
 
-### Command
+### PlatformIO
 
-Now, please cal
+Now, please call
 
 ```shell
 pio run -e ESP_BACKPACK_ESP8266 -t upload
@@ -52,11 +52,11 @@ Please replace the value of parameter `-e` for 8285 boards to `ESP_BACKPACK_ESP8
 
 ## Connecting to R9M Module
 
-You have to solder wires connecting `RX1`, `TX1`, `NRESET`, and `BOOT0` pins. 
+Let's get together:
 
-❗ Removing transistor `J6` is not required in contrary to as shown on the picture.
-
-💁 Please note the alternative location to reach `TX1` to keep you from having to solder on the chip's leg.
+* 🔌 Solder wires connecting `RX1`, `TX1`, `NRESET`, and `BOOT0` pins
+* ❗ Removing transistor `J6` is not required in contrary to as shown on the picture
+* 💁 Please note the alternative location to reach `TX1` to keep you from having to solder on the chip's leg
 
 ![solder map](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/r9m_backpack_pins.jpg)
 ![alessandros version](https://media.discordapp.net/attachments/596350022191415320/735303077036294184/IMG_20200620_0408312.jpg)
