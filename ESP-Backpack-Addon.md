@@ -9,13 +9,13 @@ This is a convenience feature for development purposes and "power users" - solde
 
 ## Parts
 
-- USB to Serial Dongle (aka FTDI Stick)
-- R9M (previously flashed with ExpressLRS) 📡 
+- USB to **Serial Dongle** (aka FTDI Stick)
+- **R9M** (previously flashed with ExpressLRS) 📡 
 - any ESP 8266/8285 based chip should work, recommended are
-  - ESP01F for quick install (internal resistors ease initial flashing, but wire antenna)
-  - ESP12F for internal wifi antenna, FCC/CE certififed (but more complex circuit required for initial flashing)
-- very thin wire (AWG30 "kynar"); or enameled wire if you are good with routing
-- depending on your soldering skill using flux and leaded solder is recommended
+  - **ESP01F** for quick install (internal resistors ease initial flashing, but wire antenna)
+  - **ESP12F** for internal wifi antenna, FCC/CE certififed (but more complex circuit required for initial flashing)
+- very _thin_ wire (AWG30 "kynar"); or enameled wire if you are good with routing
+- depending on your **soldering skill** using flux and leaded solder is recommended
 
 ## Board ESP01F
 
