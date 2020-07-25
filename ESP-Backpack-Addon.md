@@ -20,7 +20,7 @@ This is a convenience feature for development purposes and "power users" - solde
 
 ## Flashing
 
-The platformio sub-project is in `src/ESPBackpack`, please change into it first.
+The platformio sub-project is in [`src/ESPbackpack`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/ESPbackpack), please change into it first.
 
 Connect the serial adapter to `3.3V`, `GND`, `TX` and `RX`.
 Additionally, connect `TO0` to `GND` to activate the bootloader and enable flashing.
