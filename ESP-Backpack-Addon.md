@@ -39,7 +39,7 @@ Please replace the target symbol if using 8285 boards.
 
 You have to solder wires connecting `UART1`, `nreset`, and `boot0` pins. 
 
-![solder map](https://cdn.discordapp.com/attachments/733424557636976692/736369710240890940/unknown.png)
+![solder map](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/r9m_backpack_pins.jpg)
 ![alessandros version](https://media.discordapp.net/attachments/596350022191415320/735303077036294184/IMG_20200620_0408312.jpg)
 
 ## Connect via WiFi
