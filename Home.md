@@ -13,7 +13,7 @@ Welcome to the ExpressLRS wiki!
 
 [Building an Esp based Tx and Rx](Building-an-Esp-based-Tx-and-Rx)
 
-[Adding an ESP Backpack](https://github.com/AlessandroAU/ExpressLRS/wiki/Adding-ESPBackpack)
+[Adding an ESP Backpack](https://github.com/AlessandroAU/ExpressLRS/wiki/ESP-Backpack-Addon)
 
 
 ### Setup
