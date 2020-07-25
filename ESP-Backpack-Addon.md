@@ -20,8 +20,18 @@ This is a convenience feature for development purposes and "power users" - solde
 
 The platformio sub-project is in [`src/ESPbackpack`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/ESPbackpack), please get into there first.
 
+### ESP8285
+
 Connect the serial adapter to `3.3V`, `GND`, `TX` and `RX`.
 Additionally, connect `TO0` to `GND` to activate the bootloader and enable flashing.
+
+### ESP8286
+
+This module needs a more complex circuit to get flashed:
+
+![](https://image.easyeda.com/histories/61110e5f31b344acaa668114f65cce9a.png)
+
+### Command
 
 ```shell
 pio run -e ESP_BACKPACK_ESP8266 -t upload
