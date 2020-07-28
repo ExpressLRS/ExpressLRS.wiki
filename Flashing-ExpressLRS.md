@@ -36,6 +36,24 @@ Before flashing any FrSky r9 hardware you may need to disable 'Read out Protecti
 
 <img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/FrSky%20R9M%20(2018%20model)%20resistor%20mod.png" width="100%">
 
+## FrSky R9 Lite
+
+1. Remove cover from module
+
+2. Disconnect the cable from the larger circuit board, but leave the board in the case and leave antenna connected
+
+3. Connect wires to STLink as shown
+
+![](https://github.com/AlessandroAU/ExpressLRS/blob/de61d9f59d5b606ccd5b92ceb5f666d33646c938/img/stlink_connection_r9m_lite.JPG?raw=true)
+
+4. Plug STLink into computer and open ExpressLRS repo in vscode
+
+5. In the platformio toolbar, expand the folder in the tree for "env:R9M_TX_Frsky_R9M_2018_LITE_via_STLINK", and click "Upload"
+
+6. If the upload was successful, you should see the success message in the terminal output as shown here
+
+![](https://github.com/AlessandroAU/ExpressLRS/blob/de61d9f59d5b606ccd5b92ceb5f666d33646c938/img/flash_success_r9m_lite_stlink.PNG)
+
 ## TTGO LoRa v1 and v2
 
 
