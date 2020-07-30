@@ -4,7 +4,7 @@
 
 # Welcome to the `ExpressLRS` wiki!
 
-:hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki#software-installationquick-start-checkered_flag)
+:hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki#software-installationquick-start)
 
 ## Community 🏩 
 
