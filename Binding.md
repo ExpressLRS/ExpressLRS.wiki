@@ -1,11 +1,13 @@
-# COMING SOON
+# Binding
+## COMING SOON
 
 Traditional binding with buttons
 
-# Multi Bind
+## Multi Bind
 
 Binding is done by entering a unique Binding Phrase in the user_defines.txt file.  After flashing your tx modules and receivers they will automatically be bound.
 
+From: 
 https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/user_defines.txt
 
 `### STEP3: ###`
