@@ -6,7 +6,7 @@
 
 :hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki#software-installationquick-start)
 
-## Community 🏩 
+## Community 
 
 You are welcome to join the development community on [Discord](https://discord.gg/dS6ReFY)! :family_man_girl_boy:
 
@@ -34,7 +34,7 @@ You are welcome to join the development community on [Discord](https://discord.g
 | FrSky | RX   | R9mx                   |
 | FrSky | TX   | R9M Lite (__not__ Pro) |
 
-🐰 Please [join the development](https://github.com/AlessandroAU/ExpressLRS/wiki#community-) to extend hardware support.
+🐰 Please [join the development](https://github.com/AlessandroAU/ExpressLRS/wiki#community) to extend hardware support.
 
 ## Software Installation/Quick Start
 
@@ -46,14 +46,14 @@ You are welcome to join the development community on [Discord](https://discord.g
 
 ## Custom Hardware 
 
-### Transmitters :artificial_satellite:
+### Transmitters
 
-- TTGO LoRa V1 & V2
-- [DIY TX](Building-an-Esp-based-Tx)
+- TTGO LoRa Version 1 and 2
+- [DIY TX](Building-an-Esp-based-Tx) :artificial_satellite: 
 
-### Recievers :satellite:
+### Recievers
 
-- [DIY 900MHz Rx](Building-an-Esp-Rx)
+- [DIY 900MHz Rx](Building-an-Esp-Rx) :satellite:
 - DIY 2.4GHz RX
 
 ### Advanced :woman_scientist:
@@ -66,4 +66,4 @@ We have some [videos](https://github.com/AlessandroAU/ExpressLRS/wiki/ExpressLRS
 
 ## Contributing
 
-We would love [you to help](https://github.com/AlessandroAU/ExpressLRS/wiki#community-) join the development fun. Thank you! :purple_heart:
+We would love [you to help](https://github.com/AlessandroAU/ExpressLRS/wiki#community) join the development fun. Thank you! :purple_heart:
