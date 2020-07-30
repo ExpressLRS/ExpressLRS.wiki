@@ -18,7 +18,7 @@ You are welcome to join the development community on [Discord](https://discord.g
 | ----- | ---- | ------------------------------------------------------------ |
 | FrSky | TX   | R9M 2018                                                     |
 | FrSky | TX   | R9M 2019                                                     |
-| TTGO  | TX   | LoRa v1 **Not recommended due to lower than specification power output** (~10mW) |
+| TTGO  | TX   | LoRa v1 (__not recommended__ due to lower than specification power output ~10mW) |
 | TTGO  | TX   | LoRa v2 (50mW)                                               |
 | FrSky | RX   | R9mm                                                         |
 | FrSky | RX   | R9mini                                                       |
