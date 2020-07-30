@@ -46,7 +46,7 @@ Want to talk with developers? - Check out the [Discord](https://discord.gg/dS6Re
 ## Advanced
 
 - [Adding an ESP Backpack](https://github.com/AlessandroAU/ExpressLRS/wiki/ESP-Backpack-Addon)
-- Contribution (TODO)
+- [Contribution](https://github.com/AlessandroAU/ExpressLRS/wiki/Contributing)
 
 
 ## Videos
