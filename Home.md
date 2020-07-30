@@ -1,28 +1,59 @@
 ![Comic Sans](https://cdn.discordapp.com/attachments/596350022191415320/738226291458965524/alessandro.png)
-#Welcome to the ExpressLRS wiki!
+# Welcome to the ExpressLRS wiki!
 
-### Discord
-[Join our Discord.  It is active and the best place to ask questions.](https://discord.gg/dS6ReFY)
+**New to ExpressLRS and want to get started? See the [quick start](Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO)) pages!**
 
-### Toolchain
-[Downloading and setting up the toolchain (VSCode and PlatformIO)](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO))
+Want to talk with developers? - Check out the [Discord](https://discord.gg/dS6ReFY)! (it is active and a great place to ask any of your questions)
 
-### Hardware
-[Supported Hardware](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware)
+## Compatible OTS Hardware
+| Brand | Type | Name |
+| - | - | - |
+| FrSky | TX | R9M 2018 |
+| TTGO | TX | LoRa v1 |
+| TTGO | TX | LoRa v2|
+| FrSky | RX | R9mm |
+| FrSky| Rx | R9 mini |
 
-[Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS)
+[More Info + Requirements](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware)
 
-[Building an Esp based Tx and Rx](Building-an-Esp-based-Tx-and-Rx)
+## Software Installation
+- [Toolchain Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO))
 
-[Adding an ESP Backpack](https://github.com/AlessandroAU/ExpressLRS/wiki/ESP-Backpack-Addon)
+- Installing a Git Client (TODO)
+
+- Cloning and Opening Project (TODO)
+
+- [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS)
+
+- [OpenTX and Betaflight Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup) (TODO .LUA INSTALLATION)
+
+## Hardware 
+
+### Transmitters
+
+- R9M (TODO)
+
+- R9M Lite (TODO)
+
+- TTGO LoRa V1 & V2 (TODO)
+
+- [DIY TX](Building-an-Esp-based-Tx-and-Rx) (TODO -> Split article)
+
+### Recievers
+
+- R9mm/R9 mini (TODO)
+
+- R9mx (TODO)
+
+- [DIY 900MHz Rx](Building-an-Esp-based-Tx-and-Rx) (TODO -> Split article)
+
+- DIY 2.4GHz RX
+
+## Advanced
+
+- [Adding an ESP Backpack](https://github.com/AlessandroAU/ExpressLRS/wiki/ESP-Backpack-Addon)
+- Contribution (TODO)
 
 
-### Setup
-[OpenTX and Betaflight Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup)
-
-### Binding
-[Binding](Binding)
-
-### Videos
-A list of our progress videos for various milestones achievements, and range testing can be found here:
-[ExpressLRS Videos](https://github.com/AlessandroAU/ExpressLRS/wiki/ExpressLRS-Videos)
+## Videos
+A list of our progress videos for various milestones achievements, and range testing can be found [here](https://github.com/AlessandroAU/ExpressLRS/wiki/ExpressLRS-Videos)
