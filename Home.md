@@ -1,4 +1,5 @@
-Welcome to the ExpressLRS wiki!
+![Comic Sans](https://cdn.discordapp.com/attachments/596350022191415320/738226291458965524/alessandro.png)
+#Welcome to the ExpressLRS wiki!
 
 ### Discord
 [Join our Discord.  It is active and the best place to ask questions.](https://discord.gg/dS6ReFY)
