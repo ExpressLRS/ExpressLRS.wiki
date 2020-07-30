@@ -1,1 +1,0 @@
-![Build ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/workflows/Build%20ExpressLRS/badge.svg)
