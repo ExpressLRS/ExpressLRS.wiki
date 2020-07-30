@@ -36,7 +36,7 @@ You are welcome to join the development community on [Discord](https://discord.g
 
 🐰 Please [join the development](https://github.com/AlessandroAU/ExpressLRS/wiki#community-) to extend hardware support.
 
-## Software Installation/Quick Start :checkered_flag:
+## Software Installation/Quick Start
 
 - [Toolchain Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO)) :robot:
 - [Installing a Git Client and Cloning](https://github.com/AlessandroAU/ExpressLRS/wiki/Installing-a-Git-Client) :fork_and_knife:
