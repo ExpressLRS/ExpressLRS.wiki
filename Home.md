@@ -26,25 +26,17 @@ Want to talk with developers? - Check out the [Discord](https://discord.gg/dS6Re
 
 - [OpenTX and Betaflight Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup)
 
-## Hardware 
+## Custom Hardware 
 
 ### Transmitters
 
-- R9M (TODO)
-
-- R9M Lite (TODO)
-
 - TTGO LoRa V1 & V2 (TODO)
 
-- [DIY TX](Building-an-Esp-based-Tx-and-Rx) (TODO -> Split article)
+- [DIY TX](Building-an-Esp-based-Tx) (TODO -> Split article)
 
 ### Recievers
 
-- R9mm/R9 mini (TODO)
-
-- R9mx (TODO)
-
-- [DIY 900MHz Rx](Building-an-Esp-based-Tx-and-Rx) (TODO -> Split article)
+- [DIY 900MHz Rx](Building-an-Esp-Rx) (TODO -> Split article)
 
 - DIY 2.4GHz RX
 
