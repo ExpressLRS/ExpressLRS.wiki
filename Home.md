@@ -52,11 +52,14 @@ You are welcome to join the development community on [Discord](https://discord.g
 - [DIY 900MHz Rx](Building-an-Esp-Rx) (TODO: split article)
 - DIY 2.4GHz RX
 
-## Advanced :woman_scientist:
+### Advanced :woman_scientist:
 
 - [Adding an ESP Backpack](https://github.com/AlessandroAU/ExpressLRS/wiki/ESP-Backpack-Addon) :tent:
-- [Contribution](https://github.com/AlessandroAU/ExpressLRS/wiki/Contributing) Thank you! :purple_heart:
 
 ## Videos
 
 We have some [videos](https://github.com/AlessandroAU/ExpressLRS/wiki/ExpressLRS-Videos) to share showing various milestones achievements and range testing - please have a look! :eye:
+
+## Contributing
+
+We would love [you to help](https://github.com/AlessandroAU/ExpressLRS/wiki/Contributing) join the development fun. Thank you! :purple_heart:
