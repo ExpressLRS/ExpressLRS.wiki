@@ -24,7 +24,7 @@ Want to talk with developers? - Check out the [Discord](https://discord.gg/dS6Re
 
 - [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) **(NEEDS CLEANUP)**
 
-- [OpenTX and Betaflight Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup) (TODO .LUA INSTALLATION)
+- [OpenTX and Betaflight Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup)
 
 ## Hardware 
 
