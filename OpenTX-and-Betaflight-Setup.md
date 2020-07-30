@@ -68,3 +68,5 @@ General freestyle etc:
 The above assume the use of the 'crsfshot' external module sync in OpenTX which isn't generally available yet. If you don't have crsfshot then consider using average_2 or average_3 for ff_interpolate_sp.
 
 ### Congrats! You now can go fly with ExpressLRS! Tell us how it feels in the discord.
+
+[Binding Instructions](https://github.com/AlessandroAU/ExpressLRS/wiki/Binding)
