@@ -1,5 +1,7 @@
 ![Comic Sans](https://cdn.discordapp.com/attachments/596350022191415320/738226291458965524/alessandro.png)
 
+🚯 This wiki is currently a **work in progress**!
+
 # Welcome to the `ExpressLRS` wiki!
 
 :hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki#software-installationquick-start-checkered_flag)
