@@ -40,9 +40,9 @@ You are welcome to join the development community on [Discord](https://discord.g
 
 - [Toolchain Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO)) :robot:
 - [Installing a Git Client and Cloning](https://github.com/AlessandroAU/ExpressLRS/wiki/Installing-a-Git-Client) :fork_and_knife:
-- [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) :camera_flash:
+- [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) 🧑‍✈️ 
 - [Transmitter and Flight Controller Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup) :seat:
-- [Binding](https://github.com/AlessandroAU/ExpressLRS/wiki/Binding) 🛫 :
+- [Binding](https://github.com/AlessandroAU/ExpressLRS/wiki/Binding) 🛫
 
 ## Custom Hardware 
 
