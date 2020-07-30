@@ -32,7 +32,7 @@ You are welcome to join the development community on [Discord](https://discord.g
 | FrSky | RX   | R9mx                   |
 | FrSky | TX   | R9M Lite (__not__ Pro) |
 
-🐰 Please join the development team to extend hardware support.
+🐰 Please [join the development](https://github.com/AlessandroAU/ExpressLRS/wiki#community-) to extend hardware support.
 
 ## Software Installation/Quick Start :checkered_flag:
 
@@ -64,4 +64,4 @@ We have some [videos](https://github.com/AlessandroAU/ExpressLRS/wiki/ExpressLRS
 
 ## Contributing
 
-We would love [you to help](https://github.com/AlessandroAU/ExpressLRS/wiki/Contributing) join the development fun. Thank you! :purple_heart:
+We would love [you to help](https://github.com/AlessandroAU/ExpressLRS/wiki#community-) join the development fun. Thank you! :purple_heart:
