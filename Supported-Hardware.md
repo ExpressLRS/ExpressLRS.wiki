@@ -4,7 +4,7 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 # Supported TX Modules
 
-## FrSky R9M (2018 model)
+## FrSky R9M (2018 & 2019 model)
 <img src="https://www.frsky-rc.com/wp-content/uploads/2017/07/R9M1-F.jpg" width="30%">
 
 * Uses the STM32F301, and the sx1276 with a power amp
@@ -16,6 +16,7 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
   * The QX7 can be switched between 400k and 115200 buad rates in the OpenTX hardware menu.  Express will work fine on 115200, but if you use 400k the inverter mod is required on the r9m AND on the [QX7](https://blog.seidel-philipp.de/fixed-inverter-mod-for-tbs-crossfire-and-frsky-qx7/).
 * Works out of the box, with minimal soldering required.
 * Where to buy: local RC groups will be your best bet.
+* 2019 Version is not "officially" tested but has been used by multiple people with good results.
 
 ## TTGO LoRa v1
 <img src="https://www.thethingsnetwork.org/forum/uploads/default/original/3X/b/1/b1ce3ae5f8ae7f51a38bb6969a36fc3750f58ce8.jpeg" width="30%">
