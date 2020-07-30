@@ -83,4 +83,10 @@ Before flashing any FrSky r9 hardware you may need to disable 'Read out Protecti
 
 3. After connecting Rx (A10) and Tx (A9) to a flight controller and setting up the receiver with the CRSF serial protocol, the `R9MM_R9MINI_RX_STM32F301_BetaflightPassthrough` target may now be used for future uploads through Betaflight.
 
+### Congratulations! You should now have all of your hardware flashed with ExpressLRS!
+
+[Finally, it's time to set it up for your Radio and FC](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup)
+
+**TODO -> ADD INSTRUCTIONS FOR CUSTOM HARDWARE**
+
 
