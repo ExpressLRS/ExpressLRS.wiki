@@ -16,14 +16,13 @@ Want to talk with developers? - Check out the [Discord](https://discord.gg/dS6Re
 
 [More Info + Requirements](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware)
 
-## Software Installation
+## Software Installation/Quick Start
+
 - [Toolchain Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO))
 
-- Installing a Git Client (TODO)
+- [Installing a Git Client and Cloning](https://github.com/AlessandroAU/ExpressLRS/wiki/Installing-a-Git-Client)
 
-- Cloning and Opening Project (TODO)
-
-- [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS)
+- [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) **(NEEDS CLEANUP)**
 
 - [OpenTX and Betaflight Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup) (TODO .LUA INSTALLATION)
 
