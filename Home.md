@@ -9,6 +9,7 @@ Want to talk with developers? - Check out the [Discord](https://discord.gg/dS6Re
 | Brand | Type | Name |
 | - | - | - |
 | FrSky | TX | R9M 2018 |
+| FrSky | TX | R9M 2019 |
 | TTGO | TX | LoRa v1 |
 | TTGO | TX | LoRa v2|
 | FrSky | RX | R9mm |
