@@ -23,7 +23,7 @@ You are welcome to join the development community on [Discord](https://discord.g
 
 :information_desk_person: [More Info + Requirements](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware)
 
-## Work-in-progress Hardware (TODO: check)
+## Work-in-progress Hardware
 
 :warning: Support is preliminary - **not** ready for flight:
 
@@ -46,12 +46,12 @@ You are welcome to join the development community on [Discord](https://discord.g
 
 ### Transmitters :artificial_satellite:
 
-- TTGO LoRa V1 & V2 (TODO: refine)
-- [DIY TX](Building-an-Esp-based-Tx) (TODO: split article)
+- TTGO LoRa V1 & V2
+- [DIY TX](Building-an-Esp-based-Tx)
 
 ### Recievers :satellite:
 
-- [DIY 900MHz Rx](Building-an-Esp-Rx) (TODO: split article)
+- [DIY 900MHz Rx](Building-an-Esp-Rx)
 - DIY 2.4GHz RX
 
 ### Advanced :woman_scientist:
