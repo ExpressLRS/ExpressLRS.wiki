@@ -1,35 +1,51 @@
-# OpenTX
-## CRSF Protocol
+# OpenTX & Betaflight Setup
+
+## OpenTX
+
+### CRSF Protocol
+
 ExpressLRS uses the CRSF serial protocol to communicate between the transmitter and the TX module. To set this up, enter into your model settings, and on the "Model Setup" tab, enable your "External RF" and select "CRSF" as the protocol:
 ![](https://oscarliang.com/ctt/uploads/2018/03/setup-tbs-crossfire-tx-rx-micro-nano-taranis-betaflight-fc-internal-external-rf-mode.jpg)
 ![](https://oscarliang.com/ctt/uploads/2019/12/JUMPER-T16-EXTERNAL-RF-MODE-PROTOCOL-TBS-CROSSFIRE-CRSF.jpg)
 
-## Serial Baud Rate
+### Serial Baud Rate
+
 On some transmitters, the baud rate for comms between the opentx and the ExpressLRS module can be changed. The two rates available are 115200 and 400000. ExpressLRS supports both rates (auto switches to the correct rate on power up), however we have found that on the R9M modules, the inverter IC's that are used are not capable of reliably handling 400k baud. If you're using an R9M, select 115200 baud in OpenTX, or do the resistor mod described on the [Supported Hardware](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware) page.
 
 ## ADC Filter
+
 ![](https://fpvfrenzy.com/wp-content/uploads/2017/11/baud-rate.jpg)
 The ADC filter is enabled by default in OpenTX, and is known to cause issues with RC Command data. This can result in "jagged" RC command responses in blackbox logs, caused by sequential RC packets that have the same command value (which were "smoothed" by the ADC filter).
-We recommend turning the ADC filter OFF in OpenTX:
-https://www.youtube.com/watch?v=ESr2H_EZ89Q
+We recommend turning the ADC filter OFF in [OpenTX](https://www.youtube.com/watch?v=ESr2H_EZ89Q)
 
-# Betaflight
-## Serial Setup
+### LUA Script
+
+Copy the [ExLRS Lua Script](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/lua) onto the radio's SD Card in the Scripts/Telemetry folder. It is then installed on the radio and can be ran for telemetry and packet data.
+
+
+## Betaflight
+
+### Serial Setup
+
 As with any serial based receiver, you need to attach the TX/RX pads to a UART on your flight controller, then enable the corresponding UART as a serial receiver in Betaflight:
+
 ![](https://icantfly.xyz/wp-content/uploads/2019/01/image-58.png)
 
-## Protocol
+### Protocol
+
 Similar to in OpenTX, we use the CRSF protocol to communicate between the ExpressLRS receiver and Betaflight, so on the "Configuration" tab, you need to select "Serial-based receiver" on the "Receiver" panel, and select "CRSF" as the protocol. Telemetry is optional here, as we only send a limited subset of values back to the TX in ExpressLRS.
 ![](https://icantfly.xyz/wp-content/uploads/2019/01/image-59.png)
 
-## Modes
+### Modes
+
 By default, ExpressLRS uses one-bit switches for the AUX channels. This means a three position switch will only send two positions (fully off, or 1000, and fully on, or 2000) to Betaflight on the AUX channels. Set your modes appropriately if you are using one-bit switches, or enable one of the other switch modes in ExpressLRS. There are options that enable 3-pos switches if desired.
 ![](https://oscarliang.com/ctt/uploads/2018/09/betaflight-configurator-modes-tab-empty.jpg)
 
-## Blackbox
+### Blackbox
+
 Blackbox is extremely useful for evaluating the performance of the RF link for a flight. Set your BB debug mode to RC_SMOOTHING_RATE, which will capture the rate that RC packets are being received by Betaflight from the RX.
 
-## Feedforward tweaks
+### Feedforward tweaks
 
 Initial suggestions for tuning FF for the higher packet rates that ExpressLRS uses. Set these in the BF CLI:
 
