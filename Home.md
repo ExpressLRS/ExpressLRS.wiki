@@ -26,6 +26,8 @@ Want to talk with developers? - Check out the [Discord](https://discord.gg/dS6Re
 
 - [OpenTX and Betaflight Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup)
 
+- [Binding](https://github.com/AlessandroAU/ExpressLRS/wiki/Binding)
+
 ## Custom Hardware 
 
 ### Transmitters
