@@ -24,6 +24,12 @@ You should be greeted with a page that looks like this:
 
 3. Select a folder on your computer and press **Clone the Repo!**
 
+## Checking Out Branch
+
+1. In the ExpressLRS tab in GitKraken double click `master-dev` (this is subject to change, check with the [discord](https://discord.gg/dS6ReFY) for the current branch)
+2. It's that easy! You have the branch populated on your computer, ready to be flashed.
+
+
 ### Congrats! You have installed a git client and cloned the ExpressLRS repository to your computer.
 
 [Next Tutorial in the Quick Start Guide](Flashing-ExpressLRS)
