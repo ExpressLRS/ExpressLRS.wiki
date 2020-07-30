@@ -12,7 +12,7 @@ Want to talk with developers? - Check out the [Discord](https://discord.gg/dS6Re
 | TTGO | TX | LoRa v1 |
 | TTGO | TX | LoRa v2|
 | FrSky | RX | R9mm |
-| FrSky| Rx | R9 mini |
+| FrSky| RX | R9 mini |
 
 [More Info + Requirements](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware)
 
