@@ -50,4 +50,4 @@ Want to talk with developers? - Check out the [Discord](https://discord.gg/dS6Re
 
 
 ## Videos
-A list of our progress videos for various milestones achievements, and range testing can be found [here](https://github.com/AlessandroAU/ExpressLRS/wiki/ExpressLRS-Videos)
+[A list of our progress videos for various milestones achievements, and range testing can be found here](https://github.com/AlessandroAU/ExpressLRS/wiki/ExpressLRS-Videos)
