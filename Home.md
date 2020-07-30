@@ -4,6 +4,8 @@
 
 :hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki#software-installationquick-start-checkered_flag)
 
+## Community 🏩 
+
 You are welcome to join the development community on [Discord](https://discord.gg/dS6ReFY)! :family_man_girl_boy:
 
 ## Compatible "off-the-shelve" Hardware
