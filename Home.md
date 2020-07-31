@@ -48,7 +48,7 @@ You are welcome to join the development community on [Discord](https://discord.g
 
 ### Transmitters
 
-- TTGO LoRa Version 1 and 2
+- [TTGO LoRa Version 1 and 2](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#ttgo-lora-v1) 📶 
 - [DIY TX](Building-an-Esp-based-Tx) :artificial_satellite: 
 
 ### Recievers
