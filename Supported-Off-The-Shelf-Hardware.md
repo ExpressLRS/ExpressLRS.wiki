@@ -1,0 +1,95 @@
+# Off-The-Shelf Hardware
+
+ExpressLRS can be flashed to a range of different targets for both the transmitter module (TX) and the receiver (RX). This page describes the hardware options and their differences. See [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) for info on how to get ExpressLRS onto these targets.
+
+## Contents
+- [FrSky R9M](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware#frsky-r9m-2018--2019-model)
+
+- [TTGO LoRa v1](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware#ttgo-lora-v1)
+
+- [TTGO LoRa v2](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware#ttgo-lora-v2)
+
+- [FrSky R9mm and R9 mini](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware#frsky-r9-mini-or-r9mm)
+
+## Supported TX Modules
+
+### FrSky R9M (2018 & 2019 model)
+<img src="https://www.frsky-rc.com/wp-content/uploads/2017/07/R9M1-F.jpg" width="30%">
+
+* Uses the STM32F301, and the sx1276 with a power amp
+
+* STLink v2 required for flashing firmware
+
+* Firmware cannot be flashed back to FrSky after flashing ExpressLRS (one-way trip)
+
+* Supports a number of power levels, up to a max of 2W
+
+* Only supports 115200 baud between OpenTX and the module, [unless you do an "inverter mod", which is as simple as adding a pullup resistor.](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS#inverter-mod-to-enable-400k-baud)
+
+  * The X9D only does 400k and does not allow lowering the baud rate to 115200. **The inverter mod is mandatory**.
+
+  * The QX7 can be switched between 400k and 115200 baud rates in the OpenTX hardware menu.  Express will work fine on 115200, but if you use 400k the inverter mod is required on the r9m AND on the [QX7](https://blog.seidel-philipp.de/fixed-inverter-mod-for-tbs-crossfire-and-frsky-qx7/).
+
+* Works out of the box, with minimal soldering required.
+
+* Where to buy: local RC groups will be your best bet.
+
+* 2019 Version is not "officially" tested but has been used by multiple people with good results.
+
+### TTGO LoRa v1
+<img src="https://www.thethingsnetwork.org/forum/uploads/default/original/3X/b/1/b1ce3ae5f8ae7f51a38bb6969a36fc3750f58ce8.jpeg" width="30%">
+
+* Uses the ESP32, and a TTGO 915mhz module
+
+* No extra hardware required for flashing firmware (except a USB cable)
+
+* Limited to 10mW power output (sub-optimal, recommend buying the v2 instead)
+
+* Supports 400000 baud between OpenTX and the module without mods
+
+* Need to 3D print a JR module [enclosure](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/STL), mount a pin header, and add a voltage reg to build a complete module:
+
+<img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/img/ttgo_lora_wiring_diagram.png" width="50%"> <img src="https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/img/TTGO_BOARD_2.png?raw=true" width="50%">
+
+* Where to buy: https://www.aliexpress.com/item/4000059700341.html
+
+### TTGO LoRa v2
+<img src="https://i.ebayimg.com/images/g/Vu4AAOSwBp9aVGUR/s-l1600.jpg" width="30%">
+
+* Uses the ESP32, and a TTGO 915mhz module
+
+* No extra hardware required for flashing firmware (except a USB cable)
+
+* Limited to 50mW power output
+
+* Supports 400000 baud between OpenTX and the module without mods
+
+* Need to 3D print a JR module enclosure, mount a pin header, and add a voltage reg to build a complete module:
+
+<img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/img/ttgo_lora_wiring_diagram.png" width="50%">
+
+* Where to buy: https://www.ebay.ca/itm/TTGO-LORA32-V2-0-868-915Mhz-ESP32-LoRa-OLED-0-96-Inch-SD-Card-Blue-Display/152833890220?ssPageName=STRK%3AMEBIDX%3AIT&var=452561357921&_trksid=p2057872.m2749.l2649
+
+## Supported RX Modules
+
+### FrSky R9 Mini, or R9MM
+<img src="https://oscarliang.com/ctt/uploads/2018/10/r9mm-mini-rx-receiver-difference-closeup-silkscreen.jpg" width="80%">
+
+* Uses the STM32F301, and the sx1276
+
+* STLink v2 required for flashing firmware
+
+* Firmware cannot be flashed back to FrSky after flashing ExpressLRS (one-way trip)
+
+* Smallest ExpressLRS compatible RX
+
+* Works out of the box, with minimal soldering required, however, the pads for flashing can be difficult to solder to.
+
+* Where to buy: local RC groups will be your best bet.
+
+Example wiring to FC uses ch3 and ch4 on the r9mm to connect to FC's RX and TX:
+![](https://cdn.discordapp.com/attachments/596350022191415320/716345659871068160/received_2602162796671070.png)
+
+## Transmitters (that require hardware modification)
+
+
