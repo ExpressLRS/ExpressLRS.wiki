@@ -41,6 +41,10 @@ Similar to in OpenTX, we use the CRSF protocol to communicate between the Expres
 By default, ExpressLRS uses one-bit switches for the AUX channels. This means a three position switch will only send two positions (fully off, or 1000, and fully on, or 2000) to Betaflight on the AUX channels. Set your modes appropriately if you are using one-bit switches, or enable one of the other switch modes in ExpressLRS. There are options that enable 3-pos switches if desired.
 ![](https://oscarliang.com/ctt/uploads/2018/09/betaflight-configurator-modes-tab-empty.jpg)
 
+### RSSI and Link Quality
+
+To get RSSI and Link Quality displayed in the OSD, set RSSI Channel to "Disabled" in the Receiver tab of Betaflight Configurator. On the OSD menu, use the "Link Quality" and "RSSI **dBm value**" elements.
+
 ### Blackbox
 
 Blackbox is extremely useful for evaluating the performance of the RF link for a flight. Set your BB debug mode to RC_SMOOTHING_RATE, which will capture the rate that RC packets are being received by Betaflight from the RX.
