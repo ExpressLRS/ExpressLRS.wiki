@@ -23,7 +23,7 @@ You are welcome to join the development community on [Discord](https://discord.g
 | FrSky | RX   | R9mm                                                         |
 | FrSky | RX   | R9mini                                                       |
 
-:information_desk_person: Please check our wiki page on [hardware support](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware)!
+:information_desk_person: Please check our wiki page on [hardware support](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware)!
 
 ## Work-In-Progress Hardware
 
