@@ -53,7 +53,7 @@ You are welcome to join the development community on [Discord](https://discord.g
 
 ### Recievers
 
-- [DIY Rx](Building-an-Esp-Rx) :satellite:
+- [DIY RX](Building-an-Esp-Rx) :satellite:
 
 ### Advanced
 
