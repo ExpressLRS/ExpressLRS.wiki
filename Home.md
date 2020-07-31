@@ -10,7 +10,7 @@
 
 You are welcome to join the development community on [Discord](https://discord.gg/dS6ReFY)! :family_man_girl_boy:
 
-## Compatible "off-the-shelve" Hardware
+## Compatible "Off-The-Shelf" Hardware
 
 ℹ️ Development is ongoing but we are ready to support:
 
@@ -25,7 +25,7 @@ You are welcome to join the development community on [Discord](https://discord.g
 
 :information_desk_person: Please check our wiki page on [hardware support](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware)!
 
-## Work-in-progress Hardware
+## Work-In-Progress Hardware
 
 :warning: Support is preliminary - **not** ready for flight:
 
@@ -34,7 +34,7 @@ You are welcome to join the development community on [Discord](https://discord.g
 | FrSky | RX   | R9mx                   |
 | FrSky | TX   | R9M Lite (__not__ Pro) |
 
-🐰 Please [join the development](https://github.com/AlessandroAU/ExpressLRS/wiki#community) to extend hardware support.
+🐰 Please [join the discord](https://github.com/AlessandroAU/ExpressLRS/wiki#community) to extend hardware support.
 
 ## Software Installation/Quick Start
 
