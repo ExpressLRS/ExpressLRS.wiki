@@ -1,6 +1,5 @@
 # Custom ESP 900 MHz RX
 
-## Features
 * Uses the ESP-01F for WiFi, and an RFM95 (915/868MHz)
 
 * Requires ordering PCBs from Gerber files, a reg IC, a few passives, ESP-01F, and an RFM95
@@ -12,3 +11,5 @@
   * [20x20_RX_0805_SMD](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/20x20_RX_0805_SMD): Convenient for 20x20 stacks and is easier to build due to bigger SMDs. PCB antenna for Wifi and u.fl connector for main.
 
   * [Mini_RX](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/Mini_Rx_v0.1): has the smallest form factor, lightest weight and lowest cost per PCB
+
+* If you need help soldering, check out [this video](https://www.youtube.com/watch?v=fqHleZjTaH8)
