@@ -11,7 +11,7 @@ Please
 
 1. 🔽 **Download** a copy of [vscode](https://code.visualstudio.com/) for your computer 
 2. 📂 **Open** vscode, and click on the "__Extensions__" icon in the toolbar on the right (see [Managing Extensions](https://code.visualstudio.com/docs/editor/extension-gallery) 📘)
-3. 🔎 In the search box, enter "platformio", and **install** the **extension** (see [the `pio install` documentation](https://platformio.org/install/ide?install=vscode) 📚)
+3. 🔎 In the search box, enter `platformio`, and **install** the **extension** (see [the `pio install` documentation](https://platformio.org/install/ide?install=vscode) 📚)
 
 ## ✅ Done, toolchain installed! 
 
