@@ -61,7 +61,7 @@ You are welcome to join the development community on [Discord](https://discord.g
 
 ## Videos
 
-We have some [videos](https://github.com/AlessandroAU/ExpressLRS/wiki/ExpressLRS-Videos) to share showing various milestones achievements and range testing - please have a look! :eye:
+We have some [📼 to share](https://github.com/AlessandroAU/ExpressLRS/wiki/ExpressLRS-Videos) showing various milestones achievements and range testing - [please have a look](https://github.com/AlessandroAU/ExpressLRS/wiki/ExpressLRS-Videos)! :eye:
 
 ## Contributing
 
