@@ -4,7 +4,7 @@
 
 # Welcome to the `ExpressLRS` wiki!
 
-:hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki#software-installationquick-start)
+:hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO))
 
 ## Community 
 
