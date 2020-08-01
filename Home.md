@@ -4,8 +4,7 @@
 
 # Welcome to the `ExpressLRS` wiki!
 
-:hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO))
-
+:hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-Setup)
 ## Community 
 
 You are welcome to 
@@ -41,7 +40,7 @@ You are welcome to
 
 ## Software Installation/Quick Start
 
-1. [Toolchain Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO)) :robot:
+1. [Toolchain Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-Setup) :robot:
 2. [Installing a Git Client and Cloning](https://github.com/AlessandroAU/ExpressLRS/wiki/Installing-a-Git-Client) :fork_and_knife:
 3. [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) 🧑‍✈️ 
 4. [Transmitter and Flight Controller Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup) :seat:
