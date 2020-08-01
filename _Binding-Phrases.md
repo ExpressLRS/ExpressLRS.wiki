@@ -1,6 +1,8 @@
 A collection of binding phrases used by members of teh community:
 
-| Callsign | Class                 | Phrase                                                         |
+| Callsign | Caste/Class/Clan      | Phrase                                                         |
 | -------- | --------------------- | -------------------------------------------------------------- |
 | Jitter   | Vintage Typewriter    | "please mike remove the ban"                                   |
 | Boi      | Electronic Typewriter | "broke an antenna bc my other antenna thing was too short"     |
+| Bartwell | Marketing Shill       | "tune first fly later"                                         |
+| uavteq   | Slider Slinger        | "DATA BRUH"                                                    |
