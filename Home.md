@@ -65,4 +65,4 @@ We have some [📼 to share](https://github.com/AlessandroAU/ExpressLRS/wiki/Exp
 
 ## Contributing
 
-We would love [you to help](https://github.com/AlessandroAU/ExpressLRS/wiki#community) join the development fun. Thank you! :purple_heart:
+We would love [**you** to help](https://github.com/AlessandroAU/ExpressLRS/wiki#community) join the development fun. Thank you! :purple_heart:
