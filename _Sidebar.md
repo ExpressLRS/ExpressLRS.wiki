@@ -12,4 +12,4 @@
 - **[Videos](ExpressLRS-Videos)**
 -----------
 - [Discord](http://discord.gg/dS6ReFY)
-- [RCGroups]((https://www.rcgroups.com/forums/showthread.php?3437865-ExpressLRS-DIY-LoRa-based-race-optimized-RC-link-system))
+- [RCGroups](https://www.rcgroups.com/forums/showthread.php?3437865-ExpressLRS-DIY-LoRa-based-race-optimized-RC-link-system)
