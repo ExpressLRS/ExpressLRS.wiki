@@ -41,11 +41,11 @@ You are welcome to
 
 ## Software Installation/Quick Start
 
-- [Toolchain Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO)) :robot:
-- [Installing a Git Client and Cloning](https://github.com/AlessandroAU/ExpressLRS/wiki/Installing-a-Git-Client) :fork_and_knife:
-- [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) 🧑‍✈️ 
-- [Transmitter and Flight Controller Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup) :seat:
-- [Binding](https://github.com/AlessandroAU/ExpressLRS/wiki/Binding) [🛫](https://github.com/AlessandroAU/ExpressLRS/wiki/_Binding-Phrases)
+1. [Toolchain Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO)) :robot:
+2. [Installing a Git Client and Cloning](https://github.com/AlessandroAU/ExpressLRS/wiki/Installing-a-Git-Client) :fork_and_knife:
+3. [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) 🧑‍✈️ 
+4. [Transmitter and Flight Controller Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup) :seat:
+5. [Binding](https://github.com/AlessandroAU/ExpressLRS/wiki/Binding) [🛫](https://github.com/AlessandroAU/ExpressLRS/wiki/_Binding-Phrases)
 
 ## Custom Hardware 
 
