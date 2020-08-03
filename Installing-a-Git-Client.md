@@ -20,7 +20,7 @@ You should be greeted with a page that looks like this:
 
 1. Click **Clone a Repo**
 
-2. Using the **Clone with URL** tab enter `github.com/AlessandroAU/ExpressLRS`
+2. Using the **Clone with URL** tab enter `https://github.com/AlessandroAU/ExpressLRS.git`
 
 3. Select a folder on your computer and press **Clone the Repo!**
 
