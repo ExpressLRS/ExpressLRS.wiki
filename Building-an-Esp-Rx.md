@@ -1,3 +1,13 @@
+# Custom ESP 2.4 GHz RX
+
+<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/20x20_RX_SX1280/img/1280_top.png" width="30%" alt="2.4 GHz 20x20">
+
+[20x20 footprint and uses 0805 size SMD components. SMD components have been positioned on the PCB in a soldering iron friendly way.](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/20x20_RX_SX1280)
+
+<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/Nano_RX_SX1280_SMD/img/front.jpg" width="30%" alt="2.4 GHz Nano">
+
+[The ExLRS Nano Rx is 18mm*11mm and uses the same pinout as the CRSF Nano. This allows for direct mounting to compatible flight controllers.  This PCB uses 0402 SMD components and will require a hot air rework station, plus a microscope to make life easier.](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/Nano_RX_SX1280_SMD)
+
 # Custom ESP 900 MHz RX
 
 <img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/Mini_Rx_v0.1/img/front.jpg" width="30%" alt="Mini_Rx_v0.1">
