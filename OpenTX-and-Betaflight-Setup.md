@@ -52,6 +52,7 @@ Blackbox is extremely useful for evaluating the performance of the RF link for a
 ### Feedforward tweaks
 
 Initial suggestions for tuning FF for the higher packet rates that ExpressLRS uses. Set these in the BF CLI:
+These values need validation so try at your own risk unless you know what you're doing
 
 racer: 
 
