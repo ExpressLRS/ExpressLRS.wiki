@@ -24,6 +24,6 @@ You should be greeted with a page that looks like this:
 3. 📂 Select a folder on your computer and press **Clone the Repo!**
 4. ⏬ In the "ExpressLRS" tab in GitKraken double click the default branch `master-dev`
 
-### ✅ Congrats! You have installed a git client and cloned the ExpressLRS repository to your computer.
+## ✅ Congrats! You have installed a git client and cloned the ExpressLRS repository to your computer.
 
 🤜 [Next Up: Flashing-ExpressLRS](Flashing-ExpressLRS)
