@@ -1,7 +1,7 @@
 # Git Client Installation
 
 * 👩‍🏫 For users new to Git(Hub) we recommend installing a Git GUI. On this page, we will go through the steps of installing GitKraken - easy!
-* 👩‍💻 `TLDR` `git clone https://github.com/AlessandroAU/ExpressLRS.git -b master-dev ` and [skip ahead](Flashing-ExpressLRS)
+* 👩‍💻 `TLDR` `git clone https://github.com/AlessandroAU/ExpressLRS.git -b master-dev` and [skip ahead](Flashing-ExpressLRS)
 
 ## Downloading
 
