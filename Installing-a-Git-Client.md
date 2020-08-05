@@ -26,4 +26,4 @@ You should be greeted with a page that looks like this:
 
 ### ✅ Congrats! You have installed a git client and cloned the ExpressLRS repository to your computer.
 
-🤜 [Next Tutorial in the Quick Start Guide](Flashing-ExpressLRS)
+🤜 [Next Up: Flashing-ExpressLRS](Flashing-ExpressLRS)
