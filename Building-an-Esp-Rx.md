@@ -29,8 +29,6 @@
 
   * [20x20 RX 0805](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/20x20_RX_0805_SMD): Convenient for 20x20 stacks and is easier to build due to bigger SMDs. PCB antenna for Wifi and u.fl connector for main.
 
-  * [20x20 RX SX1280](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/20x20_RX_SX1280): Convenient for 20x20 stacks and is easier to build due to bigger SMDs. Only finalized 2.4GHz ELRS RX currently available.
-
   * [Mini RX](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/Mini_Rx_v0.1): has the smallest form factor, lightest weight and lowest cost per PCB
 
 * If you need help soldering, check out [this video](https://www.youtube.com/watch?v=fqHleZjTaH8)
