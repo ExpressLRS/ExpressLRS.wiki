@@ -15,4 +15,4 @@ Please
 
 ## ✅ Done, toolchain installed! 
 
-🤜 [Next Up: Installing a Git Client](https://github.com/AlessandroAU/ExpressLRS/wiki/Installing-a-Git-Client)
+🤜 [Next Up: Installing a Git Client](Installing-a-Git-Client)
