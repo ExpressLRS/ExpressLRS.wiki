@@ -16,15 +16,14 @@ You are welcome to
 
 ℹ️ Development is ongoing but we are ready to support:
 
-| Brand | Type | Name                                                         |
-| ----- | ---- | ------------------------------------------------------------ |
-| FrSky | TX   | R9M 2018                                                     |
-| FrSky | TX   | R9M 2019                                                     |
-| FrSky | TX   | R9M Lite (__not__ Pro)                                       |
-| TTGO  | TX   | LoRa v1 (__not recommended__ due to lower than specification power output ~10mW) |
-| TTGO  | TX   | LoRa v2 (50mW)                                               |
-| FrSky | RX   | R9mm                                                         |
-| FrSky | RX   | R9mini                                                       |
+| Brand | Type | Name      | Notes |
+| ----- | ---- | --------- | ----- |
+| FrSky | TX   | R9M       | 2018 and 2019 versions, up to 1W ⚠️ |
+| FrSky | TX   | R9M Lite  | output power in accordance to chip specification 50mW |
+| TTGO  | TX   | LoRa v1   | __not__ recommended due to lower than specification power output ~10mW |
+| TTGO  | TX   | LoRa v2   | power output 50mW |
+| FrSky | RX   | R9mm      |       |
+| FrSky | RX   | R9mini    |       |
 
 :information_desk_person: Please check our wiki page on [hardware support](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware)!
 
