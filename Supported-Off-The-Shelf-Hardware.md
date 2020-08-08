@@ -30,6 +30,8 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
   * The QX7 can be switched between 400k and 115200 baud rates in the OpenTX hardware menu.  Express will work fine on 115200, but if you use 400k the inverter mod is required on the r9m AND on the [QX7](https://blog.seidel-philipp.de/fixed-inverter-mod-for-tbs-crossfire-and-frsky-qx7/).
 
+  * The 2019 R9M **does not** need the inverter mod to function at 400k baud
+
 * Works out of the box, with minimal soldering required.
 
 * Where to buy: local RC groups will be your best bet.
