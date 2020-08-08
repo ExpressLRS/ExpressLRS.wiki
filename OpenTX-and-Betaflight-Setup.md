@@ -56,15 +56,15 @@ These values need validation so try at your own risk unless you know what you're
 
 racer: 
 
-```set ff_interpolate_sp = ON
+`set ff_interpolate_sp = ON
 set ff_boost = 0
-set ff_smooth_factor = 0```
+set ff_smooth_factor = 0`
 
 General freestyle etc:
 
-```set ff_interpolate_sp = ON
+set ff_interpolate_sp = ON
 set ff_boost = 0
-set ff_smooth_factor = 37```
+set ff_smooth_factor = 37
 
 The above assume the use of the 'crsfshot' external module sync in OpenTX which isn't generally available yet. If you don't have crsfshot then consider using average_2 or average_3 for ff_interpolate_sp.
 
