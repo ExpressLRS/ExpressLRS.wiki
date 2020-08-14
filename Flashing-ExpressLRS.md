@@ -26,6 +26,7 @@ Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Su
 
 <details><summary>Click to reveal!</summary>
 
+
 Before flashing please disable 'Readout Protection'.  To do this download the [ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) and follow this quick [how to video](https://youtu.be/SEYQ1HpRmk0).
    
 1. Remove the top cover, unscrew the antenna SMA, remove the PCB from the base enclosure.
@@ -69,6 +70,7 @@ Before flashing please disable 'Readout Protection'.  To do this download the [S
 
 <details><summary> Click to Open! </summary>
 
+
 Before flashing, disable 'Readout Protection'.  To do this download the [ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) and follow this quick [how to video](https://youtu.be/SEYQ1HpRmk0).
 
 1. Remove the cover from module
@@ -92,6 +94,7 @@ Before flashing, disable 'Readout Protection'.  To do this download the [ST-LINK
 ## Target: FrSky R9 Mini, or R9MM
 
 <details><summary> Click to Open! </summary>
+
 
 Follow [THIS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter) if you don't have an STLinkv2
 
