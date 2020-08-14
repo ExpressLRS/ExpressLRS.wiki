@@ -6,7 +6,7 @@
 - [Flashing ExpressLRS](Flashing-ExpressLRS)
 - [OpenTX and Betaflight Setup](OpenTX-and-Betaflight-Setup)
 - [Binding](Binding)
-# Other Software Guides
+# Other Software 
 - [FTDI Flashing](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter)
 - [Betaflight Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough)
 # Custom Hardware
