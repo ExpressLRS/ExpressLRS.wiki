@@ -26,4 +26,4 @@ You should be greeted with a page that looks like this:
 
 ## ✅ Congrats! You have the code ready.
 
-🤜 [Next Up: Flashing-ExpressLRS](Flashing-ExpressLRS)
+🤜 [Next Up: Flashing ExpressLRS](Flashing-ExpressLRS)
