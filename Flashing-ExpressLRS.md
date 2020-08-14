@@ -1,26 +1,34 @@
-# How to Flash ExpressLRS
+# How to Flash ExpressLRS?
 
-Once you have set up your [toolchain](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO)) and installed a [git client](https://github.com/AlessandroAU/ExpressLRS/wiki/Installing-a-Git-Client) you're ready to flash ExpressLRS to some [hardware](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware).
+Once you had the time of your life by
 
-## Building Targets using PIO
+ * 🧰 setting up the [toolchain](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO)) and
+ * :octocat: installing a [git client](https://github.com/AlessandroAU/ExpressLRS/wiki/Installing-a-Git-Client)
 
-1. When you first launch vscode, you should see the platformio home page in a tab. Select the "Open Project" button, and navigate to the ExpressLRS repo directory, then into the src folder (i.e. `/ExpressLRS/src/`), then press the Open button.
+you are **ready** to ⚡ ExpressLRS to supporterd [hardware](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware).
 
-2. Edit the file `/ExpressLRS/src/user_defines.txt` to define user-specific variables.
+## By Building Targets using PlatformIO!
 
-3. In the toolbar on the left, click the **PlatformIO** icon, which will show the list of tasks.
+1. 📂 When you first launch `Virtual Studio Code`, you should see the `PlatformIO Home Page` in a tab.
+Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Subverse into the `src` folder (i.e. `./ExpressLRS/src/`). Finally press the `Open` button.
 
-4. Under **PROJECT TASKS**, click the **Build** row. This will run the build (compile) for all supported targets.
+2. ✏️ Edit the file [`./src/user_defines.txt`](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/user_defines.txt) to define user-specific variables. 😈 Please make sure you did edit the file according to __your__ setup!
 
-5. After a few minutes, you should see the passing build results in the terminal panel.
+3. 📊 In the toolbar on the left, click the **PlatformIO** icon, which will show the list of tasks. Now, select `PROJECT TASKS` followed by a click on the `Build` row. This will run the build (compilation) for all supported targets. Alternatively, you can build single targets on your selection. After a few minutes or hours depending on the jank-level of your 🖥️ you should see the passing build results in the `Terminal` Panel.
 
-## FrSky R9M
+4. 🙃 If something went wrong - please check the `Terminal`, too. It will contain at least a hint on what the issue is. Please ask the [community](https://github.com/AlessandroAU/ExpressLRS/wiki#community) for further 🧑‍🔧!
 
-<details><summary>Click to Open!</summary>
+## Void of Warranty 
 
-Before flashing, disable 'Readout Protection'.  To do this download the [ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) and follow this quick [how to video](https://youtu.be/SEYQ1HpRmk0).
+👾👾👾 You are __loosing any warranty__ in regards to the vendor of the product you are messing with. We will try to help you out if something goes bad but this is **AT YOUR OWN RISK** Do not worry though, this is the way. ⭐ 
+
+## Target: FrSky R9M
+
+<details><summary>Click to reveal!</summary>
+
+Before flashing please disable 'Readout Protection'.  To do this download the [ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) and follow this quick [how to video](https://youtu.be/SEYQ1HpRmk0).
    
-1. Remove the top cover, unscrew the antenna SMA, and remove the PCB from the base enclosure
+1. Remove the top cover, unscrew the antenna SMA, remove the PCB from the base enclosure.
 
 2. Solder patch wires to these 4 pads:
 
@@ -57,7 +65,7 @@ Before flashing, disable 'Readout Protection'.  To do this download the [ST-LINK
 
 </details>
 
-## FrSky R9 Lite
+## Target: FrSky R9 Lite
 
 <details><summary> Click to Open! </summary>
 
@@ -81,7 +89,7 @@ Before flashing, disable 'Readout Protection'.  To do this download the [ST-LINK
 
 </details>
 
-## FrSky R9 Mini, or R9MM
+## Target: FrSky R9 Mini, or R9MM
 
 <details><summary> Click to Open! </summary>
 
@@ -99,6 +107,6 @@ Before flashing, disable 'Readout Protection'.  To do this download the [ST-LINK
 
 </details>
 
-### Congratulations! You should now have all of your hardware flashed with ExpressLRS!
+## ✅ Congratulations! You are getting close!
 
-[Finally, it's time to set it up for your Radio and FC](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup)
+🤜 [Next Up: Setup Radio and FC](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup)
