@@ -8,9 +8,9 @@ Once you have set up your [toolchain](https://github.com/AlessandroAU/ExpressLRS
 
 2. Edit the file `/ExpressLRS/src/user_defines.txt` to define user-specific variables.
 
-3. In the toolbar on the left, click the "PlatformIO" icon, which will show the list of tasks.
+3. In the toolbar on the left, click the **PlatformIO** icon, which will show the list of tasks.
 
-4. Under "PROJECT TASKS", click the "Build" row. This will run the build (compile) for all supported targets.
+4. Under **PROJECT TASKS**, click the **Build** row. This will run the build (compile) for all supported targets.
 
 5. After a few minutes, you should see the passing build results in the terminal panel.
 
