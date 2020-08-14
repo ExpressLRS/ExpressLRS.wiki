@@ -95,7 +95,7 @@ Before flashing, disable 'Readout Protection'.  To do this download the [ST-LINK
 
 2. Select the `env:FrSky_RX_R9MM_R9MINI_via_STLINK` target and `Upload`.
 
-3. After connecting RX (A10) and TX (A9) to a flight controller and setting up the receiver with the CRSF serial protocol, the `env:FrSky` target may now be used for future uploads through [Betaflight](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough).
+3. After connecting RX (A10) and TX (A9) to a flight controller and setting up the receiver with the CRSF serial protocol, the `env:FrSky` target may now be used for future uploads through [Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough).
 
 </details>
 
