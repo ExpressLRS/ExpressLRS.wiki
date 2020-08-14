@@ -9,7 +9,7 @@ you are **ready** to ⚡ ExpressLRS to supporterd [hardware](https://github.com/
 
 ## By Building Targets using PlatformIO!
 
-1. 📂 When you first launch `Virtual Studio Code`, you should see the `PlatformIO Home Page` in a tab.
+1. 📂 When you first launch `Visual Studio Code`, you should see the `PlatformIO Home Page` in a tab.
 Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Subverse into the `src` folder (i.e. `./ExpressLRS/src/`). Finally press the `Open` button.
 
 2. ✏️ Edit the file [`./src/user_defines.txt`](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/user_defines.txt) to define user-specific variables. 😈 Please make sure you did edit the file according to __your__ setup!
