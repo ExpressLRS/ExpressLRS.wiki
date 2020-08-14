@@ -18,7 +18,7 @@ You are welcome to
 
 | Brand | Type | Name      | Notes |
 | ----- | ---- | --------- | ----- |
-| FrSky | TX   | R9M       | 2018 and 2019 versions, up to 1W ⚠️ |
+| FrSky | TX   | R9M       | 2018 and 2019 versions, up to 2W ⚠️ |
 | FrSky | TX   | R9M Lite  | output power in accordance to chip specification 50mW |
 | TTGO  | TX   | LoRa v1   | __not__ recommended due to lower than specification power output ~10mW |
 | TTGO  | TX   | LoRa v2   | power output 50mW |
