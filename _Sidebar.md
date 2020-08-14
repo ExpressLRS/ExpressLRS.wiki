@@ -9,7 +9,8 @@
 # Other Software 
 - [FTDI Flashing](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter)
 - [Betaflight Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough)
-# Custom Hardware
+# Hardware
+- [Supported HW](Supported-Off-The-Shelf-Hardware)
 - [TTGO LoRa](Supported-Off-The-Shelf-Hardware#ttgo-lora-v1)
 - [DIY TX](Building-an-Esp-based-Tx)
 - [DIY RX](Building-an-Esp-Rx)
