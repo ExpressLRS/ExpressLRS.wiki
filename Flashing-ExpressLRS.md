@@ -20,7 +20,7 @@ Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Su
 
 ## Void of Warranty 
 
-👾👾👾 You are __loosing any warranty__ in regards to the vendor of the product you are messing with. We will try to help you out if something goes bad but this is **AT YOUR OWN RISK** Do not worry though, this is the way. ⭐ 
+👾👾👾 You are __loosing any warranty__ in regards to the vendor of the product you are messing with. We will try to help you out if something goes bad but this is **AT YOUR OWN RISK**! Do not worry though, this is the way. ⭐ 
 
 ## Target: FrSky R9M
 
