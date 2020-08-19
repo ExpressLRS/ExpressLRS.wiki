@@ -27,6 +27,8 @@ Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Na
 <details><summary>Click to reveal!</summary>
 
 
+If you're the type of person that prefers a youtube video rather than written instructions, please see: https://www.youtube.com/watch?v=OyChwqE3Q0I otherwise, follow the instructions below.
+
 Before flashing please disable 'Readout Protection'.  To do this download the [ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) and follow this quick [how to video](https://youtu.be/SEYQ1HpRmk0).
    
 1. Remove the top cover, unscrew the antenna SMA, remove the PCB from the base enclosure.
