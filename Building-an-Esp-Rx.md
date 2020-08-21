@@ -4,7 +4,7 @@ Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
 
 - 📶 [Custom ESP 2.4 GHz RX](#custom-esp-24-ghz-rx)
 - 📡 [Custom ESP 900 MHz RX](#custom-esp-900-mhz-rx)
-- ⚡ [Flashing ESP Based RX](#Get-it-flashed)
+- ⚡ [Flashing ESP Based RX](#Flashing-Custom-RX)
 
 ## Custom ESP 2.4 GHz RX
 
@@ -30,6 +30,8 @@ Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
   * [`20x20 RX 0805`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/20x20_RX_0805_SMD) - easier to build due to bigger SMD parts. PCB antenna for Wifi and `u.fl` connector for RF
   * [`Mini RX`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/Mini_Rx_v0.1) - the smallest form factor, lightest weight and lowest cost per PCB
 * If you need help soldering, please check out [this video](https://www.youtube.com/watch?v=fqHleZjTaH8)
+
+## Flashing Custom RX
 
 ### Before you start
 
