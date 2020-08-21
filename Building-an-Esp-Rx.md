@@ -2,9 +2,9 @@
 
 Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
 
-- 📶 [Custom ESP 2.4 GHz RX](custom-esp-24-ghz-rx)
-- 📡 [Custom ESP 900 MHz RX](custom-esp-900-mhz-rx)
-- ⚡ [Flashing ESP Based RX](Get-it-flashed)
+- 📶 [Custom ESP 2.4 GHz RX](#custom-esp-24-ghz-rx)
+- 📡 [Custom ESP 900 MHz RX](#custom-esp-900-mhz-rx)
+- ⚡ [Flashing ESP Based RX](#Get-it-flashed)
 
 ## Custom ESP 2.4 GHz RX
 
