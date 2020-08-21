@@ -36,7 +36,7 @@ Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
   * The steps for building are in each individual [`README.md`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB) for the RX of your choice
   * If you are using an `ESP-12F` instead of `ESP-01F` it is recommended to follow [this tutorial](https://github.com/AlessandroAU/ExpressLRS/wiki/ESP-Backpack-Addon#board-esp12f) but using the appropriate RX target 🧑‍🏫 
 
-Before assembly you should flash the `ESP` module:
+### Let's get it flashed
 
   * Connect the serial adapter to `3.3V`, `GND`, `TX`, and `RX`
     * 🔥 `3.3V` **NOT** `5V`
