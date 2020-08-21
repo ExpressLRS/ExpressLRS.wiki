@@ -1,4 +1,4 @@
-# Building ESP Based RX
+# Custom Receiver Hardware
 
 Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
 
