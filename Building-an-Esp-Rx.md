@@ -2,9 +2,9 @@
 
 Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
 
-- 📶 [Custom ESP 2.4 GHz RX](https://github.com/AlessandroAU/ExpressLRS/wiki/Building-an-Esp-Rx#custom-esp-24-ghz-rx)
-- 📡 [Custom ESP 900 MHz RX](https://github.com/AlessandroAU/ExpressLRS/wiki/Building-an-Esp-Rx#Custom-ESP-900-MHz-RX)
-- ⚡ [Flashing ESP Based RX](https://github.com/AlessandroAU/ExpressLRS/wiki/Building-an-Esp-Rx#Building-RX)
+- 📶 [Custom ESP 2.4 GHz RX](custom-esp-24-ghz-rx)
+- 📡 [Custom ESP 900 MHz RX](custom-esp-900-mhz-rx)
+- ⚡ [Flashing ESP Based RX](Get-it-flashed)
 
 ## Custom ESP 2.4 GHz RX
 
@@ -36,7 +36,7 @@ Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
   * The steps for building are in each individual [`README.md`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB) for the RX of your choice
   * If you are using an `ESP-12F` instead of `ESP-01F` it is recommended to follow [this tutorial](https://github.com/AlessandroAU/ExpressLRS/wiki/ESP-Backpack-Addon#board-esp12f) but using the appropriate RX target 🧑‍🏫 
 
-### Let's get it flashed
+### Get it flashed
 
   * Connect the serial adapter to `3.3V`, `GND`, `TX`, and `RX`
     * 🔥 `3.3V` **NOT** `5V`
