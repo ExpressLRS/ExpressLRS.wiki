@@ -27,6 +27,7 @@ Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
 * Requires ordering PCBs from Gerber files, a regulator chip, a few passives, a `ESP-01F` and a `RFM95` (915/868MHz)
 * Multiple RX PCB designs [are available](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB) ✅ 
   * [`20x20 RX`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/20x20_RX) - discrete SMD antenna for Wifi and RF directly soldered to PCB
+    * Target DIY_900_RX_ESP8285_SX127x_via_UART
   * [`20x20 RX 0805`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/20x20_RX_0805_SMD) - easier to build due to bigger SMD parts. PCB antenna for Wifi and `u.fl` connector for RF
   * [`Mini RX`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/Mini_Rx_v0.1) - the smallest form factor, lightest weight and lowest cost per PCB
 * If you need help soldering, please check out [this video](https://www.youtube.com/watch?v=fqHleZjTaH8)
