@@ -5,6 +5,14 @@
 # Welcome to the `ExpressLRS` wiki!
 
 :hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-Setup)
+
+## About
+ExpressLRS is an open-source RC link for RC aircraft. It is based on SX127x/SX1280 hardware combined with an ESP8285, ESP32, or STM32 for RX and TX respectively. ExpressLRS supports both 900 MHz and 2.4 GHz hardware options.
+
+ExpressLRS can be flashed into existing Frsky R9M hardware (RX and TX) or custom PCBs can be made to suit. It can run at up to 250hz or down to 50hz depending on your preference of range or low latency.
+
+At 900 MHz a maximum of 200 Hz packet rate is supported. This makes it the fastest long-range RC link currently on the market. Stick latency of down to 6.5ms is seen on firmware with crsfshot (aka openTX 2.4 mixer scheduler) support. At 2.4 GHz a blistering 250 Hz is supported with plans to extend this to 500 Hz once OpenTX support is added. Due to the optimized packet structure, only basic telemetry that gives up/downlink information is currently supported. 
+
 ## Community 
 
 You are welcome to 
@@ -68,3 +76,7 @@ We have some [📼 to share](https://github.com/AlessandroAU/ExpressLRS/wiki/Exp
 ## Contributing
 
 We would love [**you** to help](https://github.com/AlessandroAU/ExpressLRS/wiki#community) - please join the development fun. Thank you! :purple_heart:
+
+## Legal
+
+The use and operation of this type of device may require a license and some countries may forbid its use. It is entirely up to the end-user to ensure compliance with local regulations. This is experimental software/hardware and there is no guarantee of stability or reliability. The software is not licensed and should be used with user discretion.
