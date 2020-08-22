@@ -3,13 +3,13 @@
 ExpressLRS can be flashed to a range of different targets for both the transmitter module (TX) and the receiver (RX). This page describes the hardware options and their differences. See [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) for info on how to get ExpressLRS onto these targets.
 
 ## Contents
-- [FrSky R9M](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware#frsky-r9m-2018--2019-model)
+- [FrSky R9M](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#frsky-r9m-2018--2019-model)
 
-- [TTGO LoRa v1](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware#ttgo-lora-v1)
+- [TTGO LoRa v1](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#ttgo-lora-v1)
 
-- [TTGO LoRa v2](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware#ttgo-lora-v2)
+- [TTGO LoRa v2](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#ttgo-lora-v2)
 
-- [FrSky R9mm and R9 mini](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware#frsky-r9-mini-or-r9mm)
+- [FrSky R9mm and R9 mini](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#frsky-r9-mini-or-r9mm)
 
 ## Supported TX Modules
 
