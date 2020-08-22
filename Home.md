@@ -2,23 +2,25 @@
 
 🚯 This wiki is currently a **work in progress**!
 
-# Welcome to the `ExpressLRS` wiki! 
+# Welcome to the `ExpressLRS` wiki!
 
 :hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-Setup)
 
 ## About
 
-![Build Status](https://github.com/AlessandroAU/ExpressLRS/workflows/Build%20ExpressLRS/badge.svg)
+`ExpressLRS` is an **open-source** remote control link!
 
-ExpressLRS is an open-source RC link for RC aircraft. It is based on SX127x/SX1280 hardware combined with an ESP8285, ESP32, or STM32 for RX and TX respectively. ExpressLRS supports both 900 MHz and 2.4 GHz hardware options.
-
-ExpressLRS can be flashed into existing Frsky R9M hardware (RX and TX) or custom PCBs can be made to suit. It can run at up to 250hz or down to 50hz depending on your preference of range or low latency.
-
-At 900 MHz a maximum of 200 Hz packet rate is supported. This makes it the fastest long-range RC link currently on the market. Stick latency of down to 6.5ms is seen on firmware with crsfshot (aka openTX 2.4 mixer scheduler) support. At 2.4 GHz a blistering 250 Hz is supported with plans to extend this to 500 Hz once OpenTX support is added. Due to the optimized packet structure, only basic telemetry that gives up/downlink information is currently supported. 
+* Based on `SX127x`/`SX1280` hardware combined with an `ESP8285`, `ESP32` or `STM32` for receiver (RX) and transmitter (TX) respectively.
+* Multi-Band Support for **868 MHz and 2.4 GHz** - possibly more in the future.
+* Can be flashed onto existing `Frsky R9M` hardware (RX and TX) or **custom PCBs** can be made.
+* Runs at up to 250hz (or down to 50hz) updates per second (transmission rate) depending on your preference of **range or low latency**.
+  * At 868 MHz a packet rate of **up to 200 Hz** is supported. Stick latency can be low as 6.5ms as seen on firmware with `crsfshot` (aka `OpenTX 2.4` mixer scheduling) support. 🧠 
+  * At **2.4 GHz** up to 250 Hz is supported with plans to extend this to 500 Hz once `OpenTX` has the support added. 🚤 
+  * Due to the optimized packet structure, **only basic telemetry** that gives up/downlink information is currently supported. ⚠️
 
 ## Community 
 
-We encourage you to:
+You are welcome to 
 
  * Join the development community on [Discord](https://discord.gg/dS6ReFY) :family_man_girl_boy:
  * Post on the [**rcgroups** forum](https://www.rcgroups.com/forums/showthread.php?3437865-ExpressLRS-DIY-LoRa-based-race-optimized-RC-link-system) 📰
