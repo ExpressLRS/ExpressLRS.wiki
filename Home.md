@@ -18,6 +18,12 @@
   * At **2.4 GHz** up to 250 Hz is supported with plans to extend this to 500 Hz once `OpenTX` has the support added. 🚤 
   * Due to the optimized packet structure, **only basic telemetry** that gives up/downlink information is currently supported. ⚠️
 
+## Build Status
+
+We do [continous integration](https://github.com/AlessandroAU/ExpressLRS/actions) and according quality assurance as far as possible.
+
+![Build Status](https://github.com/AlessandroAU/ExpressLRS/workflows/Build%20ExpressLRS/badge.svg)
+
 ## Community 
 
 You are welcome to 
