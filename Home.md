@@ -2,11 +2,14 @@
 
 🚯 This wiki is currently a **work in progress**!
 
-# Welcome to the `ExpressLRS` wiki!
+# Welcome to the `ExpressLRS` wiki! 
 
 :hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-Setup)
 
 ## About
+
+![Build Status](https://github.com/AlessandroAU/ExpressLRS/workflows/Build%20ExpressLRS/badge.svg)
+
 ExpressLRS is an open-source RC link for RC aircraft. It is based on SX127x/SX1280 hardware combined with an ESP8285, ESP32, or STM32 for RX and TX respectively. ExpressLRS supports both 900 MHz and 2.4 GHz hardware options.
 
 ExpressLRS can be flashed into existing Frsky R9M hardware (RX and TX) or custom PCBs can be made to suit. It can run at up to 250hz or down to 50hz depending on your preference of range or low latency.
@@ -15,7 +18,7 @@ At 900 MHz a maximum of 200 Hz packet rate is supported. This makes it the faste
 
 ## Community 
 
-You are welcome to 
+We encourage you to:
 
  * Join the development community on [Discord](https://discord.gg/dS6ReFY) :family_man_girl_boy:
  * Post on the [**rcgroups** forum](https://www.rcgroups.com/forums/showthread.php?3437865-ExpressLRS-DIY-LoRa-based-race-optimized-RC-link-system) 📰
