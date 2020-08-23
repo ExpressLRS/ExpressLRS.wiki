@@ -10,24 +10,28 @@ ExpressLRS uses the CRSF serial protocol to communicate between the transmitter 
 
 ### Serial Baud Rate
 
-On some transmitters, the baud rate for comms between the opentx and the ExpressLRS module can be changed. The two rates available are 115200 and 400000. ExpressLRS supports both rates (auto switches to the correct rate on power up), however we have found that on the R9M modules, the inverter IC's that are used are not capable of reliably handling 400k baud. If you're using an R9M, select 115200 baud in OpenTX, or do the resistor mod described on the [Supported Hardware](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware) page.
+On some transmitters, the baud rate for comms between the opentx and the ExpressLRS module can be changed. The two rates available are 115200 and 400000. ExpressLRS supports both rates (auto switches to the correct rate on power-up), however, we have found that on the R9M modules, the inverter IC's that are used are not capable of reliably handling 400k baud. If you're using an R9M, select 115200 baud in OpenTX, or do the resistor mod described on the [Supported Hardware](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware) page.
 
 ## ADC Filter
 
-![](https://fpvfrenzy.com/wp-content/uploads/2017/11/baud-rate.jpg)
-The ADC filter is enabled by default in OpenTX, and is known to cause issues with RC Command data. This can result in "jagged" RC command responses in blackbox logs, caused by sequential RC packets that have the same command value (which were "smoothed" by the ADC filter).
+The ADC filter is enabled by default in OpenTX and is known to cause issues with RC Command data. This can result in "jagged" RC command responses in black box logs, caused by sequential RC packets that have the same command value (which were "smoothed" by the ADC filter).
 We recommend turning the ADC filter OFF in [OpenTX](https://www.youtube.com/watch?v=ESr2H_EZ89Q)
+
+![](https://fpvfrenzy.com/wp-content/uploads/2017/11/baud-rate.jpg)
 
 ### LUA Script
 
-Copy the [ExLRS Lua Script](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/lua) onto the radio's SD Card in the Scripts/Telemetry folder. It is then installed on the radio and can be ran for telemetry and packet data.
+Copy the [ExLRS Lua Script](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/lua) onto the radio's SD Card in the Scripts/Telemetry folder. It is then installed on the radio and can be run for telemetry and packet data. 
 
+**THE LUA SCRIPT CURRENTLY HAS A BUG CAUSING FREEZES WHICH IS BEING WORKED ON**
+
+![](https://cdn.discordapp.com/attachments/738450139693449258/738561062374211625/6E7C3B50-5C58-4690-BC6F-3C9D45C35E42_1_105_c.jpeg)
 
 ## Betaflight
 
 ### Serial Setup
 
-As with any serial based receiver, you need to attach the TX/RX pads to a UART on your flight controller, then enable the corresponding UART as a serial receiver in Betaflight:
+As with any serial-based receiver, you need to attach the TX/RX pads to a UART on your flight controller, then enable the corresponding UART as a serial receiver in Betaflight:
 
 ![](https://icantfly.xyz/wp-content/uploads/2019/01/image-58.png)
 
@@ -38,7 +42,7 @@ Similar to in OpenTX, we use the CRSF protocol to communicate between the Expres
 
 ### Modes
 
-By default, ExpressLRS uses one-bit switches for the AUX channels. This means a three position switch will only send two positions (fully off, or 1000, and fully on, or 2000) to Betaflight on the AUX channels. Set your modes appropriately if you are using one-bit switches, or enable one of the other switch modes in ExpressLRS. There are options that enable 3-pos switches if desired.
+By default, ExpressLRS uses one-bit switches for the AUX channels. This means a three-position switch will only send two positions (fully off, or 1000, and fully on, or 2000) to Betaflight on the AUX channels. Set your modes appropriately if you are using one-bit switches, or enable one of the other switch modes in ExpressLRS. There are options that enable 3-pos switches if desired.
 ![](https://oscarliang.com/ctt/uploads/2018/09/betaflight-configurator-modes-tab-empty.jpg)
 
 ### RSSI and Link Quality
@@ -47,7 +51,7 @@ To get RSSI and Link Quality displayed in the OSD, set RSSI Channel to "Disabled
 
 ### Blackbox
 
-Blackbox is extremely useful for evaluating the performance of the RF link for a flight. Set your BB debug mode to RC_SMOOTHING_RATE, which will capture the rate that RC packets are being received by Betaflight from the RX.
+Blackbox is handy for evaluating the performance of the RF link for a flight. Set your BB to debug mode `RC_SMOOTHING_RATE`, which will capture the rate that Betaflight is receiving RC Packets from the RX.
 
 ### Feedforward tweaks
 
@@ -70,7 +74,7 @@ set ff_boost = 0
 set ff_smooth_factor = 37
 ```
 
-The above assume the use of the 'crsfshot' external module sync in OpenTX which isn't generally available yet. If you don't have crsfshot then consider using average_2 or average_3 for ff_interpolate_sp.
+The above assumes the use of the 'crsfshot' external module sync in OpenTX which isn't generally available yet. If you don't have crsfshot then consider using average_2 or average_3 for ff_interpolate_sp.
 
 ### Congrats! You now can go fly with ExpressLRS! Tell us how it feels in the discord.
 
