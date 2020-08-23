@@ -21,7 +21,6 @@ Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Na
 
 ## Target: FrSky R9M
 
-<details><summary>Click to reveal!</summary>
 
 If you're the type of person that prefers a youtube video rather than written instructions, please see: https://www.youtube.com/watch?v=OyChwqE3Q0I otherwise, follow the instructions below.
 
@@ -56,11 +55,7 @@ Before flashing please disable 'Readout Protection'.  To do this download the [S
 
 <img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/FrSky%20R9M%20(2018%20model)%20resistor%20mod.png" width="100%">
 
-</details>
-
 ## Target: FrSky R9 Lite
-
-<details><summary> Click to Open! </summary>
 
 Before flashing, disable 'Readout Protection'.  To do this download the [ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) and follow this quick [how to video](https://youtu.be/SEYQ1HpRmk0).
 
@@ -74,14 +69,9 @@ Before flashing, disable 'Readout Protection'.  To do this download the [ST-LINK
 6. If the upload was successful, you should see the success message in the terminal output as shown here:
 ![](https://github.com/AlessandroAU/ExpressLRS/blob/de61d9f59d5b606ccd5b92ceb5f666d33646c938/img/flash_success_r9m_lite_stlink.PNG)
 
-</details>
-
 ## Target: FrSky R9 Mini, or R9MM
 
-<details><summary> Click to Open! </summary>
-
-
-Follow [THIS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter) if you don't have an STLinkv2
+Follow [THIS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter) if you don't have a STLinkv2
 
 Before flashing, disable 'Readout Protection'.  To do this download the [ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) and follow this quick [how to video](https://youtu.be/SEYQ1HpRmk0).
 
@@ -90,8 +80,6 @@ Before flashing, disable 'Readout Protection'.  To do this download the [ST-LINK
 
 2. Select the `env:FrSky_RX_R9MM_R9MINI_via_STLINK` target and `Upload`.
 3. After connecting RX (A10) and TX (A9) to a flight controller and setting up the receiver with the CRSF serial protocol, the `env:FrSky` target may now be used for future uploads through [Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough).
-
-</details>
 
 ## ✅ Congratulations! You are getting close!
 
