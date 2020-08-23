@@ -13,7 +13,7 @@ https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/user_defines.txt
 
 ## Confirmation of Connection
 
-Execute the lua script on your radio for confirmation of connection. If you are connected you should see something like this:
+Go to the telemetry page of your model setup and try to find new sensors. If the telemetry data shows up then you are connected!
 
 <img src="https://cdn.discordapp.com/attachments/738450139693449258/738561062374211625/6E7C3B50-5C58-4690-BC6F-3C9D45C35E42_1_105_c.jpeg" width = "30%">
 
