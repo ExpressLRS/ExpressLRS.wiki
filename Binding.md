@@ -2,7 +2,7 @@
 
 ## Unique Phrase
 
-You need to have a **unique** binding phrase in the [`user_defines.txt`](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/user_defines.txt) file.  After flashing your TX and RX they will automatically be bound:
+You need to have a **unique** binding phrase in the [`user_defines.txt`](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/user_defines.txt) file.  After flashing your TX and RX will automatically be bound:
 
 ```c
 -DMY_BINDING_PHRASE="default ExpressLRS binding phrase"
