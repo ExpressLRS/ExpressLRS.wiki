@@ -1,7 +1,7 @@
 ## Feature Demos:
 
 * Setting VTX channels from VRX via ExpressLRS: https://www.youtube.com/watch?v=9FwjIUFY_4k
-* Binding demo [incomplete]: https://www.youtube.com/watch?v=gM4ij81_JEQ
+* Binding demo [Note - binding is not yet supported via this method]: https://www.youtube.com/watch?v=gM4ij81_JEQ
 * Logging TX serial debug to a websocket: https://www.youtube.com/watch?v=jFou_fsjWbs
 
 ## Range tests
@@ -10,6 +10,7 @@
 * 5km on 100hz: https://www.youtube.com/watch?v=PtPKxvaykJM&t=5s
 * Testing various packet rates on 5": https://www.youtube.com/watch?v=UmiRitJbL2A
 * Testing RX with no antenna connected at 200Hz (50mW on TX): https://youtu.be/e-kvrZaXBd0
+* Testing the range of 2.4G at 40mW: https://youtu.be/VJiRxIeAJYE
 
 ## Racing tests
 
@@ -17,9 +18,9 @@
 
 ## Hardware
 
-* First flight using 2.4Ghz LoRa (SX1280): https://www.youtube.com/watch?v=-AOFZXIuZ6M
+* First flight using 2.4Ghz LoRa (SX1280) **NOTE - this was at 1mW**: https://www.youtube.com/watch?v=-AOFZXIuZ6M
 * First flight using R9mm RX: https://www.youtube.com/watch?v=SUpA07SlhVY&t=50s
 * Using an R9MM receiver as a transmitter module: https://www.youtube.com/watch?v=1Q4wTrNDtXk
 
 ## Other
-* Comparing CRSF and ELRS Link Quality on the same track: https://youtu.be/3yA_3R2F_XI
+* Comparing CRSF and ELRS 2.4G Link Quality on the same track: https://youtu.be/3yA_3R2F_XI
