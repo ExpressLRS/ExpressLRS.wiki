@@ -6,6 +6,8 @@
 
 :hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-Setup)
 
+# [FAQ](https://github.com/AlessandroAU/ExpressLRS/wiki/FAQ)
+
 ## Tech Facts
 
 `ExpressLRS` is an **open-source** remote control link!
