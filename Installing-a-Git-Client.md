@@ -4,9 +4,9 @@
 * 👩‍💻 `TLDR` `git clone https://github.com/AlessandroAU/ExpressLRS.git -b master-dev` and [skip ahead](Flashing-ExpressLRS)
 
 ## Downloading
-
-1. 🚶 Go to [GitKraken's Website](http://gitkraken.com)
-2. ⬇️ Click **Download for Free** and follow appropriate installation steps for your operating system
+1. Download and install **Git for Windows** from https://git-scm.com/downloads make sure you select the **Add to Path** option when installing
+2. 🚶 Go to [GitKraken's Website](http://gitkraken.com)
+3. ⬇️ Click **Download for Free** and follow appropriate installation steps for your operating system
 
 ## Initial Setup
 
