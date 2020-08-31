@@ -4,7 +4,7 @@
 
 # Welcome to the `ExpressLRS` wiki!
 
-:hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-Setup)
+####:hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-Setup)
 
 # [FAQ](https://github.com/AlessandroAU/ExpressLRS/wiki/FAQ)
 
