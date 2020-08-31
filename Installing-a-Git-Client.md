@@ -24,6 +24,11 @@ You should be greeted with a page that looks like this:
 3. 📂 Select a folder on your computer and press **Clone the Repo!**
 4. ⏬ In the "ExpressLRS" tab in GitKraken double click the default branch `master-dev`
 
+## Pulling Latest/Applicable Branch
+
+1. Double click on the branch you want to check out. If you have never checked this branch out, it will create a local copy of the latest version.
+2. If you have a local copy, then click "pull", and it will update your current local branch to the latest version of that branch from the developers!
+
 ## ✅ Congrats! You have the code ready.
 
 🤜 [Next Up: Flashing ExpressLRS](Flashing-ExpressLRS)
