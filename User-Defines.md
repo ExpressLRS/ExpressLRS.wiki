@@ -26,11 +26,11 @@ This is a relatively simple one - enable whatever regulatory domain you are in. 
 #-DHYBRID_SWITCHES_8
 ```
 There are 3 available choices here. 
-1. The default choice is to have 4 `1bit` switches (which corresponds to 2 position switches).
+1. The default choice is to have 4 `1bit` switches (which corresponds to 2 position switches). 🥈 
  
-2. Then there is `DSEQ Switches` where `5 bits` are used in each RC packet to encode `8 3 position switches`. The first `3 bits` are the switch ID, followed by `2 bits` for the switch value. Switches that have changed **are given priority**, otherwise each switch value is sent in a round-robin. Channel 4 is reduced to `10 bit resolution` in order to get the `5th bit` needed for sequential switch encoding. The advantage of this is that it maintains the highest possible resolution of sticks and can handle `8` switches
+2. Then there is `DSEQ Switches` where `5 bits` are used in each RC packet to encode `8 3 position switches`. The first `3 bits` are the switch ID, followed by `2 bits` for the switch value. Switches that have changed **are given priority**, otherwise each switch value is sent in a round-robin 🐦. Channel 4 is reduced to `10 bit resolution` in order to get the `5th bit` needed for sequential switch encoding. The advantage of this is that it maintains the highest ⬆️ possible resolution of sticks and can handle `8` switches
 
-3. Then, finally is `DHYBRID_SWITCHES_8` where the first switch is treated as a **low-latency switch to be used for arm/disarm**. It is sent with every packet. The remaining `7 switch channels` are sent in the same change-prioritized round-robin fashion as described for sequential switches above. All switches are encoded for `3 position` support. All analog channels are reduced to `10 bit resolution` to free up space in the rc packet for switches. For all use cases besides *absolute speed* **we recommend using hybrid switches over sequential or 1 bit switches**. The only "downside" is the reduced channel resolution, but that turns out to not be important because _Betaflight only interprets channels as 10bit_, so no resolution is actually lost
+3. Then, finally is `DHYBRID_SWITCHES_8` where the first switch is treated as a **low-latency switch to be used for arm/disarm** 🏃 . It is sent with every packet. The remaining `7 switch channels` are sent in the same change-prioritized round-robin fashion as described for sequential switches above. All switches are encoded for `3 position` support. All analog channels 🤖 are reduced to `10 bit resolution` to free up space in the RC packet for switches. For all use cases besides *absolute speed* **we recommend using hybrid switches over sequential or 1-bit switches**. The only "downside" ⬇️  is the reduced channel resolution, but that turns out to not be important because _Betaflight only interprets channels as 10bit_, so no resolution is actually lost.
 
 ## Step 3
 ```
@@ -40,5 +40,46 @@ There are 3 available choices here.
 This step is simple but **important**. Both the TX and RX NEED to have the same binding phrase or **ExpressLRS WILL NOT WORK**. Set something memorable, and limit to alphanumeric phrases conforming to the Latin alphabet. 📜 
 
 ## Other Options
-**TODO**
+```
+# Serial connection to module is inverted by default, uninvert (comment out by #) for some radios eg T8SG V2
+-DUART_INVERTED
+```
+This **only works** with `ESP` based TXes (will not work with modules without built-in inversion/uninversion), but enables compatibility with radios that output inverted `CRSF`. ❌🔥 
 
+```
+# Wifi starts if no connection is found between 10 and 11 seconds after boot (for ESP8285 Modules)
+-DAUTO_WIFI_ON_BOOT
+```
+This will automatically turn the wifi 📶 on for **any module** that has an `ESP8285` on it. This enables [WebSocket debugging](https://www.youtube.com/watch?v=jFou_fsjWbs) 🐜 and over the air updating. (listed as `env:XXX_XXXX__via_WiFi`).
+
+```
+# Beep only once (applies to TX modules with buzzer)
+#-DJUST_BEEP_ONCE
+```
+For TXes like the R9M, this sets if the TX only beeps one-time **versus** playing a startup song. Currently, it is set to play the startup song 🎼 , but if you don't prefer it, uncomment this to turn it off. ✖️
+
+```
+# Uncomment to use UART2 for MSP comms on the TX module
+-DUSE_UART2
+```
+**TODO**
+```
+#ESP8266 Backpack is a debugging tool mainly for use with R9M, most users will not have it
+#-DUSE_ESP8266_BACKPACK
+```
+**TODO**
+```
+# Uncomment to use the inverted sbus pad on the r9mm receiver and flight controller.  'set serialrx_inverted = ON' may also need to be set within Betaflight.
+# TLM is not available.  Flashing via the BetaflightPassthrough target will not work!!!
+#-DUSE_R9MM_R9MINI_SBUS
+```
+**TODO*
+```
+# RF Mode Locking - Default mode is for the Rx to cycle through the available RF modes and find
+# which mode the Tx transmitting.  LOCK_ON_FIRST_CONNECTION allows the Rx to cycle, but once a connection
+# is made the Rx will no longer cycle through the RF modes.  LOCK_ON_50HZ sets the Rx to only 50Hz
+# mode from the powerup.
+#-DLOCK_ON_FIRST_CONNECTION
+#-DLOCK_ON_50HZ
+```
+**TODO**
