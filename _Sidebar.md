@@ -1,5 +1,7 @@
 # [Home](https://github.com/AlessandroAU/ExpressLRS/wiki)
 
+# [[FAQ]]
+
 # Quick Start
 - [Toolchain Setup](Toolchain-Setup)
 - [Installing Git](Installing-A-Git-Client)
@@ -9,6 +11,7 @@
 # Other Software 
 - [FTDI Flashing](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter)
 - [Betaflight Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough)
+- [User Defines](User-Defines)
 # Hardware
 - [Supported HW](Supported-Off-The-Shelf-Hardware)
 - [TTGO LoRa](Supported-Off-The-Shelf-Hardware#ttgo-lora-v1)
