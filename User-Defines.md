@@ -67,7 +67,7 @@ For TXes like the R9M, this sets if the TX only beeps one-time **versus** playin
 #ESP8266 Backpack is a debugging tool mainly for use with R9M, most users will not have it
 #-DUSE_ESP8266_BACKPACK
 ```
-**TODO**
+This enables communication with the **[ESP Backpack](https://github.com/AlessandroAU/ExpressLRS/wiki/ESP-Backpack-Addon)** for over-the-air updates (`env:FrSky_TX_R9M_via_WiFi`) 🖥️ and debugging via WebSocket 🔍.
 ```
 # Uncomment to use the inverted sbus pad on the r9mm receiver and flight controller.  'set serialrx_inverted = ON' may also need to be set within Betaflight.
 # TLM is not available.  Flashing via the BetaflightPassthrough target will not work!!!
