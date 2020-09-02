@@ -5,6 +5,7 @@
 ### CRSF Protocol
 
 ExpressLRS uses the CRSF serial protocol to communicate between the transmitter and the TX module. To set this up, enter into your model settings, and on the "Model Setup" tab, enable your "External RF" and select "CRSF" as the protocol:
+
 ![](https://oscarliang.com/ctt/uploads/2018/03/setup-tbs-crossfire-tx-rx-micro-nano-taranis-betaflight-fc-internal-external-rf-mode.jpg)
 ![](https://oscarliang.com/ctt/uploads/2019/12/JUMPER-T16-EXTERNAL-RF-MODE-PROTOCOL-TBS-CROSSFIRE-CRSF.jpg)
 
@@ -21,9 +22,7 @@ We recommend turning the ADC filter OFF in [OpenTX](https://www.youtube.com/watc
 
 ### LUA Script
 
-Copy the [ExLRS Lua Script](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/lua) onto the radio's SD Card in the Scripts/Telemetry folder. It is then installed on the radio and can be run for telemetry and packet data. 
-
-**THE LUA SCRIPT CURRENTLY HAS A BUG CAUSING FREEZES WHICH IS BEING WORKED ON**
+Copy the [ExLRS Lua Script](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/lua) onto the radio's SD Card in the Scripts/Telemetry folder. It is then installed on the radio and can be run for telemetry and packet data. [Lua Bug Fixed](https://github.com/AlessandroAU/ExpressLRS/commit/80f5c21e2e0e21252f16e3ef777184e687904606)
 
 ![](https://cdn.discordapp.com/attachments/738450139693449258/738561062374211625/6E7C3B50-5C58-4690-BC6F-3C9D45C35E42_1_105_c.jpeg)
 
@@ -38,6 +37,7 @@ As with any serial-based receiver, you need to attach the TX/RX pads to a UART o
 ### Protocol
 
 Similar to in OpenTX, we use the CRSF protocol to communicate between the ExpressLRS receiver and Betaflight, so on the "Configuration" tab, you need to select "Serial-based receiver" on the "Receiver" panel, and select "CRSF" as the protocol. Telemetry is optional here, as we only send a limited subset of values back to the TX in ExpressLRS.
+
 ![](https://icantfly.xyz/wp-content/uploads/2019/01/image-59.png)
 
 ### Modes
