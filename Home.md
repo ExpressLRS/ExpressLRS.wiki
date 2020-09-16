@@ -31,7 +31,7 @@ We do [continuous integration](https://github.com/AlessandroAU/ExpressLRS/action
 You are welcome to 
 
  * Join the development community on [Discord](https://discord.gg/dS6ReFY) :family_man_girl_boy:
- * Post on the [**rcgroups** forum](https://www.rcgroups.com/forums/showthread.php?3437865-ExpressLRS-DIY-LoRa-based-race-optimized-RC-link-system) 📰
+ * Post on the [**rcgroups** forum](https://www.rcgroups.com/forums/showthread.php?3437865-ExpressLRS-DIY-LoRa-based-race-optimized-RC-link-system) 📰 **(relatively inactive, the discord is much better)**
 
 ## Compatible "Off-The-Shelf" Hardware
 
