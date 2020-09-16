@@ -62,7 +62,8 @@ For TXes like the R9M, this sets if the TX only beeps one-time **versus** playin
 # Uncomment to use UART2 for MSP comms on the TX module
 -DUSE_UART2
 ```
-**TODO**
+This enables integration with Jye's **[FENIX rx5805 pro diversity module](https://github.com/JyeSmith/FENIX-rx5808-pro-diversity)** 👷 
+
 ```
 #ESP8266 Backpack is a debugging tool mainly for use with R9M, most users will not have it
 #-DUSE_ESP8266_BACKPACK
@@ -73,7 +74,7 @@ This enables communication with the **[ESP Backpack](https://github.com/Alessand
 # TLM is not available.  Flashing via the BetaflightPassthrough target will not work!!!
 #-DUSE_R9MM_R9MINI_SBUS
 ```
-**TODO*
+This is useful for `F4 FCs` which do not have an uninverted uart option 🔼. This is only one way, so you lose the telemetry downlink to your radio. This will output out of the default `S.BUS` 🚌 pin on your `R9MM/R9Mini`
 ```
 # RF Mode Locking - Default mode is for the Rx to cycle through the available RF modes and find
 # which mode the Tx transmitting.  LOCK_ON_FIRST_CONNECTION allows the Rx to cycle, but once a connection
@@ -82,4 +83,4 @@ This enables communication with the **[ESP Backpack](https://github.com/Alessand
 #-DLOCK_ON_FIRST_CONNECTION
 #-DLOCK_ON_50HZ
 ```
-**TODO**
+This one is relatively simple, and the description within the `.txt` defines it well❗ 
