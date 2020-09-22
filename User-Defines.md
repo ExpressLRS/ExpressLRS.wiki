@@ -5,18 +5,14 @@ With more features being added consistently, [`./src/user_defines.txt`](https://
 - To enable/disable anything in the user defines, simply add or remove a `#` in front of anything that has a `-D`.
 - We recommend reading this page **in its entirety** before first flashing ⚡ to have a better sense of the options.
 
-## Step 1
+## Binding Phrase
 ```
-### Set your custom binding phrase here.
-
 -DMY_BINDING_PHRASE="default ExpressLRS binding phrase"
 ```
 This step is simple but **important**. Both the TX and RX NEED to have the same binding phrase or **ExpressLRS WILL NOT WORK**. Set something memorable, and limit to alphanumeric phrases conforming to the Latin alphabet. 📜 
 
-## Step 2
+## Regulatory Domain
 ```
-### Enable one of these regulatory domains by removing a leading '#' ###
-
 #-DRegulatory_Domain_AU_915
 #-DRegulatory_Domain_EU_868
 #-DRegulatory_Domain_AU_433
@@ -26,10 +22,8 @@ This step is simple but **important**. Both the TX and RX NEED to have the same 
 ```
 This is a relatively simple one - enable whatever regulatory domain you are in. `EU 868` 🇪🇺  is compliant to the frequency but **is not** LBT compliant 👂 . Every other band is near compliant 👿  but may not be fully compliant for your regulatory domain. 
 
-## Step 3
+## Switches
 ```
-### Choose Hybrid Switches (versus 1bit switches) ###
-
 #-DHYBRID_SWITCHES_8
 ```
 There are 2 available choices here. 
