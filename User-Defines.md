@@ -71,8 +71,7 @@ This is useful for `F4 FCs` which do not have an uninverted uart option 🔼. Th
 ```
 -DAUTO_WIFI_ON_BOOT
 ```
-This will automatically turn the wifi 📶 on for **any module** that has an `ESP8285` on it if no connection is found after ~10 seconds from boot. This enables [WebSocket debugging](https://www.youtube.com/watch?v=jFou_fsjWbs) 🐜 and over the air updating. (listed as `env:XXX_XXXX__via_WiFi`).
-
+This will automatically turn the wifi 📶 on for **any module** that has an `ESP8285` on it if no connection is found after ~10 seconds from boot. This enables pushing firmware updates to the RX by connecting to its wiki network and visiting 192.168.4.1.
 ```
 #-DJUST_BEEP_ONCE
 ```
