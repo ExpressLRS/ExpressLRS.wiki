@@ -1,6 +1,6 @@
 ## Feature Demos:
 
-* Uploading TX firmware via WiFi: https://youtu.be/mjCDCR_LvlQ
+* Uploading TX firmware via WiFi: https://www.youtube.com/watch?v=3SVthlr19Fk
 * Setting VTX channels from VRX via ExpressLRS: https://www.youtube.com/watch?v=9FwjIUFY_4k
 * Binding demo [Note - binding is not yet supported via this method]: https://www.youtube.com/watch?v=gM4ij81_JEQ
 * Logging TX serial debug to a websocket: https://www.youtube.com/watch?v=jFou_fsjWbs
