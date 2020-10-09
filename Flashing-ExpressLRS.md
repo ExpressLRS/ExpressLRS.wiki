@@ -21,11 +21,11 @@ Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Na
 
 ## Target: FrSky R9M
 
-### Flashing an original r9 tx module the easy way
+### Flashing an unflashed R9M 🙈 
 
-For now you still need to compile a copy of ExpressLRS.  Eventually there will be a release binary to download.
+For now, you still need to compile a copy of ExpressLRS.  Eventually, there will be a release binary to download.
 
-You should also do the resistor mod to endable 400k baud https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS#inverter-mod-to-enable-400k-baud-2018-version-only
+You should also do the resistor mod to enable 400k baud https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS#inverter-mod-to-enable-400k-baud-2018-version-only
 
 Here is a 2min demo showing the steps below https://youtu.be/DG3f-lnNlms
 
@@ -33,9 +33,9 @@ An updated build of Opentx will be required to flash the .elrs file https://gith
 
 Compile a copy of ExpressLRS and copy `AlessandroAU\ExpressLRS\src\.pio\build\Frsky_TX_R9M_via_STLINK\firmware.elrs` along with https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/bootloader/r9m_elrs_bl.frk onto the SD card.
 
-Flash `r9m_elrs_bl.frk` to your module, then flash `firmware.elrs`.  You should now hear start up tones and you are finished.
+Flash `r9m_elrs_bl.frk` to your module, then flash `firmware.elrs`.  You should now hear the ELRS startup tones and you are finished.
 
-### Flashing the old way with an st link
+### Flashing with STLink 💻 
 
 If you're the type of person that prefers a youtube video rather than written instructions, please see: https://www.youtube.com/watch?v=OyChwqE3Q0I otherwise, follow the instructions below.
 
