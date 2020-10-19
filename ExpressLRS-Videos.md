@@ -15,6 +15,7 @@
 
 ## Racing tests
 
+* 2.4GHz on 250 v 500Hz https://youtu.be/tlZeD4Bl81A
 * Testing R9M at 200hz on the track: https://www.youtube.com/watch?v=RL9pvI6fkeE
 
 ## Hardware
