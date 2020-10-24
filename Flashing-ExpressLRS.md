@@ -88,9 +88,9 @@ Before flashing, disable 'Readout Protection'.  To do this download the [ST-LINK
 
 The R9MM / Mini can be flashed via two different methods, depending on what hardware you have available:
 
-1. _"I have an FTDI (usb -> serial adapter), or a flight controller with a 3.3V pad"_ - Use [THIS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter) method
+1. **Easiest:** _"I have an FTDI (usb -> serial adapter), or a flight controller with a 3.3V pad"_ - Use [THIS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter) method
 
-2. _"I have an STLink v2 and have no problems with soldering patch to tiny pads in between SMD components"_ - Use [THIS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2) method
+2. **Difficult, but slightly faster:** _"I have an STLink v2 and have no problems with soldering patch to tiny pads in between SMD components"_ - Use [THIS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2) method
 
 **NOTE:** After connecting RX (A10) and TX (A9) to a flight controller and setting up the receiver with the CRSF serial protocol, the `env:FrSky` target may now be used for future uploads through [Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough).
 
