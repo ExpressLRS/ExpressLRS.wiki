@@ -25,7 +25,7 @@ Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Na
 
 For now, you still need to compile a copy of ExpressLRS.  Eventually, there will be a release binary to download.
 
-Unless you have a QX7 or other Radio which allows a selectable baud-rate of 115200 you WILL need to do the resistor mod to enable 400k baud on the R9M https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS#inverter-mod-to-enable-400k-baud-2018-version-only
+Unless you have a QX7 or other Radio which allows a selectable baud-rate of `115200` you **WILL** need to do the resistor mod to enable `400k` baud on the (R9M 2018)[https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS#inverter-mod-to-enable-400k-baud-2018-version-only]
 
 Here is a 2min demo showing the steps below https://youtu.be/DG3f-lnNlms
 
@@ -35,7 +35,7 @@ Compile a copy of ExpressLRS and copy `AlessandroAU\ExpressLRS\src\.pio\build\Fr
 
 Flash `r9m_elrs_bl.frk` to your module, then flash `firmware.elrs`.  You should now hear the ELRS startup tones and you are finished.
 
-### Flashing with STLink 💻 
+### Flashing with STLink 💻 (deprecated)
 
 If you're the type of person that prefers a youtube video rather than written instructions, please see: https://www.youtube.com/watch?v=OyChwqE3Q0I otherwise, follow the instructions below.
 
