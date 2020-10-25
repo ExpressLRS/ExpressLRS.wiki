@@ -45,6 +45,7 @@ You are welcome to
 | TTGO  | TX   | LoRa v2   | power output 50mW |
 | FrSky | RX   | R9mm      |       |
 | FrSky | RX   | R9mini    |       |
+| FrSky | RX   | R9mx      |       |
 
 :information_desk_person: Please check our wiki page on [hardware support](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware)!
 
@@ -54,7 +55,6 @@ You are welcome to
 
 | Brand | Type | Name                   |
 | ----- | ---- | ---------------------- |
-| FrSky | RX   | R9mx                   |
 | FrSky | TX   | R9M Lite __Pro__       |
 
 🐰 Please [join the discord](https://github.com/AlessandroAU/ExpressLRS/wiki#community) to extend hardware support.
