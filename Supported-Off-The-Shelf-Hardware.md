@@ -11,6 +11,8 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 - [FrSky R9mm and R9 mini](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#frsky-r9-mini-or-r9mm)
 
+- [FrSky R9mx](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#frsky-r9mx)
+
 ## Supported TX Modules
 
 ### FrSky R9M (2018 & 2019 model)
@@ -75,11 +77,11 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 ## Supported RX Modules
 
 ### FrSky R9 Mini, or R9MM
-<img src="https://oscarliang.com/ctt/uploads/2018/10/r9mm-mini-rx-receiver-difference-closeup-silkscreen.jpg" width="80%">
+<img src="https://oscarliang.com/ctt/uploads/2018/10/r9mm-mini-rx-receiver-difference-closeup-silkscreen.jpg" width="40%">
 
-* Uses the STM32F301, and the sx1276
+* Uses the STM32F301, and the SX1276
 
-* STLink v2 required for flashing firmware
+* STLink v2 Flashing
 
 * Firmware cannot be flashed back to FrSky after flashing ExpressLRS (one-way trip)
 
@@ -87,11 +89,20 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 * Works out of the box, with minimal soldering required, however, the pads for flashing can be difficult to solder to.
 
-* Where to buy: local RC groups will be your best bet.
-
 Example wiring to FC uses ch3 and ch4 on the r9mm to connect to FC's RX and TX:
 ![](https://cdn.discordapp.com/attachments/596350022191415320/716345659871068160/received_2602162796671070.png)
 
-## Transmitters (that require hardware modification)
+### FrSky R9mx
+<img src="https://i3.wp.com/ae01.alicdn.com/kf/Hbcd4a4bf07cd45ac8f5162a4038cd2d0h/New-FrSky-R9-MX-Access-Protocol-Supports-OTA-Functions-Receiver-upgrade-R9MM-R9MINI-for-FPV-Racing.jpg_640x640.jpg" width="40%">
 
+* Uses the STM32L433, and the SX1276
 
+* STLink v2 Flashing
+
+* Firmware cannot be flashed back to FrSky after flashing ExpressLRS (one-way trip)
+
+* Features IPEX 1 (meaning compatible with TBS immortal T antennas)
+
+RX and TX pads are shown in this image
+
+<img src="https://media.discordapp.net/attachments/738450139693449258/769995630784675880/unknown.png?width=970&height=1455" width="40%">
