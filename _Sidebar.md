@@ -10,6 +10,7 @@
 - [Binding](Binding)
 # Other Software 
 - [FTDI Flashing](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter)
+- [STLink v2 Flashing](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2)
 - [Betaflight Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough)
 - [User Defines](User-Defines)
 # Hardware
