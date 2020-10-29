@@ -20,11 +20,11 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 * Uses the STM32F301, and the sx1276 with a power amp
 
-* STLink v2 required for flashing firmware
+* STLink v2 AND openTX flashing
 
-* Firmware cannot be flashed back to FrSky after flashing ExpressLRS (one-way trip)
+* The firmware CAN be flashed back as the new firmware no longer overwrites the bootloader but just adds a second one
 
-* Supports a number of power levels, up to a max of 2W
+* Supports a number of power levels, up to a max of 1W
 
 * Only supports 115200 baud between OpenTX and the module, [unless you do an "inverter mod", which is as simple as adding a pullup resistor.](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS#inverter-mod-to-enable-400k-baud)
 
