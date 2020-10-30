@@ -16,8 +16,7 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 ## Supported TX Modules
 
 ### FrSky R9M (2018 & 2019 model)
-<img src="https://www.frsky-rc.com/wp-content/uploads/2017/07/R9M1-F.jpg" width="30%">
-<img src="https://www.frsky-rc.com/wp-content/uploads/2017/07/R9M-2019-0.jpg" width="30%">
+<img src="https://cdn.discordapp.com/attachments/738450139693449258/771835957346566144/image0.jpg" width="40%">
 
 * Uses the STM32F301, and the sx1276 with a power amp
 
