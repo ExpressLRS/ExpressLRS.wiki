@@ -3,5 +3,5 @@
 2. Connect your STLink v2 to the 4 small pads GND, DIO (Data), CLK (Clock), 3.3V:
 <img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/Doc/r9mm_mini_pinout.png" width="50%">
 
-3. Select the `env:FrSky_RX_R9MM_R9MINI_via_STLINK` **In VisualStudio** target and `Upload`.
+3. Select the `env:FrSky_RX_R9MM_R9MINI_via_STLINK` in ** VisualStudio** target and `Upload`.
 4. After connecting RX (A10) and TX (A9) to a flight controller and setting up the receiver with the CRSF serial protocol, the `env:FrSky` target may now be used for future uploads through [Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough).
