@@ -90,7 +90,8 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 * Works out of the box, with minimal soldering required, however, the pads for flashing can be difficult to solder to.
 
 Example wiring to FC uses ch3 and ch4 on the r9mm to connect to FC's RX and TX:
-![](https://cdn.discordapp.com/attachments/596350022191415320/716345659871068160/received_2602162796671070.png)
+
+<img src="https://media.discordapp.net/attachments/738450139693449258/771835630426128444/image0.png" width="40%">
 
 ### FrSky R9mx
 <img src="https://i3.wp.com/ae01.alicdn.com/kf/Hbcd4a4bf07cd45ac8f5162a4038cd2d0h/New-FrSky-R9-MX-Access-Protocol-Supports-OTA-Functions-Receiver-upgrade-R9MM-R9MINI-for-FPV-Racing.jpg_640x640.jpg" width="40%">
