@@ -106,4 +106,4 @@ Example wiring to FC uses ch3 and ch4 on the r9mm to connect to FC's RX and TX:
 
 RX and TX pads are shown in this image
 
-<img src="https://cdn.discordapp.com/attachments/738450139693449258/771846339176824872/image0.jpg" width="60%">
+<img src="https://cdn.discordapp.com/attachments/738450139693449258/771846339176824872/image0.jpg" width="50%">
