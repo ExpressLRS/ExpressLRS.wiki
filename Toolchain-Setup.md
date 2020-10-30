@@ -13,6 +13,23 @@ Please
 2. 📂 **Open** vscode, and click on the "__Extensions__" icon in the toolbar on the right (see [Managing Extensions](https://code.visualstudio.com/docs/editor/extension-gallery) 📘)
 3. 🔎 In the search box, enter `platformio`, and **install** the **extension** (see [the `pio install` documentation](https://platformio.org/install/ide?install=vscode) 📚)
 
+## Git
+
+We recommend using VSCode's built-in Git client, as it requires the least 3rd party software 🤖.
+
+1. 🔽 **Download** a copy of [git](https://git-scm.com/downloads) (this is also needed for `PlatformIO`)
+2. Install `git`, click **yes** to the default options (there are a **LOT** 💯)
+
+## Cloning
+* In VSCode open the `command pallete` (using `Cmd+Shift+P` on MacOS or `Ctrl+Shift+P` on Windows)
+* Enter `Git: Clone` 
+
+<img src="https://cdn.discordapp.com/attachments/738450139693449258/771844893642457128/Screen_Shot_2020-10-30_at_2.15.56_PM.png" width=40%>
+
+* Click that! 👈 
+* Then, enter ExpressLRS Repo URL -> `https://github.com/AlessandroAU/ExpressLRS.git` 💻 
+* Choose a folder for ExpressLRS. 📂 
+
 ## ✅ Done, toolchain installed! 
 
-🤜 [Next Up: Installing a Git Client](Installing-a-Git-Client)
+🤜 [Next Up: Flashing-ExpressLRS](Flashing-ExpressLRS)
