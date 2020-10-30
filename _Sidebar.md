@@ -4,7 +4,6 @@
 
 # Quick Start
 - [Toolchain Setup](Toolchain-Setup)
-- [Installing Git](Installing-A-Git-Client)
 - [Flashing ExpressLRS](Flashing-ExpressLRS)
 - [OpenTX and Betaflight Setup](OpenTX-and-Betaflight-Setup)
 - [Binding](Binding)
