@@ -1,8 +1,6 @@
 # How to Flash ExpressLRS?
 
-Once you had the time of your life by
-
- * 🧰 setting up the [toolchain](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO))
+Once you had the time of your life by setting up the [toolchain](https://github.com/AlessandroAU/ExpressLRS/wiki/Downloading-and-setting-up-the-toolchain-(VSCode-and-PlatformIO)) 🧰 
 
 you are **ready** to ⚡ ExpressLRS to supported [hardware](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware).
 
