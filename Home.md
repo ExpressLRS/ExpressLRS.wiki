@@ -17,7 +17,7 @@
 * Can be flashed onto **existing hardware** (`Frsky R9M`) or **custom PCBs** can be made.
 * Runs at up to 250hz (or down to 50hz) updates per second (transmission rate) depending on your preference of **range or low latency**:
   * At 868/915 MHz a packet rate of **up to 200 Hz** is supported. Stick latency can be low as 6.5ms as seen on firmware with `crsfshot` (aka `OpenTX 2.4` mixer scheduling) support. 🧠 
-  * At **2.4 GHz** up to 250 Hz is supported (with plans to extend this to 500 Hz once `OpenTX` has the support added). 🚤 
+  * At **2.4 GHz** up to 500 Hz is supported (only on 2.3.10). 🚤 
   * Due to the optimized packet structure **only basic telemetry** that gives up/downlink information is currently supported. ⚠️
 
 ## Build Status
@@ -39,7 +39,7 @@ You are welcome to
 
 | Brand | Type | Name      | Notes |
 | ----- | ---- | --------- | ----- |
-| FrSky | TX   | R9M       | 2018 and 2019 versions, up to 2W (serious cooling needed, not recommended as its easy to fry the module at this high power output) ⚠️ |
+| FrSky | TX   | R9M       | 2018 and 2019 versions, up to 1W |
 | FrSky | TX   | R9M Lite  | output power in accordance to chip specification 50mW |
 | TTGO  | TX   | LoRa v1   | __not__ recommended due to lower than specification power output ~10mW |
 | TTGO  | TX   | LoRa v2   | power output 50mW |
