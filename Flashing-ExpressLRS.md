@@ -26,7 +26,7 @@ Here is a 2min demo showing the steps below https://youtu.be/DG3f-lnNlms
 
 An updated build of Opentx will be required to flash the .elrs file https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/OpenTX
 
-Compile a copy of ExpressLRS and copy `AlessandroAU\ExpressLRS\src\.pio\build\Frsky_TX_R9M_via_STLINK\firmware.elrs` along with https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/bootloader/r9m_elrs_bl.frk onto the SD card.
+Compile a copy of ExpressLRS and copy `AlessandroAU\ExpressLRS\src\.pio\build\Frsky_TX_R9M_via_STLINK\firmware.elrs` along with https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/bootloader/r9m_elrs_bl.frk onto the SD card.  **DO NOT RIGHT CLICK AND DOWNLOAD r9m_elrs_bl.frk AS FLASHING WILL NO WORK.  DOWNLOAD OR CLONE THE REPO. **
 
 Flash `r9m_elrs_bl.frk` to your module, then flash `firmware.elrs`.  You should now hear the ELRS startup tones and you are finished.
 
