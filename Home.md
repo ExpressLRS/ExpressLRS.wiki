@@ -62,10 +62,9 @@ You are welcome to
 ## Software Installation/Quick Start
 
 1. [Toolchain Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-Setup) :robot:
-2. [Installing a Git Client and Cloning](https://github.com/AlessandroAU/ExpressLRS/wiki/Installing-a-Git-Client) :fork_and_knife:
-3. [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) 🧑‍✈️ 
-4. [Transmitter and Flight Controller Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup) :seat:
-5. [Binding](https://github.com/AlessandroAU/ExpressLRS/wiki/Binding) [🛫](https://github.com/AlessandroAU/ExpressLRS/wiki/_Binding-Phrases)
+2. [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) 🧑‍✈️ 
+3. [Transmitter and Flight Controller Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup) :seat:
+4. [Binding](https://github.com/AlessandroAU/ExpressLRS/wiki/Binding) [🛫](https://github.com/AlessandroAU/ExpressLRS/wiki/_Binding-Phrases)
 
 ## Custom Hardware 
 
