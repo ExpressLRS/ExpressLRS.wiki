@@ -30,5 +30,6 @@ If you have an `OpenTX` Transmitter, you can now flash your RX's bootloader than
 3. Plugin FC (but **DON'T** power RX) ✊ 
 4. Upload ELRS using the `env:FrSky_r9mm_via_Betaflight_Passthrough` Target in PIO (Make sure you are disconnected from configurator!) ⚡ 
 5. When PIO asks for Bootloader, power on RX (do not press button) 🔛  
+<img src="https://media.discordapp.net/attachments/738450139693449258/773627401929883710/09-upload-wait.png" width ="40%">
 
 **Done!** Your RX should now be bound to your TX. Go Fly! 🚁 
