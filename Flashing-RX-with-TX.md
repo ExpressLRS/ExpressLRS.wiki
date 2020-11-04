@@ -22,7 +22,7 @@ If you have an `OpenTX` Transmitter, you can now flash your RX's bootloader than
 
 **Then EITHER**
 
-3. Hold the RX button when plugging the FC into the RX 🔌 
+3. Hold the RX button when plugging the FC into the USB 🔌 
 4. Upload ELRS using the `env:FrSky_r9mm_via_Betaflight_Passthrough Target` in PIO (Make sure you are disconnected from configurator!) ⬆️  
 
 **OR (Telemetry can be Enabled)**
