@@ -2,7 +2,7 @@
 
 # Flashing RXs with a TX
 
-If you have an `OpenTX` Transmitter, you can now flash your RX's bootloader thank's to PeHo's updated bootloader 🔥
+If you have an `OpenTX` Transmitter, you can now flash your RX's bootloader thank's to Cruwaller's updated bootloader 🔥
 
 ## Flashing Bootloader
 
