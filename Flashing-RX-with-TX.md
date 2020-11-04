@@ -18,7 +18,7 @@ If you have an `OpenTX` Transmitter, you can now flash your RX's bootloader than
 1. Connect RX to FC using "ELRS CRSF wiring"
 <img src="https://media.discordapp.net/attachments/738450139693449258/771835630426128444/image0.png" width="30%">
 
-2. Configure serial port, CRSF and **disable Telemetry** for now ⚠️ 
+2. Configure serial port: choose `CRSF` and **disable `Telemetry`** for now ⚠️ 
 
 **Then EITHER**
 
@@ -28,7 +28,7 @@ If you have an `OpenTX` Transmitter, you can now flash your RX's bootloader than
 **OR (Telemetry can be Enabled)**
 
 3. Plugin FC (but **DON'T** power RX) ✊ 
-4. Upload ELRS using the `env:FrSky_r9mm_via_Betaflight_Passthrough` Target in PIO (Make sure you are disconnected from configurator!) ⚡ 
+4. Upload ELRS using the `env:FrSky_r9mm_via_Betaflight_Passthrough` Target in PIO (Make sure you are disconnected from configurator!) 💾  
 5. When PIO asks for Bootloader, power on RX (do not press button) 🔛  
 
 **Done!** Your RX should now be bound to your TX. Go Fly! 🚁 
