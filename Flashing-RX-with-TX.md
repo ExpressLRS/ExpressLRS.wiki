@@ -4,6 +4,7 @@
 
 If you have an `OpenTX` Transmitter, you can now flash your RX's bootloader thank's to Cruwaller's updated bootloader 🔥
 
+
 ## Flashing Bootloader
 
 1. Copy [`r9mm_elrs_bl.frk`](https://github.com/AlessandroAU/ExpressLRS/src/bootloader) to your TX's SD Card 👭 
