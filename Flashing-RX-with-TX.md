@@ -1,9 +1,12 @@
 **(WIP)**
+
 # Flashing RXs with a TX
+
 If you have an `OpenTX` Transmitter, you can now flash your RX's bootloader thank's to PeHo's updated bootloader 🔥
 
 ## Flashing Bootloader
-1. Copy (`r9mm_elrs_bl.frk`)[https://github.com/AlessandroAU/ExpressLRS/src/bootloader] to your TX's SD Card.
+
+1. Copy [`r9mm_elrs_bl.frk`](https://github.com/AlessandroAU/ExpressLRS/src/bootloader) to your TX's SD Card.
 2. Wire the R9mm to the handset using `S.Port` as shown in the image below (black - `GND`, red - `5V`, yellow - `S.Port`) 
 <img src="https://cdn.discordapp.com/attachments/738450139693449258/773619053742522368/01-wiring.png" width="40%">
 
@@ -11,6 +14,7 @@ If you have an `OpenTX` Transmitter, you can now flash your RX's bootloader than
 4. Unplug RX from the Transmitter
 
 ## Flashing ELRS
+
 1. Connect RX to FC using ELRS CRSF wiring
 <img src="https://media.discordapp.net/attachments/738450139693449258/771835630426128444/image0.png" width="30%">
 
@@ -19,12 +23,12 @@ If you have an `OpenTX` Transmitter, you can now flash your RX's bootloader than
 **Then EITHER**
 
 3. Hold the RX button when plugging the FC into the RX
-4. Upload ELRS using the env:FrSky_r9mm_via_Betaflight_Passthrough Target in PIO (Make sure you are disconnected from BF configurator!) ⚡ 
+4. Upload ELRS using the `env:FrSky_r9mm_via_Betaflight_Passthrough Target` in PIO (Make sure you are disconnected from configurator!) ⚡ 
 
 **OR (Telemetry can be Enabled)**
 
 3. Plugin FC (but **DON'T** power RX)
-4. Upload ELRS using the env:FrSky_r9mm_via_Betaflight_Passthrough Target in PIO (Make sure you are disconnected from BF configurator!)
+4. Upload ELRS using the `env:FrSky_r9mm_via_Betaflight_Passthrough` Target in PIO (Make sure you are disconnected from configurator!)
 5. When PIO asks for Bootloader, power on RX (do not press button) ⚡ 
 
 **Done!** Your RX should now be bound to your TX. Go Fly!
