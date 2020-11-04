@@ -8,7 +8,7 @@ If you have an `OpenTX` Transmitter, you can now flash your RX's bootloader than
 
 1. Copy [`r9mm_elrs_bl.frk`](https://github.com/AlessandroAU/ExpressLRS/src/bootloader) to your TX's SD Card 👭 
 2. Wire the R9mm to the handset using `S.Port` as shown in the image below (⚫  - `GND`, 🔴  - `5V`, 🟡  - `S.Port`) 
-<img src="https://cdn.discordapp.com/attachments/738450139693449258/773619053742522368/01-wiring.png" width="40%">
+<img src="https://cdn.discordapp.com/attachments/738450139693449258/773630998822780948/image0.jpg" width="40%">
 
 3. Flash the `.frk` using `S.port` flashing on the TX ⚡ 
 4. Unplug RX from the Transmitter ✂️ 
