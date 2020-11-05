@@ -35,7 +35,7 @@ Also for faster access to the LUA script you can copy the "ELRS.lua" file onto t
 ![](https://drive.google.com/uc?export=download&id=1F2znc-2ISbtNQpIX_OOZN17QqJAKeGBz)
 
 
-![](https://drive.google.com/uc?export=download&id=1I09w0b3cGdLqQPZv1CPy7ErugZKXEnih)
+![](https://cdn.discordapp.com/attachments/738450139693449258/773821440675545098/20201105_072819.jpg)
 
 
 ## Betaflight
