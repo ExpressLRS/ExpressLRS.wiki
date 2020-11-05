@@ -1,12 +1,10 @@
-**(WIP)**
-
 # Flashing RXs with a TX
 
 If you have an `OpenTX` Transmitter, you can now flash your RX's bootloader thank's to Cruwaller's updated bootloader 🔥
 
 ## Flashing Bootloader
 
-1. Copy [`r9mm_elrs_bl.frk`](https://github.com/AlessandroAU/ExpressLRS/src/bootloader) to your TX's SD Card 👭 
+1. Copy [`r9mm_elrs_bl.frk`](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/bootloader/r9mm_elrs_bl.frk) to your TX's SD Card 👭 
 2. Wire the R9mm to the handset using `S.Port` as shown in the image below (⚫  - `GND`, 🔴  - `5V`, 🟡  - `S.Port`) 
 <img src="https://cdn.discordapp.com/attachments/738450139693449258/773630998822780948/image0.jpg" width="40%">
 
