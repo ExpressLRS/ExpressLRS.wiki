@@ -27,9 +27,9 @@ Copy the [ExLRS Lua Script](https://github.com/AlessandroAU/ExpressLRS/tree/mast
 ![](https://cdn.discordapp.com/attachments/738450139693449258/738561062374211625/6E7C3B50-5C58-4690-BC6F-3C9D45C35E42_1_105_c.jpeg)
 
 Also for faster access to the LUA script you can copy the "ELRS.lua" file onto the "Scripts/Tools" folder on SD Card, and Long Press the "SYS" button (for T16 or similar Radios) or the "Menu" button (for Taranis X9D or similar Radios) to access the Tools Menu where you can find ELRS script ready to run with only one click.
-(https://drive.google.com/file/d/1Ni0-DXC8E8-iMwA2qQ9zIFUFWmQGkFZN/view?usp=sharing)
-(https://drive.google.com/file/d/1F2znc-2ISbtNQpIX_OOZN17QqJAKeGBz/view?usp=sharing)
-(https://drive.google.com/file/d/1I09w0b3cGdLqQPZv1CPy7ErugZKXEnih/view?usp=sharing)
+![](https://drive.google.com/file/d/1Ni0-DXC8E8-iMwA2qQ9zIFUFWmQGkFZN/view?usp=sharing)
+![](https://drive.google.com/file/d/1F2znc-2ISbtNQpIX_OOZN17QqJAKeGBz/view?usp=sharing)
+![](https://drive.google.com/file/d/1I09w0b3cGdLqQPZv1CPy7ErugZKXEnih/view?usp=sharing)
 
 ## Betaflight
 
