@@ -15,5 +15,5 @@ Easy - connect a **500 ohm resistor** between the `3.3V` and inverter pin as sho
 
 ## Transmitter Notes
 
-- `X9D` **only** does 400 kbit/s and __does not allow__ lowering the baud rate to 115200 bit/s - **modification is required** 🙅 
+- `X9D` **only** does 400 kbit/s and __does not allow__ lowering the bitrate to 115200 bit/s - **modification is required** 🙅 
 - `QX7` allows configuration of the bitrate in the OpenTX hardware menu.  ELRS will work fine using 115200 bit/s but the **modification is [required](https://blog.seidel-philipp.de/fixed-inverter-mod-for-tbs-crossfire-and-frsky-qx7/)** for 400 kbit/s 🙅‍♀️ 
