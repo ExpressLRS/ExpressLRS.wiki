@@ -14,6 +14,7 @@
 - [User Defines](User-Defines)
 # Hardware
 - [Supported HW](Supported-Off-The-Shelf-Hardware)
+- [Resistor Mod](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018)
 - [TTGO LoRa](Supported-Off-The-Shelf-Hardware#ttgo-lora-v1)
 - [DIY TX](Building-an-Esp-based-Tx)
 - [DIY RX](Building-an-Esp-Rx)
