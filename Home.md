@@ -61,7 +61,7 @@ You are welcome to
 
 ## Software Installation/Quick Start
 
-1. [Toolchain Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-Setup) :robot:
+1. [Toolchain Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-and-Git-Setup) :robot:
 2. [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) 🧑‍✈️ 
 3. [Transmitter and Flight Controller Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup) :seat:
 4. [Binding](https://github.com/AlessandroAU/ExpressLRS/wiki/Binding) [🛫](https://github.com/AlessandroAU/ExpressLRS/wiki/_Binding-Phrases)
