@@ -26,7 +26,7 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 * Supports a number of power levels, up to a max of 1W
 
-* Only supports 115200 baud between OpenTX and the module, [unless you do an "inverter mod", which is as simple as adding a pullup resistor.](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS#inverter-mod-to-enable-400k-baud)
+* Only supports 115200 baud between OpenTX and the module, [unless you do an "inverter mod", which is as simple as adding a pullup resistor.](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018)
 
   * The X9D only does 400k and does not allow lowering the baud rate to 115200. **The inverter mod is mandatory**.
 
