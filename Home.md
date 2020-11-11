@@ -43,9 +43,10 @@ You are welcome to
 | FrSky | TX   | R9M Lite  | output power in accordance to chip specification 50mW |
 | TTGO  | TX   | LoRa v1   | __not__ recommended due to lower than specification power output ~10mW |
 | TTGO  | TX   | LoRa v2   | power output 50mW |
-| FrSky | RX   | R9mm      |       |
-| FrSky | RX   | R9mini    |       |
-| FrSky | RX   | R9mx      |       |
+| FrSky | RX   | R9mm      | IPEX4 antenna       |
+| FrSky | RX   | R9mini    | IPEX antenna      |
+| FrSky | RX   | R9mx      | more fragile than r9mm    |
+| FrSky | RX   | R9slim+      | right antenna only       |
 
 :information_desk_person: Please check our wiki page on [hardware support](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware)!
 
