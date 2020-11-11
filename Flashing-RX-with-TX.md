@@ -21,4 +21,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 4. **Disconnect** the configurator, but leave it open (press the `Disconnect` button) 🟥 
 5. **Upload** firmware using the `env:FrSky_r9mm_via_Betaflight_Passthrough` Target in `platformio` ⬆️  
 
+## Updating
+Updating is simple, just upload the latest firmware using the `env:FrSky_r9mm_via_Betaflight_Passthrough` target in `platformio` 
+
 **Done!** Your receiver should now be bound to your transmitter. Go Fly! 🚁 
