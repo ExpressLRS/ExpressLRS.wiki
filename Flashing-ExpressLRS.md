@@ -33,9 +33,10 @@ For now, [flashing with an STLink V2](https://github.com/AlessandroAU/ExpressLRS
 
 ## FrSky RXes
 
-The R9MM / Mini can be flashed via many methods depending on available hardware and preferences. However, **[Flashing with a TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-RX-with-TX)** is the current easiest method.
+- The R9MM / Mini can be flashed via many methods depending on available hardware and preferences. However, **[Flashing with a TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-RX-with-TX)** is the current easiest method.
 
-**NOTE:** After connecting RX (A10) and TX (A9) to a flight controller and setting up the receiver with the CRSF serial protocol, the `env:FrSky` target may now be used for future uploads through [Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough).
+- The R9MX can be flashed using similar methods to the R9MM / Mini, and again **[Flashing with a TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9mx-with-TX)** is the current easiest method.
+
 
 ## ✅ Congratulations! You are getting close!
 
