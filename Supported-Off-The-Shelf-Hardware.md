@@ -83,7 +83,8 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 * Uses the STM32F301, and the SX1276
 
-* OpenTX passthrough flash
+* STLink v2 / OpenTX passthrough flashing
+all: Firmware can be flashed back to FrSky after flashing ExpressLRS << *IF* OpenTX passthrough is used
 
 * Firmware can be flashed back to FrSky after flashing ExpressLRS
 
