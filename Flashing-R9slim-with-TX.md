@@ -17,9 +17,9 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 <img src="https://media.discordapp.net/attachments/738450139693449258/775492927568216094/20201110_004928.jpg" width="40%">
 
 2. **Configure** serial port for `Crossfire` using the configurator "like usually" ⚔️ 
-3. **Hold the button** on the receiver when plugging the flight controller into the `USB` port 🔌
-4. **Disconnect** the configurator, but leave it open (press the `Disconnect` button) 🟥 
-5. **Upload** firmware using the `env:Frsky_RX_R9SLIMPLUS_via_BetaflightPassthrough` Target in `platformio` ⬆️  
+3. **Disconnect** the configurator and **unplug** the flight controller 🟥 
+4. **Upload** firmware using the `env:Frsky_RX_R9MX_via_BetaflightPassthrough` Target in `platformio` ⬆️  
+5. **Plug** the flight controller in when PIO says `Attempting to reboot into bootloader`, and power the RX 🔌
 
 ## Antenna Wiring
 Currently, **only** the `right antenna` works with ELRS❗ 
