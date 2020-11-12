@@ -37,6 +37,8 @@ For now, [flashing with an STLink V2](https://github.com/AlessandroAU/ExpressLRS
 
 - The R9MX can be flashed using similar methods to the R9MM / Mini, and again **[Flashing with a TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9mx-with-TX)** is the current easiest method.
 
+- The R9 Slim+ can also be **[flashed using a TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9slim-with-TX)**.
+
 
 ## ✅ Congratulations! You are getting close!
 
