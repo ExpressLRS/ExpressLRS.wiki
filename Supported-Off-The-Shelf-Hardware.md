@@ -13,7 +13,7 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 - [FrSky R9mx](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#frsky-r9mx)
 
-- [FrSkyR9 slim](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#FrSkyR9-slim)
+- [FrSky R9sLim](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#frsky-r9slim)
 
 ## Supported TX Modules
 
