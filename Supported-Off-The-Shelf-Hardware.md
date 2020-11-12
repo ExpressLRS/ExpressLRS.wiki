@@ -95,7 +95,7 @@ Example wiring to FC uses ch3 and ch4 on the r9mm to connect to FC's RX and TX:
 
 <img src="https://media.discordapp.net/attachments/738450139693449258/771835630426128444/image0.png" width="50%">
 
-[FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-RX-with-TX)
+[FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX)
 
 ## FrSky R9mx
 <img src="https://i3.wp.com/ae01.alicdn.com/kf/Hbcd4a4bf07cd45ac8f5162a4038cd2d0h/New-FrSky-R9-MX-Access-Protocol-Supports-OTA-Functions-Receiver-upgrade-R9MM-R9MINI-for-FPV-Racing.jpg_640x640.jpg" width="40%">
