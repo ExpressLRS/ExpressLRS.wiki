@@ -19,9 +19,9 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 2. **Configure** serial port for `Crossfire` using the configurator "like usually" ⚔️ 
 3. **Hold the button** on the receiver when plugging the flight controller into the `USB` port 🔌
 4. **Disconnect** the configurator, but leave it open (press the `Disconnect` button) 🟥 
-5. **Upload** firmware using the `env:FrSky_r9mm_via_Betaflight_Passthrough` Target in `platformio` ⬆️  
+5. **Upload** firmware using the `env:Frsky_RX_R9MM_R9MINI_via_BetaflightPassthrough` Target in `platformio` ⬆️  
 
 ## Updating
-Updating is simple, just upload the latest firmware using the `env:FrSky_r9mm_via_Betaflight_Passthrough` target in `platformio` 
+Updating is simple, just upload the latest firmware using the `env:Frsky_RX_R9MM_R9MINI_via_BetaflightPassthrough` target in `platformio` 
 
 **Done!** Your receiver should now be bound to your transmitter. Go Fly! 🚁 
