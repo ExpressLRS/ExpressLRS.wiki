@@ -76,7 +76,7 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 ## Supported RX Modules
 
-### FrSky R9 Mini, or R9MM
+## FrSky R9 Mini, or R9MM
 <img src="https://oscarliang.com/ctt/uploads/2018/10/r9mm-mini-rx-receiver-difference-closeup-silkscreen.jpg" width="40%">
 
 * Uses the STM32F301, and the SX1276
@@ -93,12 +93,12 @@ Example wiring to FC uses ch3 and ch4 on the r9mm to connect to FC's RX and TX:
 
 <img src="https://media.discordapp.net/attachments/738450139693449258/771835630426128444/image0.png" width="50%">
 
-### FrSky R9mx
+## FrSky R9mx
 <img src="https://i3.wp.com/ae01.alicdn.com/kf/Hbcd4a4bf07cd45ac8f5162a4038cd2d0h/New-FrSky-R9-MX-Access-Protocol-Supports-OTA-Functions-Receiver-upgrade-R9MM-R9MINI-for-FPV-Racing.jpg_640x640.jpg" width="40%">
 
 * Uses the STM32L433, and the SX1276
 
-* STLink v2 Flashing
+* STLink v2 / OpenTX passthrough flashing
 
 * Firmware cannot be flashed back to FrSky after flashing ExpressLRS (one-way trip)
 
@@ -107,3 +107,24 @@ Example wiring to FC uses ch3 and ch4 on the r9mm to connect to FC's RX and TX:
 RX and TX pads are shown in this image
 
 <img src="https://cdn.discordapp.com/attachments/738450139693449258/771846339176824872/image0.jpg" width="50%">
+
+## FrSky R9slim
+
+<img src="https://cdn.discordapp.com/attachments/738450139693449258/776551470832287754/image0.jpg" width="50%">
+
+* Uses the STM32L433, and the SX1276
+
+* OpenTX passthrough flashing (using s-port)
+
+* Firmware can be flashed back as we don’t overwrite the bootloader
+
+* Currently one antenna is supported at a time (no diversity) working on improving
+
+Here are the diagrams necessary
+
+<img src="https://cdn.discordapp.com/attachments/738450139693449258/776552921663275058/image0.jpg" width="50%">
+
+<img src="https://cdn.discordapp.com/attachments/738450139693449258/776552910804484106/image0.jpg" width="50%">
+
+
+
