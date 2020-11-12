@@ -93,6 +93,8 @@ Example wiring to FC uses ch3 and ch4 on the r9mm to connect to FC's RX and TX:
 
 <img src="https://media.discordapp.net/attachments/738450139693449258/771835630426128444/image0.png" width="50%">
 
+[FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9slim-with-TX)
+
 ## FrSky R9mx
 <img src="https://i3.wp.com/ae01.alicdn.com/kf/Hbcd4a4bf07cd45ac8f5162a4038cd2d0h/New-FrSky-R9-MX-Access-Protocol-Supports-OTA-Functions-Receiver-upgrade-R9MM-R9MINI-for-FPV-Racing.jpg_640x640.jpg" width="40%">
 
@@ -100,13 +102,15 @@ Example wiring to FC uses ch3 and ch4 on the r9mm to connect to FC's RX and TX:
 
 * STLink v2 / OpenTX passthrough flashing
 
-* Firmware cannot be flashed back to FrSky after flashing ExpressLRS (one-way trip)
+* Firmware can be flashed back to FrSky after flashing ExpressLRS
 
 * Features IPEX 1 (meaning compatible with TBS immortal T antennas)
 
 RX and TX pads are shown in this image
 
 <img src="https://cdn.discordapp.com/attachments/738450139693449258/771846339176824872/image0.jpg" width="50%">
+
+[FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9mx-with-TX)
 
 ## FrSky R9slim
 
@@ -125,6 +129,8 @@ Here are the diagrams necessary
 <img src="https://cdn.discordapp.com/attachments/738450139693449258/776552921663275058/image0.jpg" width="50%">
 
 <img src="https://cdn.discordapp.com/attachments/738450139693449258/776552910804484106/image0.jpg" width="50%">
+
+[FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9slim-with-TX)
 
 
 
