@@ -33,7 +33,7 @@ For now, [flashing with an STLink V2](https://github.com/AlessandroAU/ExpressLRS
 
 ## FrSky RXes
 
-- The R9MM / Mini can be flashed via many methods depending on available hardware and preferences. However, **[Flashing with a TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-RX-with-TX)** is the current easiest method.
+- The R9MM / Mini can be flashed via many methods depending on available hardware and preferences. However, **[Flashing With TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX)** is the current easiest method.
 
 - The R9MX can be flashed using similar methods to the R9MM / Mini, and again **[Flashing with a TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9mx-with-TX)** is the current easiest method.
 
