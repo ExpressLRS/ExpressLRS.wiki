@@ -94,7 +94,7 @@ all: Firmware can be flashed back to FrSky after flashing ExpressLRS << *IF* Ope
 
 Example wiring to FC uses ch3 and ch4 on the r9mm to connect to FC's RX and TX:
 
-<img src="https://media.discordapp.net/attachments/738450139693449258/771835630426128444/image0.png" width="50%">
+<img src="https://cdn.discordapp.com/attachments/738450139693449258/776902235098447972/image0.png" width="50%">
 
 [FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX) **It is very important that RX goes to TX and TX goes to RX**
 
@@ -111,7 +111,7 @@ Example wiring to FC uses ch3 and ch4 on the r9mm to connect to FC's RX and TX:
 
 RX and TX pads are shown in this image
 
-<img src="https://cdn.discordapp.com/attachments/738450139693449258/771846339176824872/image0.jpg" width="50%">
+<img src="https://cdn.discordapp.com/attachments/738450139693449258/776903210455138334/image0.jpg" width="50%">
 
 [FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9mx-with-TX) **It is very important that RX goes to TX and TX goes to RX **
 
