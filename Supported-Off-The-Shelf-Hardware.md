@@ -96,7 +96,7 @@ Example wiring to FC uses ch3 and ch4 on the r9mm to connect to FC's RX and TX:
 
 <img src="https://media.discordapp.net/attachments/738450139693449258/771835630426128444/image0.png" width="50%">
 
-[FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX)
+[FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX) **It is very important that RX goes to TX and TX goes to RX**
 
 ## FrSky R9mx
 <img src="https://i3.wp.com/ae01.alicdn.com/kf/Hbcd4a4bf07cd45ac8f5162a4038cd2d0h/New-FrSky-R9-MX-Access-Protocol-Supports-OTA-Functions-Receiver-upgrade-R9MM-R9MINI-for-FPV-Racing.jpg_640x640.jpg" width="40%">
@@ -113,7 +113,7 @@ RX and TX pads are shown in this image
 
 <img src="https://cdn.discordapp.com/attachments/738450139693449258/771846339176824872/image0.jpg" width="50%">
 
-[FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9mx-with-TX)
+[FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9mx-with-TX) **It is very important that RX goes to TX and TX goes to RX **
 
 ## FrSky R9slim
 
@@ -133,7 +133,7 @@ Here are the diagrams necessary
 
 <img src="https://cdn.discordapp.com/attachments/738450139693449258/776552910804484106/image0.jpg" width="50%">
 
-[FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9slim-with-TX)
+[FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9slim-with-TX) **It is very important that RX goes to TX and TX goes to RX**
 
 
 
