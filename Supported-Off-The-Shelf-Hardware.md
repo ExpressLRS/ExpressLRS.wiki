@@ -115,11 +115,12 @@ RX and TX pads are shown in this image
 
 [FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9mx-with-TX) **It is very important that RX goes to TX and TX goes to RX **
 
-## FrSky R9slim
+## FrSky R9slim PLUS (2 Antennas)
+(R9Slim v1 with one Antenna was not tested yet, if you have one and willing to test/confirm it works: please let us know on Discord)
 
 <img src="https://cdn.discordapp.com/attachments/738450139693449258/776551470832287754/image0.jpg" width="50%">
 
-* Uses the STM32f103, and the SX1276
+* Uses the STM32f103, and the SX1279 (or SX1276)
 
 * OpenTX passthrough flashing (using s-port)
 
