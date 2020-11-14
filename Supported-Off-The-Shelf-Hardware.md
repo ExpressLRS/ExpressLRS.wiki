@@ -134,7 +134,7 @@ Here are the diagrams necessary
 
 <img src="https://cdn.discordapp.com/attachments/738450139693449258/776552910804484106/image0.jpg" width="50%">
 
-[FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9slim-with-TX) **It is very important that RX goes to TX and TX goes to RX**
+[FLASHING GUIDE](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9slim-PLUS-(2-Antennas)-with-TX) **It is very important that RX goes to TX and TX goes to RX**
 
 
 
