@@ -30,7 +30,7 @@ For faster access to the LUA script, Copy the `ELRS.lua` File from this link: [E
 
 Also the LUA script was recently updated with an important feature, top right it shows an indicator 0:200 which tells you how many bad UART packets and how many packets/second its getting from the radio. It can be used to confirm the communication between radio/r9m is working properly. 
 
-0:200 means 0 bad packets 200 good packers (per second). 
+0:200 means : 0 bad packets and 200 good packets (per second). 
 
 The value should match the selected air rate.
 
