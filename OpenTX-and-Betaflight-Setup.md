@@ -1,9 +1,9 @@
 # OpenTX & Betaflight Setup
 ## OpenTX
 - [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
-- [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
-- [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
-- [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
+- [Serial Baud-Rate](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#serial-baud-rate)
+- [ADC Filter](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#adc-filter)
+- [LUA Script](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#lua-script)
 
 ## Betaflight
 - [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
