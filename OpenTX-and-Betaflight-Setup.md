@@ -22,21 +22,19 @@ We recommend turning the ADC filter OFF in [OpenTX](https://www.youtube.com/watc
 
 ### LUA Script
 
-Copy the [ExLRS Lua Script](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/lua) onto the radio's SD Card in the Scripts/Telemetry folder. It is then installed on the radio and can be run for telemetry and packet data. [Lua Bug Fixed](https://github.com/AlessandroAU/ExpressLRS/commit/80f5c21e2e0e21252f16e3ef777184e687904606)
+For faster access to the LUA script, Copy the [ExLRS Lua Script](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/lua) onto the radio's SD Card in the `Scripts/Tools` folder and Long Press the "SYS" button (for T16 or similar Radios) or the "Menu" button (for Taranis X9D or similar Radios) to access the Tools Menu where you can find ELRS script ready to run with only one click.
 
-![](https://cdn.discordapp.com/attachments/738450139693449258/738561062374211625/6E7C3B50-5C58-4690-BC6F-3C9D45C35E42_1_105_c.jpeg)
+<iframe src="https://onedrive.live.com/embed?cid=C7619F40C896AE7F&resid=C7619F40C896AE7F%2147213&authkey=AE8HTXujvAkI1NU" width="98" height="120" frameborder="0" scrolling="no"></iframe>
 
-Also for faster access to the LUA script you can copy the `ELRS.lua` file onto the `Scripts/Tools` folder on your SD Card and Long Press the "SYS" button (for T16 or similar Radios) or the "Menu" button (for Taranis X9D or similar Radios) to access the Tools Menu where you can find ELRS script ready to run with only one click.
+<iframe src="https://onedrive.live.com/embed?cid=C7619F40C896AE7F&resid=C7619F40C896AE7F%2147212&authkey=APyi5kbEQgDNmHw" width="320" height="156" frameborder="0" scrolling="no"></iframe>
 
+Also the LUA script was recently updated with an important feature, top right it shows an indicator 0:200 which tells you how many bad UART packets and how many packets/second its getting from the radio. It can be used to confirm the communication between radio/r9m is working properly. 
 
-![](https://drive.google.com/uc?export=download&id=1Ni0-DXC8E8-iMwA2qQ9zIFUFWmQGkFZN)
+0:200 means 0 bad packets 200 good packers (per second). 
+The value should match the selected air rate. 
+If it doesn't and is stuck at 250 that means crsfshot isn't working
 
-
-![](https://drive.google.com/uc?export=download&id=1F2znc-2ISbtNQpIX_OOZN17QqJAKeGBz)
-
-
-![](https://cdn.discordapp.com/attachments/738450139693449258/773821440675545098/20201105_072819.jpg)
-
+https://db3pap001files.storage.live.com/y4mRcOuzmzQxVR7YVNPVpnCf10KZNO-Jo_dEb8QJiMW5yGK-fJfU1Oa8huxBTLDqqMs3EIJav6HEQliExqKQsm0pbdyailxMDBZVAhnwUWS51j6fWK98p-1iHvMRIH5FxdVWP1rioH8nTI2SNMqykTBzHCaDwsDNVzEZuk0nXwvVEWiELDycAnHAstYYS3lblAx?width=1024&height=498&cropmode=none
 
 ## Betaflight
 
