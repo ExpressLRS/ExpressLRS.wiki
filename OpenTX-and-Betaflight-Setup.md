@@ -1,9 +1,17 @@
 # OpenTX & Betaflight Setup
-## Contents
 ## OpenTX
+- [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
+- [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
+- [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
 - [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
 
 ## Betaflight
+- [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
+- [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
+- [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
+- [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
+- [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
+- [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
 
 ### CRSF Protocol
 
