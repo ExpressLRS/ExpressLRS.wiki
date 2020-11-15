@@ -27,10 +27,13 @@ For faster access to the LUA script, Copy the `ELRS.lua` File from this link: [E
 ![](https://cdn.discordapp.com/attachments/738450139693449258/773821440675545098/20201105_072819.jpg)
 ![](https://db3pap001files.storage.live.com/y4maADvoLjY55HkyG5csrY0w7qcwcoI5Yk7MSgo2kbUO05vWNnDAB2GfFh7oEFEVfpuTmIzkI5BZ4z2Bv-MKhEBCPSHT2ZGBJ3uZhy8wZ39fGGu9SnlEui35Wo-vtt2eWkitei8NMEdMI5LVvJ7IntEUggiiuNX_q7iFlMv81AadVMSnCSfEhBkJ9AWlWBDS0eh?width=1024&height=498&cropmode=none
 )
+
 Also the LUA script was recently updated with an important feature, top right it shows an indicator 0:200 which tells you how many bad UART packets and how many packets/second its getting from the radio. It can be used to confirm the communication between radio/r9m is working properly. 
 
 0:200 means 0 bad packets 200 good packers (per second). 
-The value should match the selected air rate. 
+
+The value should match the selected air rate.
+
 If it doesn't and is stuck at 250 that means crsfshot isn't working
 
 ![](https://db3pap001files.storage.live.com/y4mRcOuzmzQxVR7YVNPVpnCf10KZNO-Jo_dEb8QJiMW5yGK-fJfU1Oa8huxBTLDqqMs3EIJav6HEQliExqKQsm0pbdyailxMDBZVAhnwUWS51j6fWK98p-1iHvMRIH5FxdVWP1rioH8nTI2SNMqykTBzHCaDwsDNVzEZuk0nXwvVEWiELDycAnHAstYYS3lblAx?width=1024&height=498&cropmode=none)
