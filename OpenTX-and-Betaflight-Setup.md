@@ -22,7 +22,9 @@ We recommend turning the ADC filter OFF in [OpenTX](https://www.youtube.com/watc
 
 ### LUA Script
 
-For faster access to the LUA script, Copy the [ExLRS Lua Script](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/lua) onto the radio's SD Card in the `Scripts/Tools` folder and Long Press the "SYS" button (for T16 or similar Radios) or the "Menu" button (for Taranis X9D or similar Radios) to access the Tools Menu where you can find ELRS script ready to run with only one click.
+For faster access to the LUA script, Copy the `ELRS.lua` File from this link: [ExLRS Lua Script](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/src/lua) onto the radio's SD Card in the `Scripts/Tools` folder and Long Press the "SYS" button (for T16 or similar Radios) or the "Menu" button (for Taranis X9D or similar Radios) to access the Tools Menu where you can find ELRS script ready to run with only one click.
+
+![](https://cdn.discordapp.com/attachments/738450139693449258/773821440675545098/20201105_072819.jpg)
 
 <iframe src="https://onedrive.live.com/embed?cid=C7619F40C896AE7F&resid=C7619F40C896AE7F%2147213&authkey=AE8HTXujvAkI1NU" width="98" height="120" frameborder="0" scrolling="no"></iframe>
 
