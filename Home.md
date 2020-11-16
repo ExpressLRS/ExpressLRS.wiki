@@ -1,4 +1,4 @@
-![Comic Sans](https://cdn.discordapp.com/attachments/596350022191415320/738226291458965524/alessandro.png)
+![Comic Sans](https://github.com/AlessandroAU/ExpressLRS/blob/a52464c7095d6dde1e0224589ebb9bfebf745def/img/wiki.png)
 
 🚯 This wiki is currently a **work in progress**!
 
