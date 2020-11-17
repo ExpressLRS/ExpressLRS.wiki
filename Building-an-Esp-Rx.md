@@ -1,3 +1,4 @@
+![Hardware-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/hardware.png)
 # Custom Receiver Hardware
 
 Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
