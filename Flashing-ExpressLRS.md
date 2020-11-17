@@ -1,3 +1,4 @@
+![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/quick-start.png)
 # How to Flash ExpressLRS?
 
 Once you had the time of your life setting up the [toolchain](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-and-Git-Setup) 🧰 you are **ready** to Flash ⚡ ExpressLRS to supported [hardware](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware).
