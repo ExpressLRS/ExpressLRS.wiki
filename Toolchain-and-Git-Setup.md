@@ -1,3 +1,4 @@
+![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/quick-start.png)
 # Toolchain and Git Setup
 
 `ExpressLRS` is written in C++ using the Arduino framework. 
