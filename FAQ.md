@@ -1,4 +1,5 @@
-# 915mhz FAQ
+![FAQ-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/faq.png)
+# 915/868mhz FAQ
 
 * ## Why ExpressLRS?
 
