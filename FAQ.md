@@ -19,21 +19,21 @@ Right now there are 4 options but 3 currently work for flashing the bootloader. 
 
 * ## What does RQLY, TQLY, RSSI x2, SNR x2, and VBAT mean?
 
-| Datapoint| Description   |  Info | 
-|------|-----------------------------------------|---|
-| RQLY | Uplink - link quality (valid packets)                |          | 
-| TQLY | Downlink - link quality (valid packets)              |          | 
-| 1RSS | Uplink - received signal strength antenna 1 (RSSI)   |          |  
-| 2RSS | Uplink - received signal strength antenna 2 (RSSI)   |          |  
-| RSNR | Uplink - signal-to-noise ratio                       |          | 
-| TSNR | Downlink - signal-to-noise ratio                     |          | 
-| VBAT |                                                      |          |  
-|      |                                                      |          |  
-| ANT  | Sensor for debugging only                            | not used | 
-| RFMD | Uplink - update rate, 0 = 4Hz, 1 = 50Hz, 2 = 150Hz   | not used | 
-| TPWR | Uplink - transmitting power                          | not used |
-| TRSS | Downlink - signal strength antenna                   | not used |  
-| TQLY | Downlink - link quality (valid packets)              | not used | 
+| Datapoint| Description   |   Interval | Critical Range |Info |
+|------|-----------------------------------------|---|---|---|
+| RQLY | Uplink - link quality (valid packets)                |          |          |          |
+| TQLY | Downlink - link quality (valid packets)              |          |          |          |
+| 1RSS | Uplink - received signal strength antenna 1 (RSSI)   |          |          |          |
+| 2RSS | Uplink - received signal strength antenna 2 (RSSI)   |          |          |          |
+| RSNR | Uplink - signal-to-noise ratio                       |          |          |          |
+| TSNR | Downlink - signal-to-noise ratio                     |          |          |          |
+| VBAT |                                                      |          |          |          |
+|      |                                                      |          |          |          |
+| ANT  | Sensor for debugging only                            | - | - | - |
+| RFMD | Uplink - update rate, 0 = 4Hz, 1 = 50Hz, 2 = 150Hz   | - | - | - |
+| TPWR | Uplink - transmitting power                          | - | - | - |
+| TRSS | Downlink - signal strength antenna                   | - | - | - |
+| TQLY | Downlink - link quality (valid packets)              | - | - | - |
 
  
 
