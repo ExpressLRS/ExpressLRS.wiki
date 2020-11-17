@@ -1,3 +1,4 @@
+![Community-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/community.png)
 ## Feature Demos:
 
 * Uploading TX firmware via WiFi: https://www.youtube.com/watch?v=3SVthlr19Fk
