@@ -18,13 +18,3 @@ Currently, there are 2 good options: using the STlink V2 or using openTX. (Opent
 Right now there are 4 options but 3 currently work for flashing the bootloader. STlink V2 (bootloader ☑️), FTDI (bootloader ☑️), betaflight passthrough (bootloader ✖️), openTX on radio via the module bay (bootloader ☑️). We ARE working on making a pull request with BF for adding ”bootloader flash support“ so soon flash it with the BF passthrough will be possible
 
 * ## What does RQLY, TQLY, RSSI x2, SNR x2, and VBAT mean?
-    uplink_RSSI_1;
-   uplink_RSSI_2;
-    uplink_Link_quality;
-    uplink_SNR;
-    
-  
-  
-    
-    downlink_Link_quality;
-    downlink_SNR;
