@@ -1,3 +1,4 @@
+![Other-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/other.png)
 Flashing R9M 2018 TX module bootloader can be done this same way using A10 A9 pins except r9mbootloader.bin should be used instead of Bootloader.hex
 
 First setup VScode as per the wiki then
