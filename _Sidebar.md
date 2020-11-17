@@ -1,5 +1,3 @@
-![](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/img/logo/logo2.png)
-
 # [Home](https://github.com/AlessandroAU/ExpressLRS/wiki)
 
 # [[FAQ]]
