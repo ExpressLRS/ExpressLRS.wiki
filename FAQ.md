@@ -30,7 +30,7 @@ Right now there are 4 options but 3 currently work for flashing the bootloader. 
 | VBAT |                                                      |          |          |          |
 |      |                                                      |          |          |          |
 | ANT  | Sensor for debugging only                            | - | - | - |
-| RFMD | Uplink - update rate, 0 = 4Hz, 1 = 50Hz, 2 = 150Hz   | - | - | - |
+| RFMD | Uplink - update rate                                 | - | - | - |
 | TPWR | Uplink - transmitting power                          | - | - | - |
 | TRSS | Downlink - signal strength antenna                   | - | - | - |
 | TQLY | Downlink - link quality (valid packets)              | - | - | - |
