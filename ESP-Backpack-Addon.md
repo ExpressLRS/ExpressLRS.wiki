@@ -1,3 +1,4 @@
+![Hardware-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/hardware.png)
 Addon for **R9M modules** to allow
 
 * Logging to Browser and via Websocket
