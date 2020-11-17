@@ -33,7 +33,6 @@ Right now there are 4 options but 3 currently work for flashing the bootloader. 
 | RFMD | Uplink - update rate                                 | - | - | - |
 | TPWR | Uplink - transmitting power                          | - | - | - |
 | TRSS | Downlink - signal strength antenna                   | - | - | - |
-| TQLY | Downlink - link quality (valid packets)              | - | - | - |
 
  
 
