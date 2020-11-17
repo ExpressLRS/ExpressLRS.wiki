@@ -18,3 +18,23 @@ Currently, there are 2 good options: using the STlink V2 or using openTX. (Opent
 Right now there are 4 options but 3 currently work for flashing the bootloader. STlink V2 (bootloader ☑️), FTDI (bootloader ☑️), betaflight passthrough (bootloader ✖️), openTX on radio via the module bay (bootloader ☑️). We ARE working on making a pull request with BF for adding ”bootloader flash support“ so soon flash it with the BF passthrough will be possible
 
 * ## What does RQLY, TQLY, RSSI x2, SNR x2, and VBAT mean?
+
+| Datapoint| Description   |  Info | 
+|------|-----------------------------------------|---|
+| RQLY | Uplink - link quality (valid packets)                |          | 
+| TQLY | Downlink - link quality (valid packets)              |          | 
+| 1RSS | Uplink - received signal strength antenna 1 (RSSI)   |          |  
+| 2RSS | Uplink - received signal strength antenna 2 (RSSI)   |          |  
+| RSNR | Uplink - signal-to-noise ratio                       |          | 
+| TSNR | Downlink - signal-to-noise ratio                     |          | 
+| VBAT |                                                      |          |  
+|      |                                                      |          |  
+| ANT  | Sensor for debugging only                            | not used | 
+| RFMD | Uplink - update rate, 0 = 4Hz, 1 = 50Hz, 2 = 150Hz   | not used | 
+| TPWR | Uplink - transmitting power                          | not used |
+| TRSS | Downlink - signal strength antenna                   | not used |  
+| TQLY | Downlink - link quality (valid packets)              | not used | 
+
+ 
+
+ 
