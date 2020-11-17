@@ -18,7 +18,7 @@
 - [TTGO LoRa](Supported-Off-The-Shelf-Hardware#ttgo-lora-v1)
 - [DIY TX](Building-an-Esp-based-Tx)
 - [DIY RX](Building-an-Esp-Rx)
-- [Development Addon](ESP-Backpack-Addon)
+- [Backpack Addon](ESP-Backpack-Addon)
 # Community
 - [Videos](ExpressLRS-Videos)
 - [Discord](http://discord.gg/dS6ReFY)
