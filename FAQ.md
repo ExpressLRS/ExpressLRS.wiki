@@ -23,10 +23,10 @@ Right now there are 4 options but 3 currently work for flashing the bootloader. 
 |------|-----------------------------------------|---|---|---|
 | RQLY | Uplink - link quality (valid packets)                |  0 - 100      |          | The number of successful packets out of the last 100 from tx to rx |
 | TQLY | Downlink - link quality (valid packets)              |  0 - 99        |          | An approximate indicator of telemetry packets received rx -> tx         |
-| 1RSS | Uplink - received signal strength antenna 1 (RSSI)   |          |          |          |
-| 2RSS | Uplink - received signal strength antenna 2 (RSSI)   |          |          |          |
-| RSNR | Uplink - signal-to-noise ratio                       |          |          |          |
-| TSNR | Downlink - signal-to-noise ratio                     |          |          |          |
+| 1RSS | Uplink - received signal strength antenna 1 (RSSI)   |          |          | RSSI as reported by the radio chip. Values vary depending on mode, antenna quality, output power and distance |
+| 2RSS | Uplink - received signal strength antenna 2 (RSSI)   |          |          | Not used yet|
+| RSNR | Uplink - signal-to-noise ratio                       |          |          | SNR reported by the radio. Value varies mostly by radio chip and gets lower with distance (once the agc hits its limit)|
+| TSNR | Downlink - signal-to-noise ratio                     |          |          | SNR reported by the radio in the TX module when receiving telemetry packets |
 | VBAT |                                                      |          |          |          |
 |      |                                                      |          |          |          |
 | ANT  | Sensor for debugging only                            | - | - | - |
