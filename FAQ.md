@@ -21,8 +21,8 @@ Right now there are 4 options but 3 currently work for flashing the bootloader. 
 
 | Datapoint| Description   |   Interval | Critical Range |Info |
 |------|-----------------------------------------|---|---|---|
-| RQLY | Uplink - link quality (valid packets)                |          |          | The number of successful packets out of the last 100 |
-| TQLY | Downlink - link quality (valid packets)              |          |          |          |
+| RQLY | Uplink - link quality (valid packets)                |  0 - 100      |          | The number of successful packets out of the last 100 from tx to rx |
+| TQLY | Downlink - link quality (valid packets)              |  0 - 99        |          | An approximate indicator of telemetry packets received rx -> tx         |
 | 1RSS | Uplink - received signal strength antenna 1 (RSSI)   |          |          |          |
 | 2RSS | Uplink - received signal strength antenna 2 (RSSI)   |          |          |          |
 | RSNR | Uplink - signal-to-noise ratio                       |          |          |          |
