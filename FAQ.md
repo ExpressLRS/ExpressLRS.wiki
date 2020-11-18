@@ -21,18 +21,17 @@ Right now there are 4 options but 3 currently work for flashing the bootloader. 
 
 | Datapoint| Description   |   Interval | Critical Range |Info |
 |------|-----------------------------------------|---|---|---|
-| RQLY | Uplink - link quality (valid packets)                |  0 - 100      |          | The number of successful packets out of the last 100 from tx to rx |
-| TQLY | Downlink - link quality (valid packets)              |  0 - 99        |          | An approximate indicator of telemetry packets received rx -> tx         |
+| RQly | Uplink - link quality (valid packets)                |  0 - 100      |          | The number of successful packets out of the last 100 from tx to rx |
+| TQly | Downlink - link quality (valid packets)              |  0 - 99        |          | An approximate indicator of telemetry packets received rx -> tx         |
 | 1RSS | Uplink - received signal strength antenna 1 (RSSI)   | -128 - 0         |          | RSSI as reported by the radio chip. Values vary depending on mode, antenna quality, output power and distance |
 | 2RSS | Uplink - received signal strength antenna 2 (RSSI)   |          |          | Not used yet|
 | RSNR | Uplink - signal-to-noise ratio                       |          |          | SNR reported by the radio. Value varies mostly by radio chip and gets lower with distance (once the agc hits its limit)|
 | TSNR | Downlink - signal-to-noise ratio                     |          |          | SNR reported by the radio in the TX module when receiving telemetry packets |
-| VBAT |                                                      |          |          | Not used yet |
-| ANT  | Sensor for debugging only                            |          |          | Not used yet |
-| RFMD | Uplink - update rate                                 |          |          | Not used yet |
-| TPWR | Uplink - transmitting power                          |          |          | Not used yet |
-| TRSS | Downlink - signal strength antenna                   |          |          | Not used yet |
-
- 
-
- 
+| ANT  | Sensor for debugging only                            |          |          |  |
+| RFMD | Uplink - update rate                                 |          |          |  |
+| TPWR | Uplink - transmitting power                          |          |          |  |
+| TRSS | Downlink - signal strength antenna                   |          |          |  |
+| RxBt |                                                      |          |          |  |
+| Curr |                    |          |          |  |
+| Capa |                    |          |          |  |
+| Bat_ |                    |          |          |  |
