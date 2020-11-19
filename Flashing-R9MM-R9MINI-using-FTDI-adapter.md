@@ -5,7 +5,7 @@ First setup VScode as per the wiki then
 Download [stm32flash](https://sourceforge.net/p/stm32flash/wiki/Home/) 
 Copy Bootloader.hex into same folder 
 
-1 Connect your receiver to the FTDI adapter 3.3v or 5v, Gnd, A9 TX->RX, A10 RX->TX 
+1 Connect your receiver to the FTDI adapter 5v, Gnd, A9 TX->RX, A10 RX->TX as shown below
 
 ![](https://github.com/l2smith2/ExpressLRS/blob/master-dev/img/r9%20ftdi/r9mm.jpeg?raw=true)
 
