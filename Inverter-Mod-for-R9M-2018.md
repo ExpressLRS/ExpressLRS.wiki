@@ -10,7 +10,7 @@
 
 ## Modification
 
-Easy - connect a **500 ohm resistor** between the `3.3V` and inverter pin as shown on the picture 👧
+Easy - connect a **300Ω to 1000Ω resistor** between the `3.3V` and inverter pin as shown on the picture 👧
 
 <img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/FrSky%20R9M%20(2018%20model)%20resistor%20mod.png" width="100%">
 
