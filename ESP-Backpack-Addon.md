@@ -18,14 +18,14 @@ This is a convenience feature for development purposes and "power users" - solde
 - very _thin_ **wire** (AWG30 "kynar"); or enameled wire if you are good with routing
 - depending on your **soldering skill** using flux and leaded solder is recommended
 
-## Board ESP01F
+## Board ESP01F (ESP8285)
 
 * Connect the serial adapter to `3.3V`, `GND`, `TX` and `RX`
   * 🔥 `3.3V` **NOT** `5V`
 * Additionally, connect `TO0` to `GND` to activate the bootloader and enable flashing
 * Quite some serial adapters have `TX` and `RX` swapped, mislabeled, or both 😸. Please double check!
 
-## Board ESP12F
+## Board ESP12F (ESP8266)
 
 This module needs a more complex circuit to get flashed:
 
