@@ -15,7 +15,7 @@ This is a convenience feature for development purposes and "power users" - solde
 - any ESP 8266/8285 based chip should work, recommended are
   - **ESP01F** for quick install (internal resistors ease initial flashing, but wire antenna)
   - **ESP12F** for pcb wifi antenna, FCC/CE certififed (but more complex circuit required for initial flashing)
-- very _thin_ **wire** (AWG30 "kynar"); or enameled wire if you are good with routing
+- very _thin_ **wire** (AWG30 "kynar"); or enameled wire if you are good with routing (0.5mm holes in PCB)
 - depending on your **soldering skill** using flux and leaded solder is recommended
 
 ## Board ESP01F (ESP8285)
