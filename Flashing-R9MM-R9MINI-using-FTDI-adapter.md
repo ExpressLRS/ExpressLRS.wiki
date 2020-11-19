@@ -11,7 +11,7 @@ Copy Bootloader.hex into same folder
 
 2 Connect FTDI to PC and check device manager com port, RX should be flashing red if not check connections.
 
-3 Disconnect RX power first then apply 3.3v to boot0 briefly while powering on again (no lights RX is in DFU mode)
+3 Disconnect RX power first then apply 3.3v (usually also available from the FTDI adapter) to boot0 briefly while powering on again (no lights RX is in DFU mode)
 
 ![](https://github.com/l2smith2/ExpressLRS/blob/master-dev/img/r9%20ftdi/boot0%20pin.jpg?raw=true)
 
