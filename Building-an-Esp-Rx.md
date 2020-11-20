@@ -24,7 +24,7 @@ Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
 <img src="https://images-na.ssl-images-amazon.com/images/I/51BwxcbSjoL._AC_SL1440_.jpg" width = "20%" alt="Esp 01f">
 <img src="https://static-cdn.seeedstudio.site/media/catalog/product/cache/b2267b506d4e4594666ef83a79896a9a/h/t/httpsstatics3.seeedstudio.comseeedimg2017-03fvzteeeobuehxfhafjcdu4zd.jpg" width = "20%" alt="RF">
 
-* Uses the `ESP-01F` for WiFi and a `RFM95` four our business 🕴️
+* Uses the `ESP-01F` for WiFi and a `RFM95` for our business 🕴️
 * Requires ordering PCBs from Gerber files, a regulator chip, a few passives, a `ESP-01F` and a `RFM95` (915/868MHz)
 * Multiple RX PCB designs [are available](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB) ✅ 
   * [`20x20 RX`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/20x20_RX) - discrete SMD antenna for Wifi and RF directly soldered to PCB
