@@ -23,6 +23,17 @@ This step is simple but **important**. Both the TX and RX NEED to have the same 
 ```
 This is a relatively simple one - enable whatever regulatory domain you are in. `EU 868` 🇪🇺  is compliant to the frequency but **is not** LBT compliant 👂 . Every other band is near compliant 👿  but may not be fully compliant for your regulatory domain. 
 
+## Output Power Limit (R9M only)
+There has been some reports of the R9M modules showing instability at >250mw with stock cooling. This in part because the ELRS uses a higher duty cycle for transmission compared to stock firmware. By default the power is limited to 250mw you can unlock up to 1000mw by enabling the following option:
+
+````
+#-DR9M_UNLOCK_HIGHER_POWER 
+````
+So will we publish a custom 3d printed back-plate with room for a fan and extra cooling to allow for maximum power output. 
+
+<img src="https://cdn.discordapp.com/attachments/596350022191415320/779739399637827605/20201121_170555.jpg" width="50%">
+
+
 ## Switches
 ```
 #-DHYBRID_SWITCHES_8
