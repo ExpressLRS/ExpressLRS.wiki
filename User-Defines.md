@@ -38,7 +38,7 @@ There has been some reports of the R9M modules showing instability at >250mw wit
 ````
 #-DR9M_UNLOCK_HIGHER_POWER 
 ````
-So will we publish a custom 3d printed back-plate with room for a fan and extra cooling to allow for maximum power output. 
+Soon will we publish a custom 3d printed back-plate with room for a fan and extra cooling to allow for maximum power output. 
 
 <img src="https://cdn.discordapp.com/attachments/596350022191415320/779739399637827605/20201121_170555.jpg" width="50%">
 
