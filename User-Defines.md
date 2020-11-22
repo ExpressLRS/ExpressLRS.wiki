@@ -33,12 +33,12 @@ There are 2 available choices here.
 2. The other option is `DHYBRID_SWITCHES_8` where the first switch is treated as a **low-latency switch to be used for arm/disarm** 🏃 . It is sent with every packet. For the remaining `7 switches` the first `3 bits` are the switch ID, followed by `2 bits` for the switch value. Switches that have changed **are given priority**, otherwise each switch value is sent in a round-robin 🐦. All switches are encoded for `3 position` support. All analog channels 🤖 are reduced to `10 bit resolution` to free up space in the RC packet for switches. For all use cases besides *absolute speed* **we recommend using hybrid switches over sequential or 1-bit switches**. The only "downside" ⬇️  is the reduced channel resolution, but that turns out to not be important because _Betaflight only interprets channels as 10bit_, so no resolution is actually lost.
 
 ## Output Power Limit (R9M only)
-There has been some reports of the R9M modules showing instability at >250mw with stock cooling. This in part because the ELRS uses a higher duty cycle for transmission compared to stock firmware. By default the power is limited to 250mw you can unlock up to 1000mw by enabling the following option:
+There has been some reports of the R9M modules showing instability at >250mw with stock cooling. This in part because the ELRS uses a higher duty cycle for transmission compared to stock firmware. By default the power is limited to 250mw you can unlock up to 1000mw by enabling the following option. Do this at your own risk if you make no cooling modifications. 
 
 ````
 #-DR9M_UNLOCK_HIGHER_POWER 
 ````
-Soon will we publish a custom 3d printed back-plate with room for a fan and extra cooling to allow for maximum power output. 
+Soon will we publish a custom 3d printed back-plate with room for a fan and extra cooling to allow for maximum (2000mw) power output. 
 
 <img src="https://cdn.discordapp.com/attachments/596350022191415320/779739399637827605/20201121_170555.jpg" width="50%">
 
