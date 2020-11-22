@@ -24,6 +24,8 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 
 
 ## Updating
+IMPORTANT! If you previously were using F.port you will have modified the serial inversion settings, these must be set back to default before flashing will work!. Go to betalight cli, type **serialrx_inverted = OFF**, press enter, then **serialrx_halfduplex = OFF**, then type **save** and enter once more. 
+
 Updating is simple, just upload the latest firmware using the `env:Frsky_RX_R9MM_R9MINI_via_BetaflightPassthrough` target in `platformio` 
 
 **Done!** Your receiver should now be bound to your transmitter. Go Fly! 🚁 
