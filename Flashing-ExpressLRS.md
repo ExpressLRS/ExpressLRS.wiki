@@ -19,7 +19,7 @@ Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Na
 
 - For a stock R9M use the **[TX Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX)**
 
-- For an already flashed R9M use the **[STLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m)**
+- If you previously flashed your device with an **[STLink Method] you will need to use the old method (https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m)**
 
 - For an R9M Lite use the **[STLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m-lite)**. Dual bootloader support is on the way.
 
