@@ -1,5 +1,5 @@
 ![Hardware-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/hardware.png)
-# R9M Fan Mod Case
+# R9M Fan Mod Cover
 
 Initially this mod is invented by Niklas Voigt & Seba112PL and is still a work in progress.
 **With this mod you can use 1W with your R9M.** A 2W Version is in progress!
