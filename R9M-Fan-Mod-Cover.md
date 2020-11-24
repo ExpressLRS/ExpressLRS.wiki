@@ -11,8 +11,7 @@ R9M Fan Mod Cover is build out of three Parts:
 * [R9M-Fan-Case-Cover.stl](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-Cover.stl)
 * [R9M-Fan-Case-Pins.stl](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-Pins.stl)
 * [R9M-Fan-Case-XT30.stl](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-XT30.stl)
-Here you can get the ExpressLRS Sticker:
-* [Sticker](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-ExpressLRS-900Mhz.pdf)
+* [R9M ExpressLRS Sticker](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-ExpressLRS-900Mhz.pdf)
 ![view-top.png](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-top.png)
 ![view-bottom.png](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-bottom.png)
 
