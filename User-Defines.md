@@ -38,9 +38,11 @@ There has been some reports of the R9M modules showing instability at >250mw wit
 ````
 #-DR9M_UNLOCK_HIGHER_POWER 
 ````
-Soon will we publish a custom 3d printed back-plate with room for a fan and extra cooling to allow for maximum (2000mw) power output. 
+We published a custom 3d printed backplate with room for a fan and extra cooling to allow for maximum power (1000mw) . 
+Go for it: [R9M Fan Mod Cover](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover)
+<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-top.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-top.png" width="20%" height="auto" /><img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-bottom.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-bottompng" width="20%" height="auto" />
 
-<img src="https://cdn.discordapp.com/attachments/596350022191415320/779739399637827605/20201121_170555.jpg" width="50%">
+Soon will we publish a version for 2000mw.
 
 ## Performance Options
 ```
