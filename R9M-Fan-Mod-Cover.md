@@ -1,7 +1,7 @@
 ![Hardware-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/hardware.png)
 # R9M Fan Mod Cover
 
-Initially this mod is invented by [Niklas Voigt](https://discordapp.com/users/773143572354039828) and Seba112PL as beta tester and is still a work in progress.. if you have suggestions don't hesitate to contact.
+Initially this mod is brought to life by [Niklas Voigt](https://discordapp.com/users/773143572354039828) and Seba112PL as beta tester and is still a work in progress.. if you have suggestions don't hesitate to contact.
 **With this mod you can use 1W with your R9M.** A 2W Version is in progress!
 
 <img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-top.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-top.png" width="50%" height="auto" /><img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-bottom.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-bottompng" width="50%" height="auto" />
