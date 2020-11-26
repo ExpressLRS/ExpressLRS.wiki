@@ -92,4 +92,7 @@ We would love [**you** to help](https://github.com/AlessandroAU/ExpressLRS/wiki#
 
 ## Legal
 
-👮 The use and operation of this type of device may require a license and some countries may forbid its use. It is entirely up to the end-user to ensure compliance with local regulations. This is experimental software/hardware and there is no guarantee of stability or reliability. The software is not licensed and should be used with user discretion.
+👮 The use and operation of this type of device may require a license and some countries may forbid its use.
+It is entirely up to the end-user to __ensure compliance with local regulations__.
+This is experimental software and hardware without any guarantee of stability or reliability.
+The software is not licensed and should be used with user discretion.
