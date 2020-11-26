@@ -21,7 +21,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 
 2. **Configure** serial port for `Crossfire` using the configurator "like usual" ⚔️ 
 3. **Disconnect** the configurator and **unplug** the FC 🟥 
-4. **Upload** firmware using the `env:Frsky_RX_R9MX_via_BetaflightPassthrough` Target in `platformio` ⬆️ 
+4. **Upload** firmware using the `env:Frsky_RX_R9MM_R9MINI_via_BetaflightPassthrough` Target in `platformio` ⬆️ 
     - If RX is powered by USB **Press Button** while plugging in the FC, then Upload
     - If RX is powered by LiPo: **Plug** the flight controller, then Upload, then when PIO says `Attempting to reboot into bootloader`, plug in Battery 🔌
 
