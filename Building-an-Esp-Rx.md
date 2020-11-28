@@ -9,11 +9,11 @@ Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
 
 ## Custom ESP 2.4 GHz RX
 
-<a href="https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/20x20_RX_SX1280"><img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/20x20_RX_SX1280/img/1280_top.png" width="20%" alt="2.4 GHz 20x20"></a>
+<a href="https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/2400MHz/RX_20x20"><img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/20x20_RX_SX1280/img/1280_top.png" width="20%" alt="2.4 GHz 20x20"></a>
 
 > 20x20 footprint and uses 0805 size SMD components. SMD components have been positioned on the PCB in a soldering iron friendly way. 🚸 
 
-<a href="https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/Nano_RX_SX1280_SMD"><img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/Nano_RX_SX1280_SMD/img/front.jpg" width="20%" alt="2.4 GHz Nano"></a>
+<a href="https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/2400MHz/RX_Nano"><img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/Nano_RX_SX1280_SMD/img/front.jpg" width="20%" alt="2.4 GHz Nano"></a>
 
 > The `ELRS Nano` RX is 18mm x 11mm and uses the same pinout as the `Crossfire Nano` RX. This allows for direct mounting to compatible flight controllers. ⚠️ This PCB uses 0402 SMD components and will require a hot air rework station and probably a microscope. 🔬 
 
@@ -27,10 +27,10 @@ Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
 * Uses the `ESP-01F` for WiFi and a `RFM95` for our business 🕴️
 * Requires ordering PCBs from Gerber files, a regulator chip, a few passives, a `ESP-01F` and a `RFM95` (915/868MHz)
 * Multiple RX PCB designs [are available](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB) ✅ 
-  * [`20x20 RX`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/20x20_RX) - discrete SMD antenna for Wifi and RF directly soldered to PCB
+  * [`20x20 RX`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/900MHz/RX_20x20_0603_SMD) - discrete SMD antenna for Wifi and RF directly soldered to PCB
     * Target DIY_900_RX_ESP8285_SX127x_via_UART
-  * [`20x20 RX 0805`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/20x20_RX_0805_SMD) - easier to build due to bigger SMD parts. PCB antenna for Wifi and `u.fl` connector for RF
-  * [`Mini RX`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/Mini_Rx_v0.1) - the smallest form factor, lightest weight and lowest cost per PCB
+  * [`20x20 RX 0805`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/900MHz/RX_20x20_0805_SMD) - easier to build due to bigger SMD parts. PCB antenna for Wifi and `u.fl` connector for RF
+  * [`Mini RX`](https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/900MHz/RX_Mini) - the smallest form factor, lightest weight and lowest cost per PCB
 * If you need help soldering, please check out [this video](https://www.youtube.com/watch?v=fqHleZjTaH8)
 
 ## Flashing Custom RX
