@@ -7,6 +7,7 @@
 - [Flashing ExpressLRS](Flashing-ExpressLRS)
 - [OpenTX and Betaflight Setup](OpenTX-and-Betaflight-Setup)
 - [Binding](Binding)
+- [Updating](Updating-ExpressLRS-from-GitHub)
 # Other Software 
 - [FTDI Flashing](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter)
 - [STLink v2 Flashing](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2)
