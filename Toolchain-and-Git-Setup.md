@@ -34,19 +34,6 @@ We recommend using VSCode's built-in Git client, as it requires the least 3rd pa
 * Then, enter ExpressLRS Repo URL -> `https://github.com/AlessandroAU/ExpressLRS.git` 💻 
 * Choose a folder for ExpressLRS. 📂 
 
-## Updating
-This is only necessary if you've cloned the repository a while ago and want to update your local copy to the newest version!
-* In VSCode open the `command pallete`
-* Enter: `Git: Commit`  
-VSCode will tell you that there are **unstaged changes** if you want to add them to the commit. **Confirm** this! This will just commit your changes to the user_defines.txt to your **local** repository. No worries, you're not overwriting anything on github!
-
-
-Unfortunately the command pallete doesn't include _force pulling_, so we'll need to use the terminal for the next step:
-* In the `command palette`, type `Create new integrated terminal`, this'll create a terminal to use at the bottom of the screen
-![Screenshot command palette - creating new terminal](https://i.imgur.com/GfTOrNN.png)
-* In the terminal, type `git pull -f`
-This will pull a new revision of the remote repository to your own local repository and automatically merge it with your own changes.
-
 ## ✅ Done, toolchain installed! 
 
 🤜 [Next Up: Flashing-ExpressLRS](Flashing-ExpressLRS)
