@@ -11,7 +11,7 @@ You need a **20x20mm** or ****25x25mm**** **fan** in **5V** version.
 Both sizes are supported. To secure the fan into the cover you can use ** 2x M2 screws**, a thread is already in the print.
 U can solder the pins of the fan directly to the **5v port of the R9M**. We work hard on a solution to control the fan out of software (e.g. fan blows only at >250mw). 
 
-R9M Fan Mod Cover is build out of three Parts and a Sticker:
+R9M Fan Mod Cover is build out of four Parts and a Sticker:
 
 <img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-description.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-description.png" width="50%" height="auto" />
 
