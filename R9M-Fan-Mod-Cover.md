@@ -31,3 +31,4 @@ Additionally to the fan you'll need one NPN transistor (`BS170` has built-in Sho
 # Here are some makes:
 <img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/view-real.jpg" width="30%"/>
 <img src="https://cdn.discordapp.com/attachments/596350022191415320/779739399637827605/20201121_170555.jpg" width="30%">
+<img src="https://scontent-dus1-1.xx.fbcdn.net/v/t1.0-9/s1080x2048/128777451_1571776479672151_1685103726288448693_o.jpg?_nc_cat=107&ccb=2&_nc_sid=825194&_nc_ohc=6wg0JJQ2HpYAX89ucxj&_nc_ht=scontent-dus1-1.xx&tp=7&oh=22585c67533a10912fdde88829edacf1&oe=5FEB448C" width="30%">
