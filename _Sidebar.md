@@ -23,5 +23,5 @@
 - [DIY RX](Building-an-Esp-Rx)
 # Community
 - [Videos](ExpressLRS-Videos)
-- [Discord](http://discord.gg/dS6ReFY)
-- [RCGroups](https://www.rcgroups.com/forums/showthread.php?3437865-ExpressLRS-DIY-LoRa-based-race-optimized-RC-link-system)
+- [Discord![external](https://en.wikipedia.org/w/skins/Vector/resources/skins.vector.styles/images/external-link-ltr-icon.svg)](http://discord.gg/dS6ReFY)
+- [RCGroups![external](https://en.wikipedia.org/w/skins/Vector/resources/skins.vector.styles/images/external-link-ltr-icon.svg)](https://www.rcgroups.com/forums/showthread.php?3437865-ExpressLRS-DIY-LoRa-based-race-optimized-RC-link-system)
