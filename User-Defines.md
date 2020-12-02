@@ -27,6 +27,8 @@ This is a relatively simple one - enable whatever regulatory domain you are in. 
 ```
 #-DHYBRID_SWITCHES_8
 ```
+NB The switch mode MUST match on the transmitter and ALL receivers that you use with it. DO NOT mix switch modes. There is currently no check to make sure the transmitter and receiver are using the same mode and the switches will be misinterpreted leading to unexpected behaviour that may include unintentional arming.
+
 There are 2 available choices here. 
 1. The default choice is to have 4 `1bit` switches (which corresponds to 2 position switches). 🥈 
 
