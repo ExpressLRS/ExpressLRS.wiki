@@ -13,6 +13,7 @@
 * Testing various packet rates on 5": https://www.youtube.com/watch?v=UmiRitJbL2A
 * Testing RX with no antenna connected at 200Hz (50mW on TX): https://youtu.be/e-kvrZaXBd0
 * Testing the range of 2.4G at 40mW: https://youtu.be/VJiRxIeAJYE
+* 30km flight with 99LQ, R9M, 1W (fan case mod!), 50hz Packet rate: https://www.youtube.com/watch?v=SbWvFIpVkto
 
 ## Racing tests
 
