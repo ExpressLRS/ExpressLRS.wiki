@@ -8,11 +8,11 @@
 - [OpenTX and Betaflight Setup](OpenTX-and-Betaflight-Setup)
 - [Binding](Binding)
 - [Updating](Updating-ExpressLRS-from-GitHub)
+- [User Defines](User-Defines)
 # Other Software 
 - [FTDI Flashing (R9MM)](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter)
 - [STLink v2 Flashing (R9MM)](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2)
 - [Betaflight Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough)
-- [User Defines](User-Defines)
 # Hardware
 - [Supported HW](Supported-Off-The-Shelf-Hardware)
 - [R9M Inverter Mod](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018)
