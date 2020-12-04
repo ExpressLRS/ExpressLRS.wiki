@@ -26,3 +26,6 @@ VSCode will tell you that there are **unstaged changes** and ask if you want to 
 2. Open the terminal, how-to is detailed in method 1
 3. In the terminal, type: `git pull -f`  
 This will pull a new revision of the remote repository to your own local repository and automatically merge it with your own changes.
+
+# Actual Updating
+Afterwards just flash your RX/TX. (Remember, for RX you can use [Betaflight Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough) after having flashed ExpressLRS once.)
