@@ -47,7 +47,7 @@ You are welcome to
 | FrSky | RX   | R9mini    | IPEX antenna      |
 | FrSky | RX   | R9mx      | more fragile than r9mm    |
 | FrSky | RX   | R9slim+      | right antenna only       |
-| ImmersionRC | RX | Ghost Atto/Zepto | 
+| ImmersionRC | RX | [Ghost Atto/Zepto](Flashing-Ghost-Rx) | **Works with the DIY 2.4Ghz TX it will not work with R9 hardware**
 
 :information_desk_person: Please check our wiki page on [hardware support](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware)!
 
