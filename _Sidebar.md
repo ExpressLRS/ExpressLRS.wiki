@@ -21,6 +21,7 @@
 - [TTGO LoRa](Supported-Off-The-Shelf-Hardware#ttgo-lora-v1)
 - [DIY TX](Building-an-Esp-based-Tx)
 - [DIY RX](Building-an-Esp-Rx)
+- [Ghost Atto/Zepto](Flashing-Ghost-Rx)
 # Community
 - [Videos](ExpressLRS-Videos)
 - [Discord![external](https://en.wikipedia.org/w/skins/Vector/resources/skins.vector.styles/images/external-link-ltr-icon.svg)](http://discord.gg/dS6ReFY)
