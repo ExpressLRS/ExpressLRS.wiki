@@ -7,7 +7,7 @@
 - [Flashing ExpressLRS](Flashing-ExpressLRS)
 - [OpenTX and Betaflight Setup](OpenTX-and-Betaflight-Setup)
 - [Binding](Binding)
-- [Updating](Updating-ExpressLRS-from-GitHub)
+- [Updating](Updating-ExpressLRS-(from-GitHub))
 - [User Defines](User-Defines)
 # Other Software 
 - [FTDI Flashing (R9MM)](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter)
