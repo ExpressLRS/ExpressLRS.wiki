@@ -17,27 +17,27 @@ Copy Bootloader.hex into same folder
 
 4 open stm32flash in cmd
 
-5 run stm32flash COM5 (case sensitive, your com port may be different) confirms ftdi working. If it says failed to init device your TX,RX may be swapped.
+5 run `stm32flash COM5` (case sensitive, your com port may be different) confirms ftdi working. If it says failed to init device your TX,RX may be swapped.
 
 ![](https://github.com/l2smith2/ExpressLRS/blob/master-dev/img/r9%20ftdi/2nd.JPG?raw=true)
 
-6 run stm32flash -u COM5 disable write protect
+6 run `stm32flash -u COM5` to disable write protect
 
 ![](https://github.com/l2smith2/ExpressLRS/blob/master-dev/img/r9%20ftdi/3rd.JPG?raw=true)
 
-7 run stm32flash -k COM5 disable read protect
+7 run `stm32flash -k COM5` to disable read protect
 
 ![](https://github.com/l2smith2/ExpressLRS/blob/master-dev/img/r9%20ftdi/4th.JPG?raw=true)
 
 8 power cycle and boot into DFU with 3.3v on Boot0 again
 
-9 run stm32flash -w Bootloader.hex COM5 (flash Bootloader.hex case sensitive) file in same folder
+9 run `stm32flash -w Bootloader.hex COM5` (flash Bootloader.hex case sensitive) file in same folder
 
 ![](https://github.com/l2smith2/ExpressLRS/blob/master-dev/img/r9%20ftdi/6th.JPG?raw=true)
 
-10 Power cycle without Boot0 Red led should flash once.
+10 Power cycle without Boot0, Red led should flash once.
 
-11 Confirm bootloader flashed. Hold bind button and power cycle. red green led will alternate flashing = bootloader successfully flashed, all future flashing can be done via betaflight passthrough
+11 Confirm bootloader flashed. Hold bind button and power cycle. Red and green led will alternate flashing = bootloader successfully flashed, all future flashing can be done via betaflight passthrough
 
 12 Connect to flight controller spare uart A9 TX->RX, A10 RX->TX, 5V and Gnd
 
@@ -55,6 +55,6 @@ Copy Bootloader.hex into same folder
 
 17 Setup your radio with flashed module and ELRS lua scipt, setup betaflight rc channel page as you would. channel 4-8 will only be 2 position switches on/off
 
-18 confirm in betaflight cli tasks rx 200hz and/or setup logging debug mode RC_SMOOTHING_RATE and arm without props or even anything but the RX and FC, mash the sticks and see if the log looks like it has smooth rc traces and a consistent low rate.
+18 confirm in betaflight cli `tasks` rx 200hz and/or setup logging debug mode RC_SMOOTHING_RATE and arm without props or even anything but the RX and FC, mash the sticks and see if the log looks like it has smooth rc traces and a consistent low rate.
 
-This is my first attempt at a wiki, hope this helps. Radio setup and flashing TX modules for another page. 
+This is my first attempt at a wiki, hope this helps. Radio setup and flashing TX modules for another page.
