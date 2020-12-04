@@ -10,7 +10,7 @@ Flashing the Ghost RX's is currently a 1 way flash once you flash ExpressLRS to 
 
 ## Ghost Atto/Zepto Pinout.
 
-(https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/img/GHST_ATTO_V1.1_PINOUT.png)
+![Ghost-pinout](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/img/GHST_ATTO_V1.1_PINOUT.png)
 
 
 
