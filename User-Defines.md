@@ -10,7 +10,8 @@ With more features being added consistently, [`./src/user_defines.txt`](https://
 ```
 -DMY_BINDING_PHRASE="default ExpressLRS binding phrase"
 ```
-This step is simple but **important**. Both the TX and RX NEED to have the same binding phrase or **ExpressLRS WILL NOT WORK**. Set something memorable, and limit to alphanumeric phrases conforming to the Latin alphabet. 📜 
+This step is simple but **important**. Both the TX and RX NEED to have the same binding phrase or **ExpressLRS WILL NOT WORK**. Set something memorable, and limit to alphanumeric phrases conforming to the Latin alphabet. 📜
+<sub><sup>This phrase gets md5 hashed and gets built into the binary you will be flashing.</sup></sub>
 
 ## Regulatory Domain
 ```
