@@ -63,7 +63,8 @@ These features enable **lower latency** 🏃‍♂️ and **offset** from the OT
 #-DLOCK_ON_FIRST_CONNECTION
 #-DLOCK_ON_50HZ
 ```
-RF Mode Locking - Default mode is for the RX to cycle through the available RF modes and find which mode the Tx transmitting. `LOCK_ON_FIRST_CONNECTION` allows the RX to cycle, but once a connection is made the Rx will no longer cycle through the RF modes.  `LOCK_ON_50HZ` sets the Rx to **only** `50Hz` mode from the powerup (used for long range only builds). Merged in [Pull 143](https://github.com/AlessandroAU/ExpressLRS/pull/143)
+RF Mode Locking - Default mode is for the RX to cycle through the available RF modes with 5s pauses going from highest to lowest mode and finding which mode the Tx transmitting. `LOCK_ON_FIRST_CONNECTION` allows the RX to cycle, but once a connection has been established once the Rx will no longer cycle through the RF modes (until it receives a power reset).
+`LOCK_ON_50HZ` locks the RX at `50Hz` mode from the powerup. (Only recommended for longrange, and partly redundant with previous feature.) Merged in [Pull 143](https://github.com/AlessandroAU/ExpressLRS/pull/143)
 
 ## Compatability Options
 ```
