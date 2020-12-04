@@ -47,6 +47,7 @@ You are welcome to
 | FrSky | RX   | R9mini    | IPEX antenna      |
 | FrSky | RX   | R9mx      | more fragile than r9mm    |
 | FrSky | RX   | R9slim+      | right antenna only       |
+| ImmersionRC | RX | Ghost Atto/Zepto | 
 
 :information_desk_person: Please check our wiki page on [hardware support](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware)!
 
