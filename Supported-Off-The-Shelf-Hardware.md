@@ -26,7 +26,7 @@ Currently only DIY
 | FrSky R9M (2019) | :heavy_check_mark: | Possibly inverter mod on [Transmitter](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018#transmitter-notes) | 1W* | :x: | :heavy_check_mark: | | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX) | OpenTX |
 | FrSky R9M Lite | :heavy_check_mark: | | 50mW** | :x: | :heavy_check_mark: | | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX) | OpenTX |
 
-\* For > 250mW [Fan mod](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover) is heavily recommended
+\* For > 250mW [Fan mod](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover) is heavily recommended  
 \** FrSky is running the rf chip out of specification at 100mW, so it's being limited to 50mW in ELRS
 ## RX
 - FrSky R9 Mini
