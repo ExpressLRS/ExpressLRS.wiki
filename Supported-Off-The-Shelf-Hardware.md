@@ -4,17 +4,28 @@
 ExpressLRS can be flashed to a range of different targets for both the transmitter module (TX) and the receiver (RX). This page describes the hardware options and their differences. See [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) for info on how to get ExpressLRS onto these targets.
 
 ## Contents
-- [FrSky R9M](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#frsky-r9m-2018--2019-model)
+- [2.4GHz](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#2.4GHz)
+- [900MHz](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#900MHz)
 
-- [TTGO LoRa v1](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#ttgo-lora-v1)
+# 2.4GHz
+## TX
+- TTGO LoRa v1
+- TTGO LoRa v2
+## RX
+- Ghost Atto
+- Ghost Zepto
 
-- [TTGO LoRa v2](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#ttgo-lora-v2)
+# 900Mhz
+## TX
+- FrSky R9M (2018 & 2019 models)
+## RX
+- FrSky R9 Mini
+- FrSky R9MM
+- FrSky R9mx
+- FrSky R9slim PLUS 2 Antennas
 
-- [FrSky R9mm and R9 mini](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#frsky-r9-mini-or-r9mm)
-
-- [FrSky R9mx](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#frsky-r9mx)
-
-- [FrSky R9slim PLUS 2 Antennas](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#FrSky-R9slim-PLUS-2-Antennas)
+# Page is currently being reworked. Below is the old one.
+***
 
 ## Supported TX Modules
 
