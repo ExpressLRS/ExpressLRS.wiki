@@ -11,18 +11,20 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 ## TX
 Currently only DIY
 ## RX
-| Name | Reverseable Flashing? | STLink | FTDI |
+| Name | Reverseable Flashing? | STLink | FTDI | OpenTX |
 | --- | --- | --- | --- |
-| Ghost Atto  | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: |
-| Ghost Zepto | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: |
+| Ghost Atto  | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :heavy_minus_sign: |
+| Ghost Zepto | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :heavy_minus_sign: |
 
 # 900Mhz
 ## TX
-| Name | Required Mods to make Module | Power limit | Flashing |
+| Name | Reverseable Flashing? | Required Mods to make Module | Power limit | USB | STLink | FTDI | OpenTX | Recommended way of flashing |
 | --- | --- | --- | --- |
-| TTGO LoRa v1 | Enclosure, Pin Header & Voltage Reg | 10mW | USB |
-| TTGO LoRa v2 | Enclosure, Pin Header & Voltage Reg | 50mW | USB |
-- FrSky R9M (2018 & 2019 models)
+| TTGO LoRa v1 | :heavy_minus_sign: | Enclosure, Pin Header & Voltage Reg | 10mW | :heavy_check_mark: | :x: | :x: | USB |
+| TTGO LoRa v2 | :heavy_minus_sign: | Enclosure, Pin Header & Voltage Reg | 50mW | :heavy_check_mark: | :x: | :x: | USB |
+| FrSky R9M (2018) | :heavy_plus_sign: | [Inverter mod on module](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018) and maybe on [Transmitter](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018#transmitter-notes) | 1W* | :x: | | | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX) | OpenTX |
+| FrSky R9M (2019) | :heavy_plus_sign: | Possibly inverter mod on [Transmitter](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018#transmitter-notes) | 1W* | :x: | | | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX) | OpenTX |
+\* For > 250mW [Fan mod](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover) is heavily recommended
 ## RX
 - FrSky R9 Mini
 - FrSky R9MM
