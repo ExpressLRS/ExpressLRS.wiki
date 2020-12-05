@@ -13,8 +13,8 @@ Currently only DIY
 ## RX
 | Name | Reverseable Flashing? | STLink | FTDI |
 | --- | --- | --- | --- |
-| Ghost Atto  | :x: | [:heavy_check_mark:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: |
-| Ghost Zepto | :x: | [:heavy_check_mark:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: |
+| Ghost Atto  | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: |
+| Ghost Zepto | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: |
 
 # 900Mhz
 ## TX
