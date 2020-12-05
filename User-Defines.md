@@ -28,12 +28,14 @@ This is a relatively simple one - enable whatever regulatory domain you are in. 
 ```
 #-DHYBRID_SWITCHES_8
 ```
-NB The switch mode MUST match on the transmitter and ALL receivers that you use with it. DO NOT mix switch modes. There is currently no check to make sure the transmitter and receiver are using the same mode and the switches will be misinterpreted leading to unexpected behaviour that may include unintentional arming.
+NB The switch mode MUST match on the transmitter and ALL receivers that you use with it. DO NOT mix switch modes. There is currently no check* to make sure the transmitter and receiver are using the same mode and the switches will be misinterpreted leading to unexpected behaviour that may include unintentional arming.
 
 There are 2 available choices here. 
 1. The default choice is to have 4 `1bit` switches (which corresponds to 2 position switches). 🥈 
 
 2. The other option is `DHYBRID_SWITCHES_8` where the first switch is treated as a **low-latency switch to be used for arm/disarm** 🏃 . It is sent with every packet. For the remaining `7 switches` the first `3 bits` are the switch ID, followed by `2 bits` for the switch value. Switches that have changed **are given priority**, otherwise each switch value is sent in a round-robin 🐦. All switches are encoded for `3 position` support. All analog channels 🤖 are reduced to `10 bit resolution` to free up space in the RC packet for switches. For all use cases besides *absolute speed* **we recommend using hybrid switches over sequential or 1-bit switches**. The only "downside" ⬇️  is the reduced channel resolution, but that turns out to not be important because _Betaflight only interprets channels as 10bit_, so no resolution is actually lost.
+
+\* A change was added in master-dev on November 30th 2020 that should prevent connection of rx to a tx with a different switch mode.
 
 ## Output Power Limit (R9M only)
 There has been some reports of the R9M modules showing instability at >250mw with stock cooling. This in part because the ELRS uses a higher duty cycle for transmission compared to stock firmware. By default the power is limited to 250mw you can unlock up to 1000mw by enabling the following option. Do this at your own risk if you make no cooling modifications. 
