@@ -9,11 +9,15 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 # 2.4GHz
 ## TX
-- TTGO LoRa v1
-- TTGO LoRa v2
+| Name | Required Mods to make Module | Power limit | Flashing |
+| --- | --- | --- | --- |
+| TTGO LoRa v1 | Enclosure, Pin Header & Voltage Reg | 10mW | USB |
+| TTGO LoRa v2 | Enclosure, Pin Header & Voltage Reg | 10mW | USB |
 ## RX
-- Ghost Atto
-- Ghost Zepto
+| Name | Reverseable Flashing? | STLink | FTDI |
+| --- | --- | --- | --- |
+| Ghost Atto  | :x: | [:heavy_check_mark:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: |
+| Ghost Zepto | :x: | [:heavy_check_mark:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: |
 
 # 900Mhz
 ## TX
