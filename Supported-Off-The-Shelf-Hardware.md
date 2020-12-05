@@ -9,10 +9,7 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 # 2.4GHz
 ## TX
-| Name | Required Mods to make Module | Power limit | Flashing |
-| --- | --- | --- | --- |
-| TTGO LoRa v1 | Enclosure, Pin Header & Voltage Reg | 10mW | USB |
-| TTGO LoRa v2 | Enclosure, Pin Header & Voltage Reg | 10mW | USB |
+Currently only DIY
 ## RX
 | Name | Reverseable Flashing? | STLink | FTDI |
 | --- | --- | --- | --- |
@@ -21,6 +18,10 @@ ExpressLRS can be flashed to a range of different targets for both the transmitt
 
 # 900Mhz
 ## TX
+| Name | Required Mods to make Module | Power limit | Flashing |
+| --- | --- | --- | --- |
+| TTGO LoRa v1 | Enclosure, Pin Header & Voltage Reg | 10mW | USB |
+| TTGO LoRa v2 | Enclosure, Pin Header & Voltage Reg | 50mW | USB |
 - FrSky R9M (2018 & 2019 models)
 ## RX
 - FrSky R9 Mini
