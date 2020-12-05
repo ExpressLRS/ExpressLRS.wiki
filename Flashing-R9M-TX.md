@@ -1,4 +1,4 @@
-# Flashing R9M TX
+# Flashing R9M (+Lite) TX
 
 **[Here](https://youtu.be/DG3f-lnNlms)** is a 2min demo showing the steps below. 💻 
 
