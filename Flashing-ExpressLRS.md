@@ -18,10 +18,10 @@ Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Na
 ## FrSky TXes
 
 - For a stock R9M use the **[TX Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX)**  
-- If you previously flashed your device with an **[STLink]** you will need to use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m)**
+  - If you previously flashed your device with an **[STLink]** you will need to use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m)**
 
 - For a stock R9M Lite use the **[TX Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX)**, with the R9M bootloader and R9M_Lite Target in platformio  
-- As with the regular R9M, if you've previously flashed your device with an **[STLink]**, you will need to use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m-lite)**.
+  - As with the regular R9M, if you've previously flashed your device with an **[STLink]**, you will need to use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m-lite)**.
 
 ## FrSky RXes
 
