@@ -5,5 +5,6 @@ Below you can find a list of terms you might not be sure about, as well as some 
 - `OTX`: OpenTX
 - `FW`: Firmware
 - `BL`: Bootloader, loads the FW
+- `S.Port`: SmartPort, sometimes referred to as `sport`. FrSky "telemetry" protocol. The `S.Port` also gets used for updating FrSky receivers.
 
 To be continued.
