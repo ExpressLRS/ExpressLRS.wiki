@@ -31,6 +31,10 @@ Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Na
 
 - The R9 Slim+ can also be **[flashed using a TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9slim-PLUS-(2-Antennas)-with-TX)**.
 
+## ImmersionRC RXes
+
+- The Atto / Zepto can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx)**
+
 
 ## ✅ Congratulations! You are getting close!
 
