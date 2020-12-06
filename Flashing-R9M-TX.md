@@ -1,6 +1,8 @@
-# Flashing R9M (+Lite) TX
+# Flashing R9M TXes
 
 **[Here](https://youtu.be/DG3f-lnNlms)** is a 2min demo showing the steps below. 💻 
+
+This works for both the `R9M` and `R9 Lite` TX modules
 
 ## OpenTX
 An updated build of Opentx will be required to flash the .elrs file https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/OpenTX
