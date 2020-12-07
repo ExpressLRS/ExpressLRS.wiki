@@ -1,9 +1,7 @@
 ![Other-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/other.png)
-Flashing R9M 2018 TX module bootloader can be done this same way using A10 A9 pins except r9mbootloader.bin should be used instead of Bootloader.hex
+Flashing R9M 2018 TX module bootloader can be done this same way using A10 A9 pins except `r9mbootloader.bin` should be used instead of `Bootloader.hex`.
 
-First setup VScode as per the wiki then
-Download [stm32flash](https://sourceforge.net/p/stm32flash/wiki/Home/) 
-Copy Bootloader.hex into same folder 
+First setup VScode as per the wiki, download [stm32flash](https://sourceforge.net/p/stm32flash/wiki/Home/) and copy `Bootloader.hex` into the same folder.
 
 1 Connect your receiver to the FTDI adapter 5v, Gnd, A9 TX->RX, A10 RX->TX as shown below
 
@@ -17,7 +15,7 @@ Copy Bootloader.hex into same folder
 
 4 open stm32flash in cmd
 
-5 run `stm32flash COM5` (case sensitive, your com port may be different) confirms ftdi working. If it says failed to init device your TX,RX may be swapped.
+5 running `stm32flash COM5` (case sensitive, your com port may be different) confirms ftdi working. If it says `failed to init device` your TX,RX might be swapped.
 
 ![](https://github.com/l2smith2/ExpressLRS/blob/master-dev/img/r9%20ftdi/2nd.JPG?raw=true)
 
@@ -41,20 +39,20 @@ Copy Bootloader.hex into same folder
 
 12 Connect to flight controller spare uart A9 TX->RX, A10 RX->TX, 5V and Gnd
 
-13 set correct uart to serial RX then serial rx type to crossfire in betaflight configurator, save and reboot.
+13 Set correct uart to serial RX then serial rx type to crossfire in betaflight configurator, save and reboot.
 
-13 build r9mm via betaflight in vscode, if it fails you may need to install git client.
+13 Build r9mm via betaflight in vscode, if it fails you may need to install git client.
 ![](https://github.com/l2smith2/ExpressLRS/blob/master-dev/img/r9%20ftdi/8th.JPG?raw=true)
 
-14 connect FC via usb then power while holding RX bind button to force RX bootloader dfu mode for first flash. (red green alternate flashing led)
+14 Connect FC via USB then power while holding RX bind button to force RX bootloader dfu mode for first flash. (red green alternate flashing led)
 
-15 click upload in vscode should see flash and success. all future flashing will auto boot into dfu without the need for holding the bind button
+15 Click upload in vscode should see flash and success. All future flashing will auto boot into dfu without the need for holding the bind button
 ![](https://github.com/l2smith2/ExpressLRS/blob/master-dev/img/r9%20ftdi/9th%20success.JPG?raw=true)
 
 16 Power cycle, slow flashing red means no radio link. green and red solid radio is linked, TX/RX can't be too close for a good link (you will need an r9m or r9mlite flashed to test)
 
 17 Setup your radio with flashed module and ELRS lua scipt, setup betaflight rc channel page as you would. channel 4-8 will only be 2 position switches on/off
 
-18 confirm in betaflight cli `tasks` rx 200hz and/or setup logging debug mode RC_SMOOTHING_RATE and arm without props or even anything but the RX and FC, mash the sticks and see if the log looks like it has smooth rc traces and a consistent low rate.
+18 Confirm in betaflight cli `tasks` rx 200hz and/or setup logging debug mode RC_SMOOTHING_RATE and arm without props or even anything but the RX and FC, mash the sticks and see if the log looks like it has smooth rc traces and a consistent low rate.
 
 This is my first attempt at a wiki, hope this helps. Radio setup and flashing TX modules for another page.
