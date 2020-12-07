@@ -30,7 +30,7 @@ Currently only DIY
 \** FrSky is running the rf chip out of specification at 100mW, so it's being limited to 50mW in ELRS
 
 ## RX
-Additonally all RX support updating the firmware after having flashed the expressLRS bootloader.
+Additonally to the mentioned means all RX support updating the firmware **after** having flashed the expressLRS bootloader via [Betaflight Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough).
 | Name | Reverseable Flashing? | STLink | FTDI | OpenTX |
 | --- | --- | --- | --- | --- |
 | FrSky R9 Mini | | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2) | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter) | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX) |
