@@ -9,6 +9,7 @@
 - [Binding](Binding)
 - [Updating](Updating-ExpressLRS-(from-GitHub))
 - [User Defines](User-Defines)
+- [Glossary](Glossary)
 # Hardware
 - [Supported HW](Supported-Off-The-Shelf-Hardware)
 - [R9M Inverter Mod](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018)
