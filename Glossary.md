@@ -10,7 +10,7 @@ Below you can find a list of terms you might not be sure about, as well as some 
 - `MCU`: Micro Controller Unit, generally denotes an embedded system controller as opposed to big iron cpu
 - `OSD`: On Screen Display, refer to [this page for instructions for setup in BF](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#rssi-and-link-quality)
 - `LQ`: Link Quality, our preferred method of measuring the quality of the control link
-- `RSSI dBm`: Measure of power level measured in dBm. Basically, how strong is the signal being received.
-- `RSSI`: Received Signal Strength Indicator, "outdated"/"arbitrary" scaled version of `LQ`. [LQ combined with RSSI dBm should be prefered](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#rssi-and-link-quality)
+- `RSSI dBm`: Measure of power level measured in dBm. Basically, how strong the signal being received is
+- `RSSI`: Received Signal Strength Indicator, "arbitrary" scaled version of `RSSI dBm`. [LQ combined with RSSI dBm should be prefered](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#rssi-and-link-quality)
 
 To be continued.
