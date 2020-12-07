@@ -28,11 +28,15 @@ Currently only DIY
 
 \* For > 250mW [Fan mod](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover) is heavily recommended  
 \** FrSky is running the rf chip out of specification at 100mW, so it's being limited to 50mW in ELRS
+
 ## RX
-- FrSky R9 Mini
-- FrSky R9MM
-- FrSky R9mx
-- FrSky R9slim PLUS 2 Antennas
+Additonally all RX support updating the firmware after having flashed the expressLRS bootloader.
+| Name | Reverseable Flashing? | STLink | FTDI | OpenTX |
+| --- | --- | --- | --- | --- |
+| FrSky R9 Mini | | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2) | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter) | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX) |
+| FrSky R9MM | | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2) | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter) | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX) |
+| FrSky R9slim PLUS | | | | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9slim-PLUS-(2-Antennas)-with-TX) |
+| FrSky R9mx | | | | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9mx-with-TX) |
 
 # Page is currently being reworked. Below is the old one.
 ***
