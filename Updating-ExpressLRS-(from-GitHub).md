@@ -3,6 +3,8 @@
 You've cloned the repository and are now wondering how to get new updates down the line? Then this document is meant for you!  
 Here's a primer on how to keep your local copy of the repository up-to-date.
 
+Note that during the current pre-release development it's often necessary to update both the rx and tx together to keep them compatible, so keep in mind that if you update your tx you may have to update all of your rx to match.
+
 ## Method 1: The clean way - Fetch & Reset
 Probably the **easiest and least troublesome method**, however it'll **overwrite any changes you've made** to your local copy.
 
