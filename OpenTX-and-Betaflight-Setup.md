@@ -77,6 +77,8 @@ To get RSSI and Link Quality displayed in the OSD, set RSSI Channel to "Disabled
 - `Link Quality` displays the mode and the received packages out of the last 100 expected. (`5:99` is Mode 5 (200hz) and 99/100 packages were received.
 - `RSSI dBm` refers to measure of power level that the RX is receiving measured in dBm. The closer to 0, the better. (Typical values would be around `-30` on the bench, dropping during flight).
 
+Incase you're using DJI Goggles, you're required to use "RSSI" as OSD element. Therefore you have to decide between LQ or RSSI, by selecting either AUX11 (LQ) or AUX12 (RSSI) as RSSI Source.
+
 ### Blackbox
 
 Blackbox is handy for evaluating the performance of the RF link for a flight. Set your BB to debug mode `RC_SMOOTHING_RATE`, which will capture the rate that Betaflight is receiving RC Packets from the RX.
