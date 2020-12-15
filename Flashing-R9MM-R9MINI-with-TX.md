@@ -27,6 +27,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 
 
 ## Updating
-Updating is simple, just upload the latest firmware using the `env:Frsky_RX_R9MM_R9MINI_via_BetaflightPassthrough` target in `platformio` 
+Updating is simple, just upload the latest firmware using the `env:Frsky_RX_R9MM_R9MINI_via_BetaflightPassthrough` target in `platformio`.  
+**No button pressing or lipo plugging after hitting upload necessary.**
 
 **Done!** Your receiver should now be bound to your transmitter. Go Fly! 🚁 
