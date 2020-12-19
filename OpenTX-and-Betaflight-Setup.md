@@ -83,29 +83,6 @@ Incase you're using DJI Goggles, you're required to use "RSSI" as OSD element. T
 
 Blackbox is handy for evaluating the performance of the RF link for a flight. Set your BB to debug mode `RC_SMOOTHING_RATE`, which will capture the rate that Betaflight is receiving RC Packets from the RX.
 
-### Feedforward tweaks
-
-Initial suggestions for tuning FF for the higher packet rates that ExpressLRS uses. Set these in the BF CLI:
-These values need validation so try at your own risk unless you know what you're doing
-
-racer: 
-
-```
-set ff_interpolate_sp = ON
-set ff_boost = 0
-set ff_smooth_factor = 0
-```
-
-General freestyle etc:
-
-```
-set ff_interpolate_sp = ON
-set ff_boost = 0
-set ff_smooth_factor = 37
-```
-
-The above assumes the use of the 'crsfshot' external module sync in OpenTX which isn't generally available yet. If you don't have crsfshot then consider using average_2 or average_3 for ff_interpolate_sp.
-
 ### Congrats! You now can go fly with ExpressLRS! Tell us how it feels in the discord.
 
 [Binding Instructions](https://github.com/AlessandroAU/ExpressLRS/wiki/Binding)
