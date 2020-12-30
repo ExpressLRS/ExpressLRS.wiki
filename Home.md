@@ -33,31 +33,53 @@ You are welcome to
  * Join the development community on [Discord](https://discord.gg/dS6ReFY) :family_man_girl_boy:
  * Post on the [**rcgroups** forum](https://www.rcgroups.com/forums/showthread.php?3437865-ExpressLRS-DIY-LoRa-based-race-optimized-RC-link-system) 📰 **(relatively inactive, the discord is much better)**
 
-## Compatible "Off-The-Shelf" Hardware
+## Supported Hardware
 
-ℹ️ Development is ongoing but we are ready to support:
+Development is ongoing but the following hardware is currently compatible
 
-| Brand | Type | Name      | Notes |
-| ----- | ---- | --------- | ----- |
-| FrSky | TX   | R9M       | 2018 and 2019 versions, up to 1W |
-| FrSky | TX   | R9M Lite  | output power in accordance to chip specification 50mW |
-| TTGO  | TX   | LoRa v1   | __not__ recommended due to lower than specification power output ~10mW |
-| TTGO  | TX   | LoRa v2   | power output 50mW |
-| FrSky | RX   | R9mm      | IPEX4 antenna       |
-| FrSky | RX   | R9mini    | IPEX antenna      |
-| FrSky | RX   | R9mx      | more fragile than r9mm    |
-| FrSky | RX   | R9slim+      | right antenna only       |
-| ImmersionRC | RX | [Ghost Atto/Zepto](Flashing-Ghost-Rx) | **Works with the DIY 2.4Ghz TX it will not work with R9 hardware**
+**Frsky Hardware**
+| **RX/TX** | **Hardware**    | **Status**          | **Notes**                                    |
+| --------- | --------------- | ------------------- | -------------------------------------------- |
+| TX        | 2018 R9M        | Fully Supported     | Requires resistor mod for lowest latency     |
+| TX        | 2019 R9M        | Fully Supported     | Resistor mod not required                    |
+| TX        | R9M Lite        | Fully Supported     | Limited to 50mW                              |
+| TX        | R9M Lite Pro    | In Development      |                                              |
+| RX        | R9MM            | Fully Supported     |                                              |
+| RX        | R9MX            | Fully Supported     |                                              |
+| RX        | R9mini          | Fully Supported     |                                              |
+| RX        | R9slimplus      | Fully Supported     |                                              |
+| RX        | R9slimplusOTA   | Fully Supported     |                                              |
 
-:information_desk_person: Please check our wiki page on [hardware support](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware)!
+**Jumper Hardware**
+| **RX/TX** | **Hardware**    | **Status**          | **Notes**                                                         |
+| --------- | --------------- | ------------------- | ----------------------------------------------------------------- |
+| RX        | R900 mini       | Fully Supported     | Can only be flashed via stlink,  BAD included antenna             |
 
-## Work-In-Progress Hardware
+**ImmersionRC Ghost Hardware**
+| **RX/TX** | **Hardware**    | **Status**          | **Notes**                                    |
+| --------- | --------------- | ------------------- | -------------------------------------------- |
+| RX        | Ghost Atto      | Fully Supported     | Can only be flashed via stlink               |
+| RX        | Ghost Zepto     | Fully Supported     | Can only be flashed via stlink               |
 
-:warning: Support is preliminary - **not** ready for flight:
+**DIY 2.4GHz Hardware**
+| **RX/TX** | **Hardware**                       | **Status**          | **Notes**                                    |
+| --------- | ---------------                    | ------------------- | -------------------------------------------- |
+| TX        | ESP32 Module (E28 SX1280)          | Fully Supported     | Flashable via USB, 250mW max                 |
+| TX        | ESP32 Module (F27 SX1280)          | In Testing          | Flashable via USB, 250mW max                 |
+| TX        | ESP32 Module (Bare SX1280)         | Fully Supported     | Flashable via USB, 20mW max                  |
+| RX        | 20x20mm RX                         | Fully Supported     | Supports WIFI Updating                       |
+| RX        | Nano RX                            | Fully Supported     | Supports WIFI Updating                       |
+| RX        | CCG Nano RX                        | Fully Supported     | No WIFI, STM32 Based                         |
 
-| Brand | Type | Name                   |
-| ----- | ---- | ---------------------- |
-| FrSky | TX   | R9M Lite __Pro__       |
+**DIY 900MHz Hardware**
+| **RX/TX** | **Hardware**                           | **Status**          | **Notes**                                    |
+| --------- | ---------------                        | ------------------- | -------------------------------------------- |
+| TX        | DIY Module (RFM95 Module)              | Fully Supported     | Flashable via USB, 50mW max                  |
+| TX        | DIY Module (E19 Module)                | Fully Supported     | No longer recommended                        |
+| TX        | TTGO V1 Dev Board                      | Fully Supported     | No longer recommended                        |
+| TX        | TTGO V2 Dev Board                      | Fully Supported     | Supports WIFI Updating, 50mW max             |
+| RX        | DIY mini RX                            | Fully Supported     | Supports WIFI Updating                       |
+| RX        | DIY 20x20 RX                           | Fully Supported     | Supports WIFI Updating                       |
 
 🐰 Please [join the discord](https://github.com/AlessandroAU/ExpressLRS/wiki#community) to extend hardware support.
 
