@@ -1,5 +1,7 @@
 # Flashing FrSky TXes with STLink
 
+This is the old method of flashing your TX. You can now also flash [from an updated OpenTX build](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX).
+
 ## R9M 
 
 If you're the type of person that prefers a youtube video rather than written instructions, please see: https://www.youtube.com/watch?v=OyChwqE3Q0I otherwise, follow the instructions below.
