@@ -3,6 +3,14 @@
 
 Once you had the time of your life setting up the [toolchain](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-and-Git-Setup) 🧰 you are **ready** to Flash ⚡ ExpressLRS to supported [hardware](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware).
 
+## Selecting the Latest Release
+Before we can do any building, you need to select the latest release build of ELRS. The current release is [0.1.0-RC1](https://github.com/AlessandroAU/ExpressLRS/releases/tag/0.1.0-RC1), therefore in Visual Studio Code you should select that branch. The location of the selector is shown below. 🖱️ 
+
+<img src="https://media.discordapp.net/attachments/738450139693449258/796510597041881088/Screen_Shot_2021-01-06_at_2.48.38_PM.png?width=2330&height=1456" width=40%>
+<img src="https://cdn.discordapp.com/attachments/738450139693449258/796510905605029918/Screen_Shot_2021-01-06_at_2.49.52_PM.png" width=38.5%>
+
+Click the selector, and then type in the name of the Tag, currently `0.1.0-RC1`. If you want to run something more at the cutting edge, `master` will contain bugfixes and `develop` will be on the cutting edge with new features (and more bugs)
+
 ## Building Targets using PlatformIO
 
 1. 📂 When you first launch `Visual Studio Code`, you should see the `PlatformIO Home Page` in a tab.
