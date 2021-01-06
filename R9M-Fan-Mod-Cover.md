@@ -37,6 +37,7 @@ Additionally to the [3D printed Cover](https://github.com/AlessandroAU/ExpressLR
 * Thermalpad 0.5mm ` "2507 25MM 25x25x13MM Hydrulic bearing Graphics card Cooling fan with heat sink 5V 12V m.2 SSD Fan with 2pin"`
 * Fan + Heatsink ` "1pc 100mmx100mmx0.5mm GPU Northbridge IC LED Chipset Heatsink Cooling Conductive Silicone Thermal Pad,100x100x0.5mm w/ 3.2W/M-K"`
 
+The screw heads are cutted off to reduce height.
 
 <img src="https://cdn.discordapp.com/attachments/793420078304460811/793437080176295986/20201222_225533.jpg" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/793437080176295986/20201222_225533.jpg" width="auto" height="200px" />
 
