@@ -2,6 +2,8 @@
 
 🚯 This wiki is currently a **work in progress**!
 
+### AS OF January 6th 2021, ELRS has a prerelease version - RC1. THIS IS THE RECOMMENDED VERSION
+
 # Welcome to the `ExpressLRS` wiki!
 
 ### :hatching_chick:`TLDR?` [Get started quickly!](https://github.com/AlessandroAU/ExpressLRS/wiki/Toolchain-and-Git-Setup)
