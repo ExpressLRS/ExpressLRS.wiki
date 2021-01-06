@@ -3,7 +3,7 @@
 
 Initially this mod is brought to life by [Niklas Voigt](https://discordapp.com/users/773143572354039828) and Seba112PL as beta tester and is still a work in progress.. if you have suggestions don't hesitate to contact.
 
-**With this mod your R9M can handle 1W max**
+⚠️**With this mod your R9M can handle 1W max**
 
 <img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-top.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-top.png" width="40%" height="auto" /><img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-bottom.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-bottom.png" width="40%" height="auto" />
 
