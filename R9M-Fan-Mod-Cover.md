@@ -5,7 +5,7 @@ Initially this mod is brought to life by [Niklas Voigt](https://discordapp.com/u
 
 ⚠️**With this mod your R9M can handle 1W max**
 
-<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-top.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-top.png" width="40%" height="auto" /><img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-bottom.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-bottom.png" width="40%" height="auto" />
+<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-top.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-top.png" width="auto" height="400px" /><img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-bottom.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-bottom.png" width="auto" height="400px" />
 
 You need a **20x20mm** or **25x25mm** **fan** in **5V** version. 
 Both sizes are supported. To secure the fan into the cover you can use **2x M2 screws**, a thread is already in the print.
@@ -15,6 +15,7 @@ R9M Fan Mod Cover is build out of four Parts and a Sticker:
 
 <img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-description.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-description.png" width="50%" height="auto" />
 
+### Download:
 * [R9M-Fan-Case-Cover.stl](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-Cover.stl)
 * [R9M-Fan-Case-Pins.stl](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-Pins.stl)
 * [R9M-Fan-Case-XT30.stl](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-XT30.stl)
@@ -28,7 +29,30 @@ Additionally to the fan you'll need one N-Channel MOSFET (e.g. `BS170` has built
 <img src="https://cdn.discordapp.com/attachments/738450139693449258/783278947914743848/unknown.png" data-canonical-src="https://cdn.discordapp.com/attachments/738450139693449258/783278947914743848/unknown.png" width="40%" height="auto" />
 
 ***
+
+# 2W Mod (⚠️Only do this if you know what you are doing!⚠️)
+
+Additionally to the [3D printed Cover](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover/_edit#r9m-fan-mod-cover) & the [Controllable Fan Mod](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover/_edit#controllable-fan-mod) you'll need:
+
+* Thermalpad 0.5mm ` "2507 25MM 25x25x13MM Hydrulic bearing Graphics card Cooling fan with heat sink 5V 12V m.2 SSD Fan with 2pin"`
+* Fan + Heatsink ` "1pc 100mmx100mmx0.5mm GPU Northbridge IC LED Chipset Heatsink Cooling Conductive Silicone Thermal Pad,100x100x0.5mm w/ 3.2W/M-K"`
+
+
+<img src="https://cdn.discordapp.com/attachments/793420078304460811/793437080176295986/20201222_225533.jpg" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/793437080176295986/20201222_225533.jpg" width="auto" height="200px" />
+
+<img src="https://cdn.discordapp.com/attachments/793420078304460811/793437183066767380/IMG_20201222_232807.jpg" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/793437183066767380/IMG_20201222_232807.jpg" width="auto" height="200px" />
+
+<img src="https://cdn.discordapp.com/attachments/793420078304460811/793437249836154890/IMG_20201222_225058.jpg" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/793437249836154890/IMG_20201222_225058.jpg" width="auto" height="200px" />
+
+<img src="https://cdn.discordapp.com/attachments/793420078304460811/793437250469363742/20201222_224942.jpg" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/793437250469363742/20201222_224942.jpg" width="auto" height="200px" />
+
+<img src="https://cdn.discordapp.com/attachments/793420078304460811/793437324292653087/20201222_224552.jpg" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/793437324292653087/20201222_224552.jpg" width="auto" height="200px" />
+
+If you can see in picture 3, the 5v fan is connected to the power source of the module, so the fan is used with some overvoltage and spins with higher rpm... tested for a long time and should not be a problem for the fan.
+If you don't know how to allow the 2W in the firmware, don't do this mod!🤦‍♂️
+
+***
 # Here are some makes:
-<img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/view-real.jpg" width="30%"/>
-<img src="https://cdn.discordapp.com/attachments/596350022191415320/779739399637827605/20201121_170555.jpg" width="30%">
-<img src="https://scontent-dus1-1.xx.fbcdn.net/v/t1.0-9/s1080x2048/128777451_1571776479672151_1685103726288448693_o.jpg?_nc_cat=107&ccb=2&_nc_sid=825194&_nc_ohc=6wg0JJQ2HpYAX89ucxj&_nc_ht=scontent-dus1-1.xx&tp=7&oh=22585c67533a10912fdde88829edacf1&oe=5FEB448C" width="30%">
+<img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/view-real.jpg" width="auto" height="300px"/>
+<img src="https://cdn.discordapp.com/attachments/596350022191415320/779739399637827605/20201121_170555.jpg" width="auto" height="300px">
+
