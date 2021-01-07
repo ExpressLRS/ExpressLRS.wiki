@@ -26,8 +26,8 @@ R9M Fan Mod Cover is build out of four Parts and a Sticker:
 # Controllable Fan Mod
 Additionally to the fan you'll need one NPN Transistor (e.g. `2N4401`) or N-Channel MOSFET (e.g. `BS170` has built-in Shotky-Diode) and a resistor (200-3k7)
 
-<img src="https://cdn.discordapp.com/attachments/793420078304460811/796694362670759966/n-channel-mosfet.png" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/796694362670759966/n-channel-mosfet.png" width="auto" height="500px" />
-<img src="https://cdn.discordapp.com/attachments/793420078304460811/796694372540350484/npn-transistor.png" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/796694372540350484/npn-transistor.png" width="auto" height="500px" />
+<img src="https://cdn.discordapp.com/attachments/793420078304460811/796694362670759966/n-channel-mosfet.png" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/796694362670759966/n-channel-mosfet.png" width="auto" height="400px" />
+<img src="https://cdn.discordapp.com/attachments/793420078304460811/796694372540350484/npn-transistor.png" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/796694372540350484/npn-transistor.png" width="auto" height="400px" />
 
 ***
 
