@@ -24,9 +24,10 @@ R9M Fan Mod Cover is build out of four Parts and a Sticker:
 
 ***
 # Controllable Fan Mod
-Additionally to the fan you'll need one N-Channel MOSFET (e.g. `BS170` has built-in Shotky-Diode) and a resistor (200-3k7)
+Additionally to the fan you'll need one NPN Transistor (e.g. `2N4401`) or N-Channel MOSFET (e.g. `BS170` has built-in Shotky-Diode) and a resistor (200-3k7)
 
-<img src="https://cdn.discordapp.com/attachments/738450139693449258/783278947914743848/unknown.png" data-canonical-src="https://cdn.discordapp.com/attachments/738450139693449258/783278947914743848/unknown.png" width="40%" height="auto" />
+<img src="https://cdn.discordapp.com/attachments/793420078304460811/796694362670759966/n-channel-mosfet.png" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/796694362670759966/n-channel-mosfet.png" width="auto" height="500px" />
+<img src="https://cdn.discordapp.com/attachments/793420078304460811/796694372540350484/npn-transistor.png" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/796694372540350484/npn-transistor.png" width="auto" height="500px" />
 
 ***
 
@@ -56,4 +57,6 @@ If you don't know how to allow the 2W in the firmware, don't do this mod!🤦‍
 # Here are some makes:
 <img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/view-real.jpg" width="auto" height="300px"/>
 <img src="https://cdn.discordapp.com/attachments/596350022191415320/779739399637827605/20201121_170555.jpg" width="auto" height="300px">
+<img src="https://cdn.discordapp.com/attachments/793420078304460811/796689855773147156/IMG_20210107_113957.jpg" width="auto" height="300px">
+
 
