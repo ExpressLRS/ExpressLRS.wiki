@@ -1,12 +1,12 @@
 # Contributing to Express LRS
 
-## Fork, Branch, Code, then PR
+## Fork, Branch, Code, Bench test, Flight test, then PR
 
 ### Fork
 
 To contribute to the ExpressLRS codebase, you need to first fork the code. Github has a guide on how to do this here: https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/fork-a-repo
 
-One you have your forked copy, clone down the code to your computer using your favourite git client.
+Once you have your forked copy, clone down the code to your computer using your favourite git client.
 
 ### Branch
 
@@ -24,7 +24,7 @@ Using your favourite git client, change to the `develop` branch, and then create
 
 Write your changes. Try and follow the code formatting that exists already so our codebase doesn't end up being an inconsistent mess ;)
 
-When your done, check that all targets compile using the "Build All" button in platformio. Commit your changes and push to your fork of the repo.
+When you're done, check that all targets compile using the "Build All" button in platformio. Commit your changes and push to your fork of the repo.
 
 ### Pull Request
 
@@ -38,7 +38,7 @@ Post your PR in the #development channel on Discord, and ask devs to review the 
 
 1. Be Nice
 
-2. Be Patient - the devs need to sleep too, they are also human
+2. Be Patient - the devs need to sleep, have jobs, families, and also fly quads... they are human
 
 3. Follow the Rules
 
