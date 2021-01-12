@@ -4,7 +4,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 
 ## Flashing Bootloader
 
-1. **Copy** [`r9slimPlus_elrs_bl.frk`](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/bootloader/r9slimPlus_elrs_bl.frk) to your memory card 👭 
+1. **Copy** [`r9slimPlus_elrs_bl.frk`](https://github.com/AlessandroAU/ExpressLRS/blob/master/src/bootloader/r9slim_plus_elrs_bl.frk) to your memory card 👭 
 2. **Wire** the receiver to the `SmartPort` as shown in the image below (🟠   - `S.Port`) 
 <img src="https://media.discordapp.net/attachments/738450139693449258/775804526971977758/image0.jpg?width=1092&height=1456" width="40%">
 
