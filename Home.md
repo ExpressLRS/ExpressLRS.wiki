@@ -2,7 +2,7 @@
 
 🚯 This wiki is currently a **work in progress**!
 
-### AS OF January 6th 2021, ELRS has a prerelease version - [RC1](https://github.com/AlessandroAU/ExpressLRS/releases/tag/0.1.0-RC1). THIS IS THE RECOMMENDED VERSION
+### AS OF January 6th 2021, ELRS has a prerelease version - [RC2](https://github.com/AlessandroAU/ExpressLRS/releases/tag/0.1.0-RC2). THIS IS THE RECOMMENDED VERSION
 
 # Welcome to the `ExpressLRS` wiki!
 
