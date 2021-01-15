@@ -9,7 +9,7 @@ Before we can do any building, you need to select the latest release build of EL
 <img src="https://media.discordapp.net/attachments/738450139693449258/796510597041881088/Screen_Shot_2021-01-06_at_2.48.38_PM.png?width=2330&height=1456" width=40%>
 <img src="https://cdn.discordapp.com/attachments/738450139693449258/796510905605029918/Screen_Shot_2021-01-06_at_2.49.52_PM.png" width=38.5%>
 
-Click the selector, and then type in the name of the Tag, currently `0.1.0-RC1`. If you want to run something more at the cutting edge, `master` will contain bugfixes and `develop` will be on the cutting edge with new features (and more bugs)
+Click the selector, and then type in the name of the Tag, currently `0.1.3-RC2` (0.1.0-RC1 shown). If you want to run something more at the cutting edge, `master` will contain bugfixes and `develop` will be on the cutting edge with new features (and more bugs)
 
 ## Building Targets using PlatformIO
 
