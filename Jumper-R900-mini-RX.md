@@ -1,0 +1,15 @@
+![Other-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/other.png)
+
+# Flashing Jumper R900 mini RX
+
+1. Wire `3.3v`, `GND`, `CLK` (C), and `DIO` (D) to their respective pins on the RX from the StLink.
+<img src="https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/img/r900mini-rx/r900mini-side2-closeup.jpg" width = "30%">
+
+Because those pins are so small one option is to only solder a wire on the `CLK` and `DIO` then power it with the 5v pin with external power source. 
+
+2. Select the `env:Jumper_RX_R900MINI_via_STLINK` in VisualStudio target and **Upload**.
+
+3. After connecting RX and TX to a flight controller and setting up the receiver with the CRSF serial protocol, the `env:Jumper_RX_R900MINI_via_Passthrough` target may now be used for future uploads through [Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough).
+
+Done! Your receiver should now be bound to your transmitter. Go Fly! 🚁
+
