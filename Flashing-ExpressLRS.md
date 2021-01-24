@@ -43,6 +43,10 @@ Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Na
 
 - The Atto / Zepto can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx)**
 
+## Jumper RXes
+
+- The R900mini can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Jumper-R900-Mini-with-STLink)**
+
 
 ## ✅ Congratulations! You are getting close!
 
