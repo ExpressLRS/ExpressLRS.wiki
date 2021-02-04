@@ -31,3 +31,5 @@ This will pull a new revision of the remote repository to your own local reposit
 
 # Actual Updating
 Afterwards just flash your RX/TX. (Remember, for RX you can use [Betaflight Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough) after having flashed ExpressLRS once.)
+
+If you have ESP-based hardware, you can also use [WiFi updating](https://github.com/AlessandroAU/ExpressLRS/wiki/WIFI-Updating)
