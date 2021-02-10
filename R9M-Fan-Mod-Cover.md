@@ -55,9 +55,9 @@ If you don't know how to allow the 2W in the firmware, don't do this mod!🤦‍
 
 ***
 # Here are some makes:
-<img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/view-real.jpg" width="auto" height="300px"/>
-<img src="https://cdn.discordapp.com/attachments/596350022191415320/779739399637827605/20201121_170555.jpg" width="auto" height="300px">
-<img src="https://cdn.discordapp.com/attachments/793420078304460811/796689855773147156/IMG_20210107_113957.jpg" width="auto" height="300px">
-<img src="https://cdn.discordapp.com/attachments/596350022191415320/809119705650561034/20210210_094701.jpg" width="auto" height="300px">
+<img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/view-real.jpg" width="auto" height="250px"/>
+<img src="https://cdn.discordapp.com/attachments/596350022191415320/779739399637827605/20201121_170555.jpg" width="auto" height="250px">
+<img src="https://cdn.discordapp.com/attachments/793420078304460811/796689855773147156/IMG_20210107_113957.jpg" width="auto" height="250px">
+<img src="https://cdn.discordapp.com/attachments/596350022191415320/809119705650561034/20210210_094701.jpg" width="auto" height="250px">
 
 
