@@ -11,7 +11,7 @@
 - [User Defines](User-Defines)
 - [Glossary](Glossary)
 # Hardware
-- [Supported HW](Supported-Off-The-Shelf-Hardware)
+- [Supported HW](Supported-Hardware)
 - [R9M Inverter Mod](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018)
 - [R9M Fan Mod Cover](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover)
 - [R9M Backpack Addon](ESP-Backpack-Addon)
