@@ -48,6 +48,10 @@ We published [R9M Fan Mod Cover](https://github.com/AlessandroAU/ExpressLRS/wiki
 
 ## Performance Options
 ```
+-DFAST_SYNC
+```
+Experimental Option that adds faster initial syncing. Added in [#243](https://github.com/AlessandroAU/ExpressLRS/pull/243)
+```
 #-DNO_SYNC_ON_ARM
 #-DARM_CHANNEL=AUX1
 ```
@@ -104,5 +108,10 @@ To write your own melody, **[this (Sheet Music 101)](https://github.com/nseidle/
 #-DUSE_ESP8266_BACKPACK
 ```
 This enables communication with the **[ESP Backpack](https://github.com/AlessandroAU/ExpressLRS/wiki/ESP-Backpack-Addon)** for over-the-air updates (`env:FrSky_TX_R9M_via_WiFi`) 🖥️ and debugging via WebSocket 🔍.
+
+```
+#-DUSE-500HZ
+```
+This enables 500Hz mode for 2.4 GHz RXes and TXes. Requires the ELRS Fork of OTX (2.3.10 Currently) to work properly, but the latency is second to none! ⚡ 
 
 
