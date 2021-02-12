@@ -50,7 +50,7 @@ We published [R9M Fan Mod Cover](https://github.com/AlessandroAU/ExpressLRS/wiki
 ```
 -DFAST_SYNC
 ```
-Experimental Option that adds faster initial syncing. Added in [#243](https://github.com/AlessandroAU/ExpressLRS/pull/243)
+Experimental Option that adds faster initial syncing. Merged in [Pull 243](https://github.com/AlessandroAU/ExpressLRS/pull/243)
 ```
 #-DNO_SYNC_ON_ARM
 #-DARM_CHANNEL=AUX1
