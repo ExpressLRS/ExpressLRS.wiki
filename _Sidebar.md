@@ -18,6 +18,7 @@
 - [DIY TX](Building-an-Esp-based-Tx)
 - [DIY RX](Building-an-Esp-Rx)
 # Community
+- [Range Competition](Range-Competition)
 - [Videos](ExpressLRS-Videos)
 - [Discord![external](https://en.wikipedia.org/w/skins/Vector/resources/skins.vector.styles/images/external-link-ltr-icon.svg)](http://discord.gg/dS6ReFY)
 - [RCGroups![external](https://en.wikipedia.org/w/skins/Vector/resources/skins.vector.styles/images/external-link-ltr-icon.svg)](https://www.rcgroups.com/forums/showthread.php?3437865-ExpressLRS-DIY-LoRa-based-race-optimized-RC-link-system)
