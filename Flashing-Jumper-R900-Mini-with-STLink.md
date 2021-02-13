@@ -11,5 +11,7 @@ Because those pins are so small one option is to only solder a wire on the `CLK`
 
 3. After connecting RX2 and TX2 (you will need to solder on the STM32 pins, see picture) to a flight controller and setting up the receiver with the CRSF serial protocol, the `env:Jumper_RX_R900MINI_via_Passthrough` target may now be used for future uploads through [Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough).
 
+NB Remember that TX2 on the R900 is an output and connects to the RX pin on the FC, and RX2 on the R900 is an input and connects to the TX pin on the FC.
+
 Done! Your receiver should now be bound to your transmitter. Go Fly! 🚁
 
