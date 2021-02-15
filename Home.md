@@ -27,6 +27,9 @@
 We do [continuous integration](https://github.com/AlessandroAU/ExpressLRS/actions) and according quality assurance as far as possible.
 
 ![Build Status](https://github.com/AlessandroAU/ExpressLRS/workflows/Build%20ExpressLRS/badge.svg)
+![Release](https://img.shields.io/github/v/release/AlessandroAu/ExpressLRS?include_prereleases)
+![License](https://img.shields.io/github/license/AlessandroAU/ExpressLRS)
+![Stars](https://img.shields.io/github/stars/AlessandroAU/ExpressLRS)
 
 ## Community 
 
@@ -117,7 +120,9 @@ We would love [**you** to help](https://github.com/AlessandroAU/ExpressLRS/wiki#
 
 ## Support
 
-Like our work? Feel free to donate to help support the project. [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=FLHGG9DAFYQZU)
+Like our work? Feel free to donate to help support the project. 
+
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=FLHGG9DAFYQZU)
 
 
 ## Legal
