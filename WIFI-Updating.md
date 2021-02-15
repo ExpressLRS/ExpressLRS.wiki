@@ -1,3 +1,5 @@
+![Hardware-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/other.png)
+
 # WiFi Updating for ESP-based TX/RX
 
 1. Build your firmware with PIO's "build" option
