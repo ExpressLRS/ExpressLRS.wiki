@@ -19,4 +19,5 @@ Easy - connect a **300Ω to 1000Ω resistor** between the `3.3V` and inverter pi
 - `X9D` **only** does 400 kbit/s and __does not allow__ lowering the bitrate to 115200 bit/s - **[modification is required](https://blog.seidel-philipp.de/fixed-inverter-mod-for-tbs-crossfire-and-frsky-qx7/)** 🙅 
 - `X10S` **[modification is required](https://blog.seidel-philipp.de/fixed-inverter-mod-for-tbs-crossfire-and-frsky-qx7/)** 🙅 
 - `X12` **[modification is required](https://blog.seidel-philipp.de/fixed-inverter-mod-for-tbs-crossfire-and-frsky-qx7/)** 🙅 
-- `QX7` allows configuration of the bitrate in the OpenTX hardware menu.  ELRS will work fine using 115200 bit/s but the **[modification is required](https://blog.seidel-philipp.de/fixed-inverter-mod-for-tbs-crossfire-and-frsky-qx7/)** for 400 kbit/s 🙅‍♀️ 
+- `QX7` allows configuration of the bitrate in the OpenTX hardware menu.  ELRS will work fine using 115200 bit/s but the **[modification is required](https://blog.seidel-philipp.de/fixed-inverter-mod-for-tbs-crossfire-and-frsky-qx7/)** for 400 kbit/s 🙅‍♀️
+- The modification is **not** needed for ACCESS radios
