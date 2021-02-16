@@ -26,6 +26,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
     - If RX is powered by LiPo: **Plug** the flight controller, then Upload, then when PIO says `Attempting to reboot into bootloader`, plug in Battery 🔌
 
 
+
 ## Updating
 Updating is simple, just upload the latest firmware using the `env:Frsky_RX_R9MM_R9MINI_via_BetaflightPassthrough` target in `platformio`.  
 **No button pressing or lipo plugging after hitting upload necessary.**
