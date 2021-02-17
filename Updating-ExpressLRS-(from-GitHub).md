@@ -1,4 +1,4 @@
-![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/quick-start.png)
+![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/a5ba7ae0a72c8f6bc77f1fd3cffc7b8dd438e07a/img/software.png)
 # Updating ExpressLRS from GitHub
 You've cloned the repository and are now wondering how to get new updates down the line? Then this document is meant for you!  
 Here's a primer on how to keep your local copy of the repository up-to-date.
