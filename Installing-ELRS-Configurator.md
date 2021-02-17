@@ -20,5 +20,5 @@ Currently, dimitroffs' configurator is only supported on Microsoft Windows.
 
 4) ?? (need a windows box to test)
 
-## :white_check_mark: Done! Configurators Configurated
+## ✅ Done! Configurators Configurated
 :fist_right: Next Up: TODO
