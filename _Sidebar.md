@@ -26,11 +26,8 @@
 - [RCGroups![external](https://en.wikipedia.org/w/skins/Vector/resources/skins.vector.styles/images/external-link-ltr-icon.svg)](https://www.rcgroups.com/forums/showthread.php?3437865-ExpressLRS-DIY-LoRa-based-race-optimized-RC-link-system)
 # Misc Info
 [![Donate](https://img.shields.io/badge/Donate-PayPal-253B80.svg)](https://www.paypal.com/donate?hosted_button_id=FLHGG9DAFYQZU)
-
 ![Build Status](https://github.com/AlessandroAU/ExpressLRS/workflows/Build%20ExpressLRS/badge.svg)
-
 ![Release](https://img.shields.io/github/v/release/AlessandroAu/ExpressLRS?include_prereleases)
 ![Stars](https://img.shields.io/github/stars/AlessandroAU/ExpressLRS)
-
 ![License](https://img.shields.io/github/license/AlessandroAU/ExpressLRS)
 ![Chat](https://img.shields.io/discord/596350022191415318)
