@@ -9,6 +9,16 @@ Flashing the Ghost RX's is currently a **1 WAY** flash once you flash ExpressLRS
 <img src="https://i.imgur.com/vztruRj.png" width = "80%">
 
 2. Select the `env:GHOST_2400_TX_via_STLINK` in VisualStudio target and **Upload**.
+Step 1: Change branch to develop
+Step 2: Click on default 
+Step 3: Search for GHOST_2400_TX_stlink and select it
+Step 4: Click on the explorer (ctrl-shift-e) 
+Step 5: Select user_define.txt
+Step 6: Remove the `#` before `-DRegulatory_Domain_ISM_2400` (This tells the program to use that line)
+Step 7: Click PlatformIO: Upload
+
+<img src="https://i.imgur.com/qm72qWB.png" width = "100%">
+
 
 Done! Your transmitter should now be bound to your transmitter. Go Fly! 🚁
 
