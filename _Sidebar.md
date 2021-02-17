@@ -1,5 +1,8 @@
 # [Home](https://github.com/AlessandroAU/ExpressLRS/wiki)
 
+# Test Image
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=FLHGG9DAFYQZU)
+
 # [[FAQ]]
 
 # Quick Start
