@@ -52,7 +52,7 @@ Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Na
 
 ### ImmersionRC TXes
 
-- The GHOST TX can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-TX)**
+- The GHOST TX can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-TX)** (currently only supported on the `develop` branch)
 
 
 
