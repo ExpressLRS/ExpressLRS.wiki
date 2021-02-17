@@ -18,7 +18,7 @@ Step 3: Search for GHOST_2400_TX_stlink and select it
 
 Step 4: Click on the explorer (ctrl-shift-e) 
 
-Step 5: Select user_define.txt
+Step 5: Select user_defines.txt
 
 Step 6: Remove the `#` before `-DRegulatory_Domain_ISM_2400` (This tells the program to use that line)
 
