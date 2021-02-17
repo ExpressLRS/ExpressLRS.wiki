@@ -10,7 +10,7 @@
 - [User Defines](User-Defines)
 - [Glossary](Glossary)
 # Software
-- [Updating](https://github.com/AlessandroAU/ExpressLRS/wiki/Updating-ExpressLRS-(from-GitHub))
+- [Updating ELRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Updating-ExpressLRS-(from-GitHub))
 - [Wifi Updating](https://github.com/AlessandroAU/ExpressLRS/wiki/WIFI-Updating)
 # Hardware
 - [Supported HW](Supported-Hardware)
