@@ -118,7 +118,7 @@ We would love [**you** to help](https://github.com/AlessandroAU/ExpressLRS/wiki#
 
 Like our work? Feel free to donate to help support the project. 
 
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=FLHGG9DAFYQZU)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-253B80.svg)](https://www.paypal.com/donate?hosted_button_id=FLHGG9DAFYQZU)
 
 
 ## Legal
