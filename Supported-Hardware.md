@@ -8,6 +8,9 @@ For reference, :heavy_check_mark: means **full support**, :heavy_minus_sign: mea
 ## 2.4GHz
 ### TX
 Currently **only** DIY TXes are available see [here](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz)
+
+**[GHST TX IS NOW PARTIALLY SUPPORTED](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-TX)**
+
 **TODO**
 ### RX
 | Name | Price | Rev.? | STLink | FTDI | OTX | 
