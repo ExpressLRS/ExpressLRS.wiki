@@ -16,6 +16,8 @@ Currently, dimitroffs' configurator is only supported on Microsoft Windows.
 
 3) As both of these apps are not signed by developers, you must bypass your system's firewall (system preferences on mac, the "run" option on windows)
 
+    - For Jurg's there are special steps needed for installation on Linux, seen [here](https://github.com/jurgelenas/expresslrs-configurator#linux)
+
 4) ?? (need a windows box to test)
 
 ## :white_check_mark: Done! Configurators Configurated
