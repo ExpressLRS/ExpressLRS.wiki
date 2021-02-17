@@ -59,8 +59,8 @@ Development is ongoing but the following hardware is currently compatible
 **ImmersionRC Ghost Hardware**
 | **RX/TX** | **Hardware**    | **Status**          | **Notes**                                    |
 | --------- | --------------- | ------------------- | -------------------------------------------- |
-| RX        | Ghost Atto      | Fully Supported     | First flash can only be done via stlink      |
-| RX        | Ghost Zepto     | Fully Supported     | First flash can only be done via stlink      |
+| RX        | Ghost Atto      | Fully Supported     | Initial flash can only be done via stlink    |
+| RX        | Ghost Zepto     | Fully Supported     | Initial flash can only be done via stlink    |
 | TX        | Ghost TX (FULL) | Develop Branch      | Can only be flashed via stlink               |
 
 **DIY 2.4GHz Hardware**
