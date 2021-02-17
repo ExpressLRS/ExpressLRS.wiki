@@ -5,6 +5,7 @@
 Flashing the Ghost RX's is currently a **1 WAY** flash once you flash ExpressLRS to the TX you **will not** be able to use them with Ghost RX's.  You will need a `StLink V2` to flash the TX
 
 1. Wire `3.3v`, `GND`, `CLK`, and `DIO` to their respective pins on the RX from the StLink. (You can power with the stlink but in this image I am going to use my radio to power the module. 
+<img src="https://i.imgur.com/58wxHZe.png" width = "80%">
 <img src="https://i.imgur.com/vztruRj.png" width = "80%">
 
 2. Select the `env:GHOST_2400_TX_via_STLINK` in VisualStudio target and **Upload**.
