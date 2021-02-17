@@ -1,4 +1,6 @@
-# Flashing RXs using a Transmitter
+![Software-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/a5ba7ae0a72c8f6bc77f1fd3cffc7b8dd438e07a/img/software.png)
+
+# Flashing R9 Slim Plus using OpenTX
 
 If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your receivers bootloader thank's to Cruwaller's updated bootloader 🔥
 
