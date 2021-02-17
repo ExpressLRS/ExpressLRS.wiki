@@ -10,11 +10,9 @@ Currently, dimitroffs' configurator is only supported on Microsoft Windows.
 
 2) Follow standard installation guides, installing the following dependencies for each configurator: 
 
-    a) [Python](https://www.python.org/downloads/) **needed to install PlatformIO Core**
+    - [Python](https://www.python.org/downloads/) **needed for Dimitroff's**
 
-    b) [PlatformIO Core](https://platformio.org/install/cli) **needed Jurg's**
-
-    c) [Git](https://git-scm.com/downloads) **needed for Dimitroffs's**
+    - [Git](https://git-scm.com/downloads) **needed for Dimitroffs's**
 
 3) As both of these apps are not signed by developers, you must bypass your system's firewall (system preferences on mac, the "run" option on windows)
 
