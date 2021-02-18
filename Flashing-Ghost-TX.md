@@ -2,6 +2,8 @@
 
 # Flashing Ghost TX
 
+[Here](https://www.youtube.com/watch?v=fHxx2Cc3Hz0) is a 10-minute tutorial video from BrandonRC.
+
 Flashing the Ghost RX's is currently a **1 WAY** flash once you flash ExpressLRS to the TX you **will not** be able to use them with Ghost RX's (running stock firmware, they **will work** [running ELRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx)).  You will need a `StLink V2` to flash the TX
 
 1. Wire `3.3v`, `GND`, `CLK`, and `DIO` to their respective pins on the RX from the StLink. (You can power with the StLink but in this image I am going to use my radio to power the module. 
