@@ -15,8 +15,7 @@ Flashing the Ghost RX's is currently a **1 WAY** flash once you flash ExpressLRS
 Done! Your transmitter should now be bound to your transmitter. Go Fly! 🚁
 
 ## How to Video:
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/fHxx2Cc3Hz0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[How to flash ELRS on GHOST TX](https://www.youtube.com/watch?v=fHxx2Cc3Hz0)
 
 ## Two antennas? Which one is which? 
 Currently ExpressLRS is only using one antenna for TX and one for RX. 
