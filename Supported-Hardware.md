@@ -7,11 +7,17 @@ For reference, :heavy_check_mark: means **full support**, :heavy_minus_sign: mea
 
 ## 2.4GHz
 ### TX
-Currently **only** DIY TXes are available see [here](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz)
+| Name | Price | Rev.? | Required Mods | Power limit | Wifi | STLink | FTDI | OTX |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Ghost TX](https://www.immersionrc.com/fpv-products/ghost/)** | $80 | :x: | None! | 250 mW | :x: | :heavy_check_mark: | :x: | :x: |
+| [DIY JR](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280) | ~$45 | :heavy_minus_sign: | Just Built It! | :heavy_check_mark:* | :x: | :heavy_check_mark: | :x: |
+| [DIY Slim](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280_Slim) | ~$45 | :heavy_minus_sign: | Just Build It! | :heavy_check_mark:* | :x: | :heavy_check_mark: | :x: |
+| [DIY Slimmer](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280_Slimmer) | ~$45 | :heavy_minus_sign: | Just Build It! | :heavy_check_mark:* | :x: | :heavy_check_mark: | :x: |
 
-**[GHST TX IS NOW PARTIALLY SUPPORTED](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-TX)**
+\* Feature available after the first flash
 
-**TODO**
+\** Currently only on the [`origin/develop`](https://github.com/AlessandroAU/ExpressLRS/tree/develop) branch 
+
 ### RX
 | Name | Price | Rev.? | STLink | FTDI | OTX | 
 | --- | --- | --- | --- | --- | --- |
