@@ -14,8 +14,7 @@ For reference, :heavy_check_mark: means **full support**, :heavy_minus_sign: mea
 | [DIY Slim](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280_Slim) | ~$45 | :heavy_minus_sign: | Just Build It! |  500 mW | :heavy_check_mark:* | :x: | :heavy_check_mark: | :x: |
 | [DIY Slimmer](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280_Slimmer) | ~$45 | :heavy_minus_sign: | Just Build It! | 500 mW | :heavy_check_mark:* | :x: | :heavy_check_mark: | :x: |
 
-\* Feature available after the first flash
-
+\* Feature available after the first flash                                                  
 \** Currently only on the [`origin/develop`](https://github.com/AlessandroAU/ExpressLRS/tree/develop) branch 
 
 ### RX
@@ -46,5 +45,6 @@ For reference, :heavy_check_mark: means **full support**, :heavy_minus_sign: mea
 | [FrSky R9mm](https://www.frsky-rc.com/product/r9-mm-ota/)* | $20 | :heavy_check_mark: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2) | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter) | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX) |
 | [FrSky R9 Slim+](https://www.frsky-rc.com/product/r9-slim-ota/)* | $25 | :heavy_check_mark: | :heavy_minus_sign: | :heavy_minus_sign: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9slim-PLUS-(2-Antennas)-with-TX) |
 | [FrSky R9mx](https://www.frsky-rc.com/product/r9-mx/) | $20 | :heavy_check_mark: |:heavy_minus_sign: | :heavy_minus_sign: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9mx-with-TX) |
-| [Jumper R900 mini](https://www.jumper-b2b.com/jumper-r900-mini-receiver-900mhz-long-range-rx-p0083.html) | $15 | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Jumper-R900-Mini-with-STLink)| :heavy_minus_sign: | :x: | 
-* OTA and non-OTA versions are both supported
+| [Jumper R900 mini](https://www.jumper-b2b.com/jumper-r900-mini-receiver-900mhz-long-range-rx-p0083.html) | $15 | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Jumper-R900-Mini-with-STLink)| :heavy_minus_sign: | :x: |
+ 
+\* OTA and non-OTA versions are both supported
