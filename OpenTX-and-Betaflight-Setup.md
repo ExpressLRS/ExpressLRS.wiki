@@ -76,6 +76,8 @@ By default, ExpressLRS uses one-bit switches for the AUX channels. This means a 
 
 To get RSSI and Link Quality displayed in the OSD, set RSSI Channel to "Disabled" in the Receiver tab of the Betaflight Configurator. On the OSD menu, use the "Link Quality" and "RSSI **dBm value**" elements. (**Don't rely on "RSSI".** It being an arbitrarily scaled version of "RSSI dBm value", makes it difficult to compare.)
 
+If you wish to enable the rssi dbm warning, you'll have to change the alarm level using `set osd_rssi_dbm_alarm = -100` in CLI, to give it a senseable use. Around -100 is the earliest you should start worrying. Sensitivity depends on rate, but starts at -105.
+
 - `Link Quality` displays the mode and the received packages out of the last 100 expected. (`5:99` is Mode 5 (200hz) and 99/100 packages were received.
 - `RSSI dBm` refers to measure of power level that the RX is receiving measured in dBm. The closer to 0, the better. (Typical values would be around `-30` on the bench, dropping during flight).
 
