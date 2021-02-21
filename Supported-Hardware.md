@@ -22,8 +22,8 @@ For reference, :heavy_check_mark: means **full support**, :heavy_minus_sign: mea
 | --- | --- | --- | --- | --- | --- |
 | [Ghost Atto](https://www.immersionrc.com/fpv-products/ghost/)  | $30 | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :x: |
 | [Ghost Zepto](https://www.immersionrc.com/fpv-products/ghost/) |  $30 | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :x: |
-| [Nano RX](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/RX_Nano)| ~$25 | :heavy_minus_sign: | :heavy_check_mark: | :heavy_minus_sign: | :x: |
-| [Nano Ceramic RX](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/RX_Nano_Ceramic)| ~$30 | :heavy_minus_sign: | :heavy_check_mark: | :heavy_minus_sign: | :x: |
+| [Nano RX](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/RX_Nano)| ~$25 | :heavy_minus_sign: | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx) | :x: |
+| [Nano Ceramic RX](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/RX_Nano_Ceramic)| ~$30 | :heavy_minus_sign: | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx) | :x: |
 
 ## 900Mhz
 ### TX
