@@ -27,33 +27,44 @@ Click the `Open Project` button. Navigate to the `ExpressLRS` repo directory. Na
 ### FrSky TXes
 
 - For a stock R9M use the **[TX Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX)**  
-  - If you previously flashed your device with an **[STLink]** you will need to use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m)**
+  - If you previously flashed your device with an **`STLink`** you will need to use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m)**
 
 - For a stock R9M Lite use the **[TX Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX)**, with the R9M bootloader and R9M_Lite Target in platformio  
-  - As with the regular R9M, if you've previously flashed your device with an **[STLink]**, you will need to use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m-lite)**.
+  - As with the regular R9M, if you've previously flashed your device with an **`STLink`**, you will need to use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m-lite)**.
 
 ### FrSky RXes
 
-- The R9MM / Mini can be flashed via many methods depending on available hardware and preferences. However, **[Flashing With TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX)** is the current easiest method.
+- The R9MM / Mini can be flashed via many methods depending on available hardware and preferences. However, **[Flashing With TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX)** is the current easiest method. Updating is easiest via **[Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)**
 
-- The R9MX can be flashed using similar methods to the R9MM / Mini, and again **[Flashing with a TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9mx-with-TX)** is the current easiest method.
+- The R9MX can be flashed using similar methods to the R9MM / Mini, and again **[Flashing with a TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9mx-with-TX)** is the current easiest method. Updating is easiest via **[Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)**
 
-- The R9 Slim+ can also be **[flashed using a TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9slim-PLUS-(2-Antennas)-with-TX)**.
+- The R9 Slim+ can also be **[flashed using a TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9slim-PLUS-(2-Antennas)-with-TX)**. Updating is easiest via **[Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)**
 
 ### Jumper RXes
 
-- The R900mini can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Jumper-R900-Mini-with-STLink)**
+- The R900mini can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Jumper-R900-Mini-with-STLink)** and updated via **[Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)**
+
+### DIY 900M RXes
+
+- All DIY RXes can be flashed using the **[FTDI Method](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx)** and updated via **[WiFi](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)**
 
 ## 2.4 GHz Hardware
 
 ### ImmersionRC RXes
 
-- The Atto / Zepto can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx)**
+- The Atto / Zepto can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx)** and updated via **[Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)**
 
 ### ImmersionRC TXes
 
 - The GHOST TX can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-TX)** (currently only supported on the `develop` branch)
 
+### DIY 2.4G RXes
+
+- All DIY RXes can be flashed using the **[FTDI Method](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx)** and updated via **[WiFi](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)**
+
+### DIY 2.4G TXes
+
+- All DIY TXes can be flashed using the **[USB Method](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-DIY-TXes-via-USB)** and updated via **[WiFi](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)**
 
 
 ## ✅ Congratulations! You are getting close!
