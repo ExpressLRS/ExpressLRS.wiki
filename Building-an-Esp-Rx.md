@@ -9,18 +9,18 @@ Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
 
 ## Custom ESP 2.4 GHz RX
 
-<a href="https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/2400MHz/RX_20x20"><img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/20x20_RX_SX1280/img/1280_top.png" width="20%" alt="2.4 GHz 20x20"></a>
+<a href="https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/2400MHz/RX_20x20"><img src="https://github.com/ExpressLRS/ExpressLRS/blob/master/PCB/2400MHz/RX_20x20/img/1280_top.png" width="20%" alt="2.4 GHz 20x20"></a>
 
 > 20x20 footprint and uses 0805 size SMD components. SMD components have been positioned on the PCB in a soldering iron friendly way. 🚸 
 
-<a href="https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/2400MHz/RX_Nano"><img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/Nano_RX_SX1280_SMD/img/front.jpg" width="20%" alt="2.4 GHz Nano"></a>
+<a href="https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/PCB/2400MHz/RX_Nano"><img src="https://github.com/ExpressLRS/ExpressLRS/blob/master/PCB/2400MHz/RX_Nano/img/front.jpg" width="20%" alt="2.4 GHz Nano"></a>
 
 > The `ELRS Nano` RX is 18mm x 11mm and uses the same pinout as the `Crossfire Nano` RX. This allows for direct mounting to compatible flight controllers. ⚠️ This PCB uses 0402 SMD components and will require a hot air rework station and probably a microscope. 🔬 
 
 # Custom ESP 900 MHz RX
 
-<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/PCB/Mini_Rx_v0.1/img/front.jpg" width="20%" alt="Mini_Rx_v0.1">
-<img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/PCB/20x20_RX_0805_SMD/img/populated_side_1.jpg" width="20%" alt="20x20_RX_0805_SMD">
+<img src="https://github.com/ExpressLRS/ExpressLRS/blob/master/PCB/900MHz/RX_Mini_v0.1/img/front.jpg" width="20%" alt="Mini_Rx_v0.1">
+<img src="https://github.com/ExpressLRS/ExpressLRS/blob/master/PCB/900MHz/RX_20x20_0805_SMD/img/populated_side_1.jpg" width="20%" alt="20x20_RX_0805_SMD">
 <img src="https://images-na.ssl-images-amazon.com/images/I/51BwxcbSjoL._AC_SL1440_.jpg" width = "20%" alt="Esp 01f">
 <img src="https://static-cdn.seeedstudio.site/media/catalog/product/cache/b2267b506d4e4594666ef83a79896a9a/h/t/httpsstatics3.seeedstudio.comseeedimg2017-03fvzteeeobuehxfhafjcdu4zd.jpg" width = "20%" alt="RF">
 
