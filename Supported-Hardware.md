@@ -9,10 +9,10 @@ For reference, :heavy_check_mark: means **full support**, :heavy_minus_sign: mea
 ### TX
 | Name | Price | Rev.? | Required Mods | Power limit | Wifi | STLink | FTDI | OTX |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Ghost TX](https://www.immersionrc.com/fpv-products/ghost/)** | $80 | :x: | None! | 250 mW | :x: | :heavy_check_mark: | :x: | :x: |
-| [DIY JR](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280) | ~$45 | :heavy_minus_sign: | Just Built It! | 500 mW   | :heavy_check_mark:* | :x: | :heavy_check_mark: | :x: |
-| [DIY Slim](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280_Slim) | ~$45 | :heavy_minus_sign: | Just Build It! |  500 mW | :heavy_check_mark:* | :x: | :heavy_check_mark: | :x: |
-| [DIY Slimmer](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280_Slimmer) | ~$45 | :heavy_minus_sign: | Just Build It! | 500 mW | :heavy_check_mark:* | :x: | :heavy_check_mark: | :x: |
+| [Ghost TX](https://www.immersionrc.com/fpv-products/ghost/)** | $80 | :x: | None! | 250 mW | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-Ghost-TX) | :x: | :x: |
+| [DIY JR](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280) | ~$45 | :heavy_minus_sign: | Just Built It! | 500 mW   | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)* | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-DIY-TXes-via-USB) | :x: |
+| [DIY Slim](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280_Slim) | ~$45 | :heavy_minus_sign: | Just Build It! |  500 mW | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)* | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-DIY-TXes-via-USB) | :x: |
+| [DIY Slimmer](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280_Slimmer) | ~$45 | :heavy_minus_sign: | Just Build It! | 500 mW | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)* | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-DIY-TXes-via-USB) | :x: |
 
 \* Feature available after the first flash                                                  
 \** Currently only on the [`origin/develop`](https://github.com/AlessandroAU/ExpressLRS/tree/develop) branch 
