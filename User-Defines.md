@@ -1,4 +1,4 @@
-![Software-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/software.png)
+![Software-Banner](https://github.com/ExpressLRS/ExpressLRS/blob/master/img/software.png)
 # User Defines Explained
 With more features being added consistently, [`./src/user_defines.txt`](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/user_defines.txt) has gotten complicated 🤷‍♂️. So we will break it down! 🔨 
 
