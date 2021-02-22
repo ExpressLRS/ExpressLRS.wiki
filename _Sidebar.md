@@ -7,11 +7,11 @@
 - [Flashing ExpressLRS](Flashing-ExpressLRS)
 - [OpenTX and Betaflight Setup](OpenTX-and-Betaflight-Setup)
 - [Binding](Binding)
-- [Glossary](Glossary)
 # Software
 - [User Defines](User-Defines)
 - [Updating ELRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Updating-ExpressLRS-(from-GitHub))
 - [Wifi Updating](https://github.com/AlessandroAU/ExpressLRS/wiki/WIFI-Updating)
+- - [Glossary](Glossary)
 # Hardware
 - [Supported HW](Supported-Hardware)
 - [R9M Inverter Mod](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018)
