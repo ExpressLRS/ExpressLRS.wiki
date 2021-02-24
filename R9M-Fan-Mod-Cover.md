@@ -35,8 +35,8 @@ Additionally to the fan you'll need one NPN Transistor (e.g. `2N4401`) or N-Chan
 
 Additionally to the [3D printed Cover](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover#r9m-fan-mod-cover) & the [Controllable Fan Mod](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover#controllable-fan-mod) you'll need:
 
-* Thermalpad 0.5mm ` "2507 25MM 25x25x13MM Hydrulic bearing Graphics card Cooling fan with heat sink 5V 12V m.2 SSD Fan with 2pin"`
-* Fan + Heatsink ` "1pc 100mmx100mmx0.5mm GPU Northbridge IC LED Chipset Heatsink Cooling Conductive Silicone Thermal Pad,100x100x0.5mm w/ 3.2W/M-K"`
+* Fan + Heatsink ` "2507 25MM 25x25x13MM Hydrulic bearing Graphics card Cooling fan with heat sink 5V 12V m.2 SSD Fan with 2pin"`
+* Thermalpad 0.5mm ` "1pc 100mmx100mmx0.5mm GPU Northbridge IC LED Chipset Heatsink Cooling Conductive Silicone Thermal Pad,100x100x0.5mm w/ 3.2W/M-K"`
 
 The screw heads are cutted off to reduce height.
 
