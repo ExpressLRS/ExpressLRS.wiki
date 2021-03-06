@@ -55,7 +55,11 @@ Experimental Option that adds faster initial syncing. Merged in [Pull 243](https
 #-DNO_SYNC_ON_ARM
 #-DARM_CHANNEL=AUX1
 ```
-**no sync on arm** doesn't transmit sync packets while armed. If you are using a different channel than the default you **need** to edit 🔥 (or you may not be able to gain sync safely - default is listed in `#DARM_CHANNEL` as AUX1 which is Channel 5). This is useful for racing as there is less time & packets wasted 🗑️ on sending sync packets. **HOWEVER** if you are doing serious long range ⛰️, keep this commented because in the case of a sustained failsafe, link can not be regained while armed. Merged in [Pull 165](https://github.com/AlessandroAU/ExpressLRS/pull/165)
+**no sync on arm** doesn't transmit sync packets while armed. If you are using a different channel than the default you **need** to edit 🔥 (or you may not be able to gain sync safely - default is listed in `#DARM_CHANNEL` as AUX1 which is Channel 5). This is useful for racing as there is less time & packets wasted 🗑️ on sending sync packets. **HOWEVER** if you are doing serious long range ⛰️, keep this commented because in the case of a sustained failsafe, link can not be regained while armed.
+
+NB This feature assumes that a low value of the arm switch is disarmed, and a high value is armed. If you have the arm switch reversed it will not work correctly and the link won't be established. For this reason it may be best not to enable no sync on arm when you are first setting up ExpressLRS as it can be a source of confusion.
+ 
+Merged in [Pull 165](https://github.com/AlessandroAU/ExpressLRS/pull/165)
 
 ```
 -DFEATURE_OPENTX_SYNC
