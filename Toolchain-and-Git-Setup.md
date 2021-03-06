@@ -1,4 +1,7 @@
 ![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/quick-start.png)
+
+Notice: You can now use the ExpressLRS configurator instead of setting up the toolchain!
+
 # Toolchain and Git Setup
 
 `ExpressLRS` is written in C++ using the Arduino framework. 
