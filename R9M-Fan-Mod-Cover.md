@@ -29,6 +29,12 @@ Additionally to the fan you'll need one NPN Transistor (e.g. `2N4401`) or N-Chan
 <img src="https://cdn.discordapp.com/attachments/793420078304460811/796694362670759966/n-channel-mosfet.png" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/796694362670759966/n-channel-mosfet.png" width="auto" height="400px" />
 <img src="https://cdn.discordapp.com/attachments/793420078304460811/796694372540350484/npn-transistor.png" data-canonical-src="https://cdn.discordapp.com/attachments/793420078304460811/796694372540350484/npn-transistor.png" width="auto" height="400px" />
 
+## R9M2019 Build notice
+
+The PB9 pad location on the R9M2019 module is a bit different. Please see the photo.
+
+<img src="https://cdn.discordapp.com/attachments/798006228450017290/801223687474774026/R9M2019.png" width="auto" height="400px" />
+
 ***
 
 # 2W Mod (⚠️Only do this if you know what you are doing!⚠️)
