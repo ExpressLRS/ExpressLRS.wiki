@@ -1,8 +1,16 @@
 ![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/quick-start.png)
 
-Notice: You can now use the ExpressLRS configurator instead of setting up the toolchain!
+There two ways to build & flash ExpressLRS. The most user friendly way is to use our ExpressLRS Configurator application. It contains all required dependencies and works on all major operating systems. As an alternative, you can setup the development toolchain by yourself.
 
-# Toolchain and Git Setup
+# Using ExpressLRS Configurator
+
+[Download](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases) latest ExpressLRS Configurator application.
+
+<img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Configurator/master/docs/readme/screenshots/main_screen.png" width="auto" height="800px" />
+
+# Installing Git, Python, Platformio and VSCode by yourself
+
+## Toolchain and Git Setup
 
 `ExpressLRS` is written in C++ using the Arduino framework. 
 
