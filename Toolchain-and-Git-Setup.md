@@ -4,7 +4,7 @@ There two ways to build & flash ExpressLRS. The most user friendly way is to use
 
 # Using ExpressLRS Configurator
 
-[Download](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases) latest ExpressLRS Configurator application.
+[Download](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases) the latest ExpressLRS Configurator application.
 
 <img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Configurator/master/docs/readme/screenshots/main_screen.png" width="auto" height="auto" />
 
