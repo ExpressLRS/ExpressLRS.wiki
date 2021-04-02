@@ -16,5 +16,6 @@ Below you can find a list of terms you might not be sure about, as well as some 
 - `RSSI`: Received Signal Strength Indicator, "arbitrary" scaled version of `RSSI dBm`. [LQ combined with RSSI dBm should be prefered](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#rssi-and-link-quality)
 - `Lua`: Means "Moon" in Portuguese. As such, Lua is the correct way to write and not all uppercase.
 The ExpressLRS Lua script can be installed on a OpenTX radio, to easily alter TX parameters like Packet rate, Telemetry ratio and Output power.
+But also shows if OpenTX is communicating correctly with the module. ( e.g. 0:50, 0:150, 0:200 and so on.)
 
 To be continued.
