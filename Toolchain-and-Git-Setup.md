@@ -4,9 +4,9 @@ There two ways to build & flash ExpressLRS. The most user friendly way is to use
 
 # Using ExpressLRS Configurator
 
-[Download](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases) the latest ExpressLRS Configurator application.
+[Download](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases) the latest ExpressLRS Configurator application for your platform, following the instructions written by jurgenlas.
 
-<img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Configurator/master/docs/readme/screenshots/main_screen.jpg" width="auto" height="auto" />
+<img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Configurator/master/docs/readme/screenshots/main_screen.jpg" width="70%" />
 
 # Installing Git, Python, Platformio and VSCode by yourself
 
