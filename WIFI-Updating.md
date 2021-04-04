@@ -7,8 +7,8 @@
    a. For TX, open LUA script on the handset and select "WiFi Update"  
    b. For RX, power the receiver by plugging in a battery or USB and wait for LED to be blinking fast 🙈  
 3. Connect to the wifi network from your computer with the password `expresslrs`  
-   Note 1: Some receivers have very weak wifi antennas so they will have to be close to the computer's wifi antenna.
-   Note 2: If a window pops up automatically when you connect to the wifi, close it and use a regular browser instead.
+   Note 1: Some receivers have very weak wifi antennas so they will have to be close to the computer's wifi antenna.  
+   Note 2: If a window pops up automatically when you connect to the wifi, close it and use a regular browser instead.  
 4. Open a browser tab and navigate to `http://10.0.0.1`  
 5. Click "Choose File"  
 6. Select `firmware.bin` from your latest build(eg: ...ExpressLRS\src\.pio\build\[target]\firmware.bin)  
