@@ -78,8 +78,7 @@ RF Mode Locking - Default mode is for the RX to cycle through the available RF m
 ```
 -DUART_INVERTED
 ```
-This **only works** with `ESP` based TXes (will not work with modules without built-in inversion/uninversion), but enables compatibility with radios that output inverted `CRSF` (such as the T8SG V2). Comment out to uninvert (inverted by default). ❌🔥 
-
+This **only works** with `ESP` based TXes (will not work with modules without built-in inversion/uninversion), but enables compatibility with radios that output inverted CRSF, such as the FrSky QX7, TBS Tango 2, RadioMaster TX16S. You want to keep this enabled in most of the cases. If your radio is T8SG V2 or you use Deviation firmware turn this setting off.
 ```
 -DUSE_UART2
 ```
