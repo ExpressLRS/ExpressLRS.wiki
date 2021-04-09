@@ -17,6 +17,12 @@ Currently, there are 2 good options: using the STlink V2 or using openTX. (Opent
 
 Right now there are 4 options but 3 currently work for flashing the bootloader. STlink V2 (bootloader ☑️), FTDI (bootloader ☑️), betaflight passthrough (bootloader ✖️), openTX on radio via the module bay (bootloader ☑️). We ARE working on making a pull request with BF for adding ”bootloader flash support“ so soon flash it with the BF passthrough will be possible
 
+* ## What is required to achieve a 500hz update rate on 2.4ghz on OpenTX?
+
+Make sure to enable the "Use_500hz" option when you flash the TX and RX. You must also be on a version of OpenTX the supports Mixer Sync (TBS Nightly, ELRS Nightly, or current 2.3.12 Nightly).
+
+To confirm your update rate is working as intended, you can use the ExpressLRS LUA script to check the current update rate and confirm you are getting 500hz.
+
 * ## What does RQLY, TQLY, RSSI x2, SNR x2, and VBAT mean?
 
 | Datapoint| Description   |   Interval | Critical Range |Info |
