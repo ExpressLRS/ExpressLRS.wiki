@@ -24,11 +24,38 @@ This step is simple but **important**. Both the TX and RX NEED to have the same 
 ```
 This is a relatively simple one - enable whatever regulatory domain you are in. `EU 868` 🇪🇺  is compliant to the frequency but **is not** LBT compliant 👂 . Every other band is near compliant 👿  but may not be fully compliant for your regulatory domain. 
 
+## Telemetry
+
+```
+#-DENABLE_TELEMETRY
+```
+Enable advanced telemetry support. This option must be enabled on both **TX** and **RX**. The following telemetry messages are supported:
+
+* GPS
+* BATTERY_SENSOR
+* ATTITUDE
+* DEVICE_INFO
+* FLIGHT_MODE
+
+**Note #1**: Increase the telemetry rate with the
+ExpressLRS lua script. Increase the rate until the sensor lost
+warnings go away. It is normal to set it up to 1:16 with 200 Hz
+refresh rate.
+
+**Note #2**: It must be enabled together with **HYBRID_SWITCHES_8**.
+
+```
+#-DTLM_REPORT_INTERVAL_MS=320LU
+```
+It makes the TX module send the telemetry data to the OpenTX every 320 ms by default. This stops the telemetry lost warnings when running a high telemetry ratio, or low rates like 50hz.
+     
+Default value is **320LU**. If you want to change that you have to suffix your milliseconds value with **LU**. For example, in order to specify 100 ms telemetry update rate you have to enter it like this: **100LU**.
+
 ## Switches
 ```
 #-DHYBRID_SWITCHES_8
 ```
-NB The switch mode MUST match on the transmitter and all receivers that you use with it. Do not mix switch modes. Older versions of the firmware (prior to November 30th 2020) didn't check to make sure the transmitter and receiver are using the same mode, so the switch positions could be misinterpreted leading to unexpected behaviour, possibly including unintentional arming. Current versions include a check that should prevent receivers and transmitters with different switch settings from establishing a link, but it is still recommended to pick one switch mode and use it for all your transmitters and receivers.
+The switch mode MUST match on the transmitter and all receivers that you use with it. Do not mix switch modes. Older versions of the firmware (prior to November 30th 2020) didn't check to make sure the transmitter and receiver are using the same mode, so the switch positions could be misinterpreted leading to unexpected behaviour, possibly including unintentional arming. Current versions include a check that should prevent receivers and transmitters with different switch settings from establishing a link, but it is still recommended to pick one switch mode and use it for all your transmitters and receivers.
 
 There are 2 available choices here. 
 1. The default choice is to have 4 `1bit` switches (which corresponds to 2 position switches). 🥈 
