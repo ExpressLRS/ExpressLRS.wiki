@@ -19,7 +19,7 @@ Right now there are 4 options but 3 currently work for flashing the bootloader. 
 
 * ## What is required to achieve a 500hz update rate on 2.4ghz on OpenTX?
 
-Make sure to enable the "Use_500hz" option when you flash the TX and RX. You must also be on a version of OpenTX the supports Mixer Sync (TBS Nightly, ELRS Nightly, or current 2.3.12 Nightly).
+Make sure to enable the "Use_500hz" option when you flash the TX and RX. You must also be on a version of OpenTX that supports Mixer Sync (TBS Nightly, ELRS Nightly, or current 2.3.12 Nightly).
 
 To confirm your update rate is working as intended, you can use the ExpressLRS LUA script to check the current update rate and confirm you are getting 500hz.
 
