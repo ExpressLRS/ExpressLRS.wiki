@@ -1,4 +1,10 @@
 ![Community-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/community.png)
+## Flashing:
+* UAV Tech R9 bootloader and VisualStudio Code:https://www.youtube.com/watch?v=vdoVFcmHq8Q
+* UAVTech R9 Configurator: https://www.youtube.com/watch?v=wBUamLm51XQ
+* UAV Tech R9mm rx flashing: https://www.youtube.com/watch?v=GAWA03VvqEE
+* BrandonRC Ghost rx flash: https://www.youtube.com/watch?v=9cxpLY9K8Ws
+
 ## Feature Demos:
 
 * Uploading TX firmware via WiFi: https://www.youtube.com/watch?v=3SVthlr19Fk
