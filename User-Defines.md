@@ -51,6 +51,8 @@ It makes the TX module send the telemetry data to the OpenTX every 320 ms by def
      
 Default value is **320LU**. If you want to change that you have to suffix your milliseconds value with **LU**. For example, in order to specify 100 ms telemetry update rate you have to enter it like this: **100LU**.
 
+Typically, you want to keep **320LU** value for OpenTX based radios, and **100LU** for ErskyTx ones.
+
 ## Switches
 ```
 #-DHYBRID_SWITCHES_8
