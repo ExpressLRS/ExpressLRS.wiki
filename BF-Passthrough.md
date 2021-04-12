@@ -1,14 +1,10 @@
 ![Other-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/other.png)
 # Updating through BF Passthrough
 
-Once you have Flashed ELRS onto your receivers they can be conveniently updating using the passthrough feature of Betaflight (and similar FC FW). This is a relatively simple process.
-
-1. Open VSCode and go to the PlatformIO tab in the sidebar.
-
-2. Plug in your FC to your computer, but do NOT connect to betaflight configurator.
-
-3. Select `env:YOUR_RX_via_Betaflight_Passthrough` and hit upload
-
+Once you have Flashed ELRS onto your receivers they can be conveniently updating using the passthrough feature of Betaflight (and similar FC FW). This is a relatively simple process.  
+1. Open VSCode and go to the PlatformIO tab in the sidebar.  
+2. Plug in your FC to your computer, but do NOT connect to betaflight configurator.  
+3. Select `env:YOUR_RX_via_Betaflight_Passthrough` and hit upload  
 4. That's it!
 
 ## Troubleshooting
