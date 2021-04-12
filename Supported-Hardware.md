@@ -58,3 +58,4 @@ For reference, :heavy_check_mark: means **full support**, :heavy_minus_sign: mea
  
 \* OTA and non-OTA versions are both supported
 \** Currently only on the [`origin/develop`](https://github.com/AlessandroAU/ExpressLRS/tree/develop) branch 
+
