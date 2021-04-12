@@ -27,6 +27,14 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
     - If RX is powered by LiPo: **Plug** the flight controller, then Upload, then when PIO says `Attempting to reboot into bootloader`, plug in Battery 🔌
 
 
+## Troubleshooting
+If you absolutely cannot get passthrough to work
+1. Confirm you wiring - TX to RX, RX to TX
+2. Confirm your betaflight setup. Correct port, CRSF, serial_inverted = OFF, half_duplex = OFF (do "get serial" in CLI)
+3. Confirm you have correct bootloader and that you downloaded it correctly, read note at top about downloading.
+
+4. Atomic option.... Use [ST-LINK method](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2). This will remove your Frsky bootloader. This means you will not be able to flash frsky firmware back to the rx.
+
 
 ## Updating
 Updating is simple, just upload the latest firmware using the `env:Frsky_RX_R9MM_R9MINI_via_BetaflightPassthrough` target in `platformio`.  
