@@ -2,13 +2,19 @@
 
 There two ways to build & flash ExpressLRS. The most user friendly way is to use our ExpressLRS Configurator application. It contains all required dependencies and works on all major operating systems. As an alternative, you can setup the development toolchain by yourself.
 
-# Using ExpressLRS Configurator
+# Using ExpressLRS Configurator - Preferred Method
 
 [Download](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases) the latest ExpressLRS Configurator application for your platform, following the instructions written by jurgenlas.
 
 <img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Configurator/master/docs/readme/screenshots/main_screen.jpg" width="70%" />
 
-# Installing Git, Python, Platformio and VSCode by yourself
+## ✅ Done, Configurator installed! 
+
+🤜 [Next Up: Flashing-ExpressLRS](Flashing-ExpressLRS)
+
+
+
+# Alternate Method - Installing Git, Python, Platformio and VSCode by yourself 
 
 ## Toolchain and Git Setup
 
