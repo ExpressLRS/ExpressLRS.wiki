@@ -3,7 +3,7 @@
 # [[FAQ]]
 
 # Quick Start
-- [Toolchain Setup](Toolchain-and-Git-Setup)
+- [Configurator Setup](Configurator-or-Toolchain-and-Git-Setup)
 - [Flashing ExpressLRS](Flashing-ExpressLRS)
 - [OpenTX and Betaflight Setup](OpenTX-and-Betaflight-Setup)
 - [Binding](Binding)
