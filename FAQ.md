@@ -9,6 +9,10 @@ ExpressLRS is competing with some of the best commercial solutions out there, bu
 
 It is faster than most links out there with the lowest latency of 6.5ms (at 200hz). At 50hz 1W it is capable of ranges 30km+ (The tested record so far is 30km)
 
+*  ## What's the difference between the different Happymodel 2.4GHz receivers (PP, EP1, EP2)?
+
+The difference between the PP and the EP2 is only the processor. The PP uses an STM and the EP uses an ESP. The ESP has [wifi updating](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating) capability. The EP1 is the same as the EP2 except it has a U.FL/IPEX1 connector for an external antenna.
+
 *  ## How do I flash the r9m module?
 
 Currently, there are 2 good options: using the STlink V2 or using openTX. (Opentx is a lot easier 😉)
