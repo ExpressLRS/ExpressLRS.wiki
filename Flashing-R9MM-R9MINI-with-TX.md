@@ -15,7 +15,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 
 ## Flashing ExpressLRS
 
-1. **Wire** the receiver to the flight controller as shown, please add `+` and `-` for the power :atom: 
+1. **Wire** the receiver to the flight controller as shown, please add `+` and `-` for the power, remove SBUS/s.port wires from RX and FC if installed :atom: 
 <img src="https://media.discordapp.net/attachments/738450139693449258/771835630426128444/image0.png" width="40%">
 
 ### IMPORTANT! If you previously were using F.port you will have modified the serial inversion settings, these must be set back to default before flashing will work!. Go to betalight cli, type **serialrx_inverted = OFF**, press enter, then **serialrx_halfduplex = OFF**, then type **save** and enter once more.
