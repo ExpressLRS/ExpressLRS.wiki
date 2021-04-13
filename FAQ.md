@@ -18,7 +18,7 @@ Currently, there are 2 good options: using the STlink V2 or using openTX. (Opent
 
 * ## How do I flash the receiver?
 
-Right now there are 4 options but 3 currently work for flashing the bootloader. STlink V2 (bootloader ☑️), FTDI (bootloader ☑️), betaflight passthrough (bootloader ✖️), openTX on radio via the module bay (bootloader ☑️). We ARE working on making a pull request with BF for adding ”bootloader flash support“ so soon flash it with the BF passthrough will be possible
+Right now there are 5 options but 3 currently work for flashing the bootloader. STlink V2 (bootloader ☑️), FTDI (bootloader ☑️), betaflight passthrough (bootloader ✖️), openTX on radio via the module bay (bootloader ☑️), USB via DFU (bootloader ✖️). We ARE working on making a pull request with BF for adding ”bootloader flash support“ so soon flash it with the BF passthrough will be possible
 
 * ## What is required to achieve a 500hz update rate on 2.4ghz on OpenTX?
 
