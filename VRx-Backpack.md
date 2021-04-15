@@ -2,6 +2,8 @@ The VRx Backpack will provide direct communication between any goggles VRx modul
 
 The idea is that an esp01f (same that is used on the nano rx design) will connected to the SPI pads of the rx5808 module found on every goggle module.  It will sniff the SPI command to change freq.  This is then transmitted to the esp01f backpack on the tx module.  From here ExLRS will tx the channel change to BF and onto the Vtx.
 
+![](https://i.imgur.com/StDqqoz.png)
+
 Here is an example of how this works https://youtu.be/9FwjIUFY_4k
 
 RX5808 and the SPI pads are labelled CH1-3.
