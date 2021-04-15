@@ -22,6 +22,7 @@ R9M Fan Mod Cover is build out of four Parts and a Sticker:
 * [R9M-Fan-Case-Standoff.stl](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-Standoff.stl) (2x)
 * [R9M-ExpressLRS-900Mhz.pdf](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-ExpressLRS-900Mhz.pdf)
 
+or from [Thingiverse](https://www.thingiverse.com/thing:4829360)
 ***
 # Controllable Fan Mod
 Additionally to the fan you'll need one NPN Transistor (e.g. `2N4401`) or N-Channel MOSFET (e.g. `BS170` has built-in Shotky-Diode) and a resistor (200-3k7)
