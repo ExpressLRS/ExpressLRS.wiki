@@ -1,6 +1,6 @@
 ## This is documentation for the develop branch
 
-### Put your arm switch on AUX1
+### :warning: Put your arm switch on AUX1 :warning:
 
 ExpressLRS has two options for how switches are transmitted: Normal mode and `HYBRID_SWITCHES_8`. The switch mode selected MUST match (select either Option 1 or Option 2) between the TX module and RX.
 
