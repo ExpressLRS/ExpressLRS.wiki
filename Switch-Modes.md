@@ -10,7 +10,7 @@ ExpressLRS has two options for how switches are transmitted: Normal mode and `HY
 
 | Channel | Resolution | Frequency |
 |---|---|---|
-| AUX1 | 1-bit / 2-position | Every packet |
+| AUX1 | 1-bit / 2-position | Every packet, ARM channel |
 | AUX2-AUX7 | 3-bit / 3-position or 6-position | Round-robin |
 | AUX8 | 4-bit / 16-position | Round-robin |
 
@@ -18,7 +18,7 @@ The first switch (AUX1) is treated as a **low-latency switch to be used for arm/
 
 ## AUX1
 
-Put your arm switch on AUX1. AUX1 is the low-latency switch and only supports on/off (2-position) operation. It is used by the feature `NO_SYNC_ON_ARM` to determine if your model is armed.
+:warning: Put your arm switch on AUX1 :warning:. AUX1 is the low-latency switch and only supports on/off (2-position) operation. It is used by the feature `NO_SYNC_ON_ARM` to determine if your model is armed.
 
 ## AUX2-7
 
