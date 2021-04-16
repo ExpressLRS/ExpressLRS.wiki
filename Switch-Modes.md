@@ -11,8 +11,8 @@ ExpressLRS has two options for how switches are transmitted: Normal mode and `HY
 | Channel | Resolution | Frequency |
 |---|---|---|
 | AUX1 | 1-bit / 2-position | Every packet |
-| AUX2 | 4-bit / 16-position | Round-robin |
-| AUX3-AUX8 | 3-bit / 3-position or 6-position | Round-robin |
+| AUX2-AUX7 | 3-bit / 3-position or 6-position | Round-robin |
+| AUX8 | 4-bit / 16-position | Round-robin |
 
 The first switch (AUX1) is treated as a **low-latency switch to be used for arm/disarm** 🏃 . It is sent with every packet. Put. Your. Arm. On. AUX1. For the remaining 7 switches, one switch is sent with each packet (in addition to AUX1). When a switch changes, it is given priority to be sent in the next packet to try to reduce its latency. 
 
@@ -20,13 +20,9 @@ The first switch (AUX1) is treated as a **low-latency switch to be used for arm/
 
 Put your arm switch on AUX1. AUX1 is the low-latency switch and only supports on/off (2-position) operation. It is used by the feature `NO_SYNC_ON_ARM` to determine if your model is armed.
 
-## AUX2
+## AUX2-7
 
-AUX2 is the wide range channel, supporting an industry-leading 16 positions. Clever math-heads might note that there's no "center position" (1500us) in a 16-position switch, so using AUX2 with a 3-position switch means it will come out as either 1457 or 1510 at the flight controller.
-
-## AUX3-8
-
-The rest of the aux channels, AUX3 - AUX8, work with 2-position switches, 3-position switches, or 6-position switches / selector buttons.
+The majority of the aux channels, AUX2 - AUX7, work with 2-position switches, 3-position switches, or 6-position switches / selector buttons.
 
 Channel Output (us) | Ardupilot Mode
 -- | --
@@ -37,6 +33,10 @@ Channel Output (us) | Ardupilot Mode
 1562 | Mode4
 1719 | Mode5
 1876 | Mode6 (down position for 2-pos / 3-pos)
+
+## AUX8
+
+AUX8 is the wide range channel, supporting an industry-leading 16 positions. Clever math-heads might note that there's no "center position" (1500us) in a 16-position switch, so using AUX2 with a 3-position switch means it will come out as either 1457 or 1510 at the flight controller.
 
 ### Why do you keep saying "*put arm on AUX1*"?
 
