@@ -4,7 +4,7 @@
 
 ExpressLRS has two options for how switches are transmitted: Normal mode and `HYBRID_SWITCHES_8`. The switch mode selected MUST match (select either Option 1 or Option 2) between the TX module and RX.
 
-1. The default choice is to have 8x 2-position switches. 🥈 That's really about all there is to this mode, other than noting that you should have your arm switch on AUX1 as future features **will* rely on knowing if your model is armed. You can stop reading here, the rest of this document is really about Option 2.
+1. The default choice is to have 8x 2-position switches. 🥈 That's really about all there is to this mode, other than noting that you should have your arm switch on AUX1. ExpressLRS uses AUX1 to determine if your model is armed. You can stop reading here, the rest of this document is really about Option 2.
 
 2. The other option is `HYBRID_SWITCHES_8` where the switches are broken into different types
 
@@ -14,11 +14,11 @@ ExpressLRS has two options for how switches are transmitted: Normal mode and `HY
 | AUX2-AUX7 | 3-bit / 3-position or 6-position | Round-robin |
 | AUX8 | 4-bit / 16-position | Round-robin |
 
-The first switch (AUX1) is treated as a **low-latency switch to be used for arm/disarm** 🏃 . It is sent with every packet. Put. Your. Arm. On. AUX1. For the remaining 7 switches, one switch is sent with each packet (in addition to AUX1). When a switch changes, it is given priority to be sent in the next packet to try to reduce its latency. 
+The first switch (AUX1) is sent with every packet. Put. Your. Arm. On. AUX1. For the remaining 7 switches, one switch is sent with each packet (in addition to AUX1). When a switch changes, it is given priority to be sent in the next packet to try to reduce its latency. 
 
 ## AUX1
 
-:warning: Put your arm switch on AUX1 :warning:. AUX1 is the low-latency switch and only supports on/off (2-position) operation. It is used by the feature `NO_SYNC_ON_ARM` to determine if your model is armed.
+:warning: Put your arm switch on AUX1 :warning:. AUX1 is the low-latency switch, sent with every packet, and only supports on/off (2-position) operation. ExpressLRS uses AUX1 to determine if your model is armed.
 
 ## AUX2-7
 
