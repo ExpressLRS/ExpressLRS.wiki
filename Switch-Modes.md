@@ -11,7 +11,7 @@ ExpressLRS has two options for how switches are transmitted: Normal mode and `HY
 | Channel | Resolution | Frequency |
 |---|---|---|
 | AUX1 | 1-bit / 2-position | Every packet, ARM channel |
-| AUX2-AUX7 | 3-bit / 3-position or 6-position | Round-robin |
+| AUX2-AUX7 | 3-bit / 2-position, 3-position, or 6-position | Round-robin |
 | AUX8 | 4-bit / 16-position | Round-robin |
 
 The first switch (AUX1) is sent with every packet. Put. Your. Arm. On. AUX1. For the remaining 7 switches, one switch is sent with each packet (in addition to AUX1). When a switch changes, it is given priority to be sent in the next packet to try to reduce its latency. 
