@@ -1,4 +1,4 @@
-![Software-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/a5ba7ae0a72c8f6bc77f1fd3cffc7b8dd438e07a/img/software.png)
+![Software-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/a5ba7ae0a72c8f6bc77f1fd3cffc7b8dd438e07a/img/software.png)
 
 # Flashing R9M TXes
 
@@ -7,19 +7,19 @@
 This works for both the `R9M` and `R9 Lite` TX modules
 
 ## OpenTX
-An updated build of Opentx will be required to flash the .elrs file https://github.com/AlessandroAU/ExpressLRS/tree/master/OpenTX
+An updated build of Opentx will be required to flash the .elrs file https://github.com/ExpressLRS/ExpressLRS/tree/master/OpenTX
 - Download the correct .bin for your radio
 - Flash the bin to your radio using normal OpenTX updating protocols (remember to back everything up!)
 
 ## Files
 You need 2 files on your Radio's `SD Card` to flash: ⬆️ 
-- Compile ExpressLRS (using build steps on [Flashing ELRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS#building-targets-using-platformio)) using `platformio` and copy `YOURFOLDER\ExpressLRS\src\.pio\build\Frsky_TX_R9M_via_stock_BL\firmware.elrs` **or** `YOURFOLDER\ExpressLRS\src\.pio\build\Frsky_TX_R9M_Lite_via_stock_BL\firmware.elrs`, depending on your module type, onto the SD card.
-- Copy [`r9m_elrs_bl.frk`](https://github.com/AlessandroAU/ExpressLRS/blob/master/src/bootloader/r9m_elrs_bl.frk?raw=true) onto the SD card.
+- Compile ExpressLRS (using build steps on [Flashing ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS#building-targets-using-platformio)) using `platformio` and copy `YOURFOLDER\ExpressLRS\src\.pio\build\Frsky_TX_R9M_via_stock_BL\firmware.elrs` **or** `YOURFOLDER\ExpressLRS\src\.pio\build\Frsky_TX_R9M_Lite_via_stock_BL\firmware.elrs`, depending on your module type, onto the SD card.
+- Copy [`r9m_elrs_bl.frk`](https://github.com/ExpressLRS/ExpressLRS/blob/master/src/bootloader/r9m_elrs_bl.frk?raw=true) onto the SD card.
 
 ## Flashing
 Flash `r9m_elrs_bl.frk` to your module, then flash `firmware.elrs`.  You should now hear the ELRS startup tones and you are finished. 🚁 
 
-Unless you have a QX7 or other Radio which allows a selectable baud-rate of `115200` you **WILL** need to do the resistor mod to enable `400k` baud on the [R9M 2018](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018)
+Unless you have a QX7 or other Radio which allows a selectable baud-rate of `115200` you **WILL** need to do the resistor mod to enable `400k` baud on the [R9M 2018](https://github.com/ExpressLRS/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018)
 
 ## ✅ Done! R9M Flashed
-🤜 [Now it's time to flash your RX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS#frsky-rxes)
+🤜 [Now it's time to flash your RX](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS#frsky-rxes)
