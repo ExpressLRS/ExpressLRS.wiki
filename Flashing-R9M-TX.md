@@ -7,14 +7,14 @@
 This works for both the `R9M` and `R9 Lite` TX modules
 
 ## OpenTX
-An updated build of Opentx will be required to flash the .elrs file https://github.com/AlessandroAU/ExpressLRS/tree/master-dev/OpenTX
+An updated build of Opentx will be required to flash the .elrs file https://github.com/AlessandroAU/ExpressLRS/tree/master/OpenTX
 - Download the correct .bin for your radio
 - Flash the bin to your radio using normal OpenTX updating protocols (remember to back everything up!)
 
 ## Files
 You need 2 files on your Radio's `SD Card` to flash: ⬆️ 
 - Compile ExpressLRS (using build steps on [Flashing ELRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS#building-targets-using-platformio)) using `platformio` and copy `YOURFOLDER\ExpressLRS\src\.pio\build\Frsky_TX_R9M_via_stock_BL\firmware.elrs` **or** `YOURFOLDER\ExpressLRS\src\.pio\build\Frsky_TX_R9M_Lite_via_stock_BL\firmware.elrs`, depending on your module type, onto the SD card.
-- Copy [`r9m_elrs_bl.frk`](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/bootloader/r9m_elrs_bl.frk?raw=true) onto the SD card.
+- Copy [`r9m_elrs_bl.frk`](https://github.com/AlessandroAU/ExpressLRS/blob/master/src/bootloader/r9m_elrs_bl.frk?raw=true) onto the SD card.
 
 ## Flashing
 Flash `r9m_elrs_bl.frk` to your module, then flash `firmware.elrs`.  You should now hear the ELRS startup tones and you are finished. 🚁 
