@@ -36,7 +36,7 @@ Approx. Channel Input (us) | Channel Output (us) | Ardupilot Mode-
 
 ## AUX8
 
-AUX8 is the wide range channel, supporting an industry-leading 16 positions. Clever math-heads might note that there's no "center position" (1500us) in a 16-position switch, so using AUX8 with a 3-position switch means it will come out as either 1533 at the flight controller.
+AUX8 is the wide range channel, supporting an industry-leading 16 positions. Clever math-heads might note that there's no "center position" (1500us) in a 16-position switch, so using AUX8 with a 3-position switch means it will come out as 1533 at the flight controller.
 
 Switch Position | Channel Output (us) | Switch Position | Channel Output (us)
 --|--|--|--
