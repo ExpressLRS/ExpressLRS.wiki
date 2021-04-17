@@ -24,12 +24,12 @@ The first switch (AUX1) is sent with every packet. Put. Your. Arm. On. AUX1. For
 
 The majority of the aux channels, AUX2 - AUX7, work with 2-position switches, 3-position switches, or 6-position switches / selector buttons.
 
-Approx. Channel Input (us) | Channel Output (us) | Ardupilot Mode-
+Approx. Channel Input (us) | Channel Output (us) | Ardupilot Mode
 -- | -- | --
 988 | 1000 | Mode1 (up position for 2-pos / 3-pos)
 1192 | 1275 | Mode2
 1398 | 1425 | Mode3
-1500 | 1500 | Mode3 (center position in 3-pos)
+1500 | 1500 | Mode4 (center position in 3-pos)
 1602 | 1575 | Mode4
 1807 | 1725 | Mode5
 2011 | 2000 | Mode6 (down position for 2-pos / 3-pos)
