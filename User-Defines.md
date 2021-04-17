@@ -144,6 +144,6 @@ This enables communication with the **[ESP Backpack](https://github.com/Alessand
 ```
 #-DUSE-500HZ
 ```
-This enables 500Hz mode for 2.4 GHz RXes and TXes. Requires the ELRS Fork of OTX (2.3.10 Currently) to work properly, but the latency is second to none! ⚡ 
+This enables 500Hz mode for 2.4 GHz RXes and TXes. It requires [OpenTX `2.3` Nightly builds](https://www.open-tx.org/downloads) starting from the N473 build or above. It also will be supported in OpenTX 2.4 and above. In order to install it, you will have to use OpenTX companion application. As an alternative, the ExpressLRS team has released their [OpenTX version](https://github.com/ExpressLRS/ExpressLRS/tree/master/OpenTX) with the required changes.
 
 
