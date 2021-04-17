@@ -94,7 +94,7 @@ Merged in [Pull 165](https://github.com/AlessandroAU/ExpressLRS/pull/165)
 -DFEATURE_OPENTX_SYNC
 #-DFEATURE_OPENTX_SYNC_AUTOTUNE
 ```
-These features enable **lower latency** 🏃‍♂️ and **offset** from the OTX radio to the TX. Both require OpenTX `2.4` or above. The first lowers latency and should be kept enabled. The second is more experimental and can lower the offset from the radio by tuning 🎼 it as close as possible to `0`. Merged in [Pull 160](https://github.com/AlessandroAU/ExpressLRS/pull/160)
+These features enable **lower latency** 🏃‍♂️ and **offset** from the OpenTX radio to the TX. The first lowers latency and should be kept enabled. The second is more experimental and can lower the offset from the radio by tuning it as close as possible to `0`. Merged in [Pull 160](https://github.com/AlessandroAU/ExpressLRS/pull/160). Both require [OpenTX `2.3` Nightly builds](https://www.open-tx.org/downloads) starting from the N473 build or above. It also will be supported in OpenTX 2.4 and above. In order to install it, you will have to use OpenTX companion application. As an alternative, the ExpressLRS team has released their [OpenTX version](https://github.com/ExpressLRS/ExpressLRS/tree/master/OpenTX) with the required changes.
 
 ```
 #-DLOCK_ON_FIRST_CONNECTION
