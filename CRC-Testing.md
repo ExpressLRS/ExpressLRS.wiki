@@ -4,7 +4,10 @@ The following tests were performed using the new CRC-14 bit implementation with 
 
 Three stress tests have been performed on the 50-bit data with CRC-14. The tests create random data in 7 bytes (the first byte only has the lower 2 bits set) then perform random bit flipping based on three styles.
 
+Bear in mind that the CRC is not in the data and so is not subject to bit flipping.
+
 ## Random flipped bits within 14-bit range
+Anything over 14 is fairly useless as it will just flip bits back!
 ```
 1 : 0 out of 1000000 false positives, 0.000000%
 2 : 0 out of 1000000 false positives, 0.000000%
@@ -38,6 +41,7 @@ Three stress tests have been performed on the 50-bit data with CRC-14. The tests
 30 : 0 out of 1000000 false positives, 0.000000%
 ```
 ## Flipped bits in a single sequence at random start position
+The number 1-30 is the number of consecutive bits that are flipped at a random starting position.
 ```
 1 : 0 out of 1000000 false positives, 0.000000%
 2 : 0 out of 1000000 false positives, 0.000000%
@@ -71,6 +75,8 @@ Three stress tests have been performed on the 50-bit data with CRC-14. The tests
 30 : 0 out of 1000000 false positives, 0.000000%
 ```
 ## Randomly flipped bits
+Interestingly this is where the hamming distance shows an any flipped bits less that HD6 are detected.
+Also this is where the built-in parity shows up as well as it detects the odd numbered flips.
 ```
 1 : 0 out of 1000000 false positives, 0.000000%
 2 : 0 out of 1000000 false positives, 0.000000%
