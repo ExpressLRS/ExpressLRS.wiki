@@ -110,4 +110,52 @@ Also this is where the built-in parity shows up as it detects the odd numbered b
 30 : 116 out of 1000000 false positives, 0.011600%
 ```
 
+## OTA Testing
+A 5hr OTA soak test was done at RSSI -108dBm (2.4GHz, 500Hz) and branch https://github.com/ExpressLRS/ExpressLRS/commit/e3ddcc.  RC data bytes were hard coded 0xAA and checked for CRC14 pass/fail, and the number of bits flipped counted.
+
+The below table columns are the number of bits flipped, crc passed tally, crc failed tally.
+```
+CRC | Passed | Failed
+0   | 5589423 | 55438
+1   | 0 | 68262
+2   | 0 | 81015
+3   | 0 | 37478
+4   | 2 | 32449
+5   | 0 | 18546
+6   | 0 | 20082
+7   | 1 | 12697
+8   | 0 | 12433
+9   | 0 | 9803
+10   | 1 | 8899
+11   | 0 | 7462
+12   | 0 | 6105
+13   | 1 | 4720
+14   | 0 | 3858
+15   | 0 | 3170
+16   | 1 | 2673
+17   | 0 | 2159
+18   | 1 | 1980
+19   | 0 | 1746
+20   | 1 | 1703
+21   | 0 | 1449
+22   | 0 | 1332
+23   | 0 | 1076
+24   | 0 | 833
+25   | 0 | 565
+26   | 0 | 454
+27   | 0 | 353
+28   | 0 | 288
+29   | 0 | 210
+30   | 0 | 168
+31   | 0 | 92
+32   | 0 | 39
+33   | 0 | 25
+34   | 0 | 5
+35   | 0 | 2
+36   | 0 | 0
+37   | 0 | 0
+38   | 0 | 0
+39   | 0 | 0
+```
+
 
