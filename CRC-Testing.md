@@ -76,7 +76,7 @@ The number 1-30 is the number of consecutive bits that are flipped at a random s
 ```
 ## Randomly flipped bits
 Interestingly this is where the hamming distance shows an any flipped bits less that HD6 are detected.
-Also this is where the built-in parity shows up as well as it detects the odd numbered flips.
+Also this is where the built-in parity shows up as it detects the odd numbered bit flips.
 ```
 1 : 0 out of 1000000 false positives, 0.000000%
 2 : 0 out of 1000000 false positives, 0.000000%
