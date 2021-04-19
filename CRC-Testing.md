@@ -113,7 +113,7 @@ Also this is where the built-in parity shows up as it detects the odd numbered b
 ## OTA Testing
 A 5hr OTA soak test was done at RSSI -108dBm (2.4GHz, 500Hz) and branch https://github.com/ExpressLRS/ExpressLRS/commit/e3ddcc.  RC data bytes were hard coded 0xAA and checked for CRC14 pass/fail, and the number of bits flipped counted.
 
-The below table columns are the number of bits flipped, crc passed tally, crc failed tally.
+The below table columns are the number of bits flipped, crc passed tally, crc failed tally. Where passed means a bad packet that passes the CRC check and would accepted by the RX.
 ```
 CRC | Passed | Failed
 0   | 5589423 | 55438
