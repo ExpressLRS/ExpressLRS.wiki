@@ -92,6 +92,57 @@ Incase you're using DJI Goggles, you're required to use "RSSI" as OSD element. T
 
 Blackbox is handy for evaluating the performance of the RF link for a flight. Set your BB to debug mode `RC_SMOOTHING_RATE`, which will capture the rate that Betaflight is receiving RC Packets from the RX.
 
+### Telemetry
+
+Initially ExpressLRS had very limited telemetry support but with Version 1 RC 3 this changed and full support telemetry was added as optional feature.
+The default setting only includes the link status message that includes the RSSI and Link quality.
+
+To receive all messages the feature telemetry has to be enabled: [Documentation](https://github.com/ExpressLRS/ExpressLRS/wiki/user-defines#telemetry).
+It's possible to flash your TX module with telemetry support enabled and use it with a RX that does not have telemetry enabled.
+So you can flash certain receives with telemetry support and others without it and use it with the same TX module.
+
+The RX transmits all telemetry messages it receives from the flight controller. Disabling certain messages only works if the flight controller
+firmware does support it. For Betaflight this is possible with the telemetry_disabled_* cli settings (e.g. get telemetry_disabled_lat_long to check status of this sensor).
+
+Since telemetry messages are sent with low priority it takes some time to transmit the data. The telemetry rate in the lua settings script controls how often a telemetry 
+message should be sent. So a ratio of 1:2 means that every second message is a telemetry message, so the telemetry data is transferred very fast.
+A ratio 1:64 means that only one of 64 messages is a telemetry message and so the transfer happens much slower.
+
+The refresh rate also impacts the transfer speed. 50 Hz is slower compared to 200 Hz. So if you need fast a fast telemetry update rate
+choose high refresh rate, and a ratio that favors telemetry messages e.g. 200 Hz and 1:16 usually works good.
+
+To finish the telemetry setup open the telemetry page on your transmitter and select "Discover new sensors" and wait for the list to fill.
+You will notice that there is a * sign for each row. This star indicates that this telemetry sensor was just updated. 
+If you see a row that does not change, and the name of the row is in square brackets it means that this sensor was not updated for some time.
+
+The first values (including RSSI and link quality) should always be updated (flashing stars). If this does not happen multiple times per second 
+the transmitter will issue a "telemetry warning". To prevent this warning use the setting TLM_REPORT_INTERVAL_MS.
+
+It should look like this (and if it does not there is something wrong with your setup):
+
+![Link data update speed](https://media.discordapp.net/attachments/738450139693449258/834184725278752788/link.gif)
+
+The remaining values are updated at a different rate (depending on refresh rate and tlm ratio). So if you use 50 Hz and 1:64 it will happen really slow, and the update takes multiple seconds for each sensor:
+
+![Slow update rate](https://media.discordapp.net/attachments/738450139693449258/834184926529978368/slow.gif)
+
+If you use 200Hz and 1:2 tlm ratio the stars will not even blink because the update happens so fast:
+
+![Fast update rate](https://media.discordapp.net/attachments/738450139693449258/834184883147374652/fast.gif)
+
+### MSP
+
+To configure betaflight from your transmitter it's possible to use the betaflight lua scripts. 
+This requires the telemetry feature enabled for the RX+TX. If the telemetry page of OpenTx does not show regular updates for all sensors the LUA script will also not work.
+
+Mavlink is not supported and currently not planed to be added.
+
+To get a responsive UI configure ExpressLRS for fast data transfer so make sure to use something like 200Hz/250Hz with 1:2 tlm and 
+a serial baud rate of 400000 (currently MSP does not work with 500 Hz refresh rate)
+The initial VTX tables download does take long - but is cached after that. 
+
+If you get a "retrying" message while saving changes it means that the lua script did not receive a response fast enough. But the change usually still goes through so try reloading the page to check if the change was saved. With the recommended settings this does not happen but with slower settings it could happen.
+
 ### Congrats! You now can go fly with ExpressLRS! Tell us how it feels in the discord.
 
 [Binding Instructions](https://github.com/AlessandroAU/ExpressLRS/wiki/Binding)
