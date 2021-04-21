@@ -1,14 +1,14 @@
 ![Software-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/a5ba7ae0a72c8f6bc77f1fd3cffc7b8dd438e07a/img/software.png)
 
-# WiFi Updating for ESP-based Hardware
+# Wi-Fi Updating for ESP-based Hardware
 
 1. Build your firmware with PIO's "build" option  
-2. Put your device in wifi updating mode 📶  
-   a. For TX, open LUA script on the handset and select "WiFi Update"  
+2. Put your device in Wi-Fi updating mode 📶  
+   a. For TX, open LUA script on the handset and select "Wi-Fi Update"  
    b. For RX, power the receiver by plugging in a battery or USB and wait for LED to be blinking fast 🙈  
-3. Connect to the wifi network from your computer with the password `expresslrs`  
-   Note 1: Some receivers have very weak wifi antennas so they will have to be close to the computer's wifi antenna.  
-   Note 2: If a window pops up automatically when you connect to the wifi, close it and use a regular browser instead.  
+3. Connect to the Wi-Fi network from your computer with the password `expresslrs`  
+   Note 1: Some receivers have very weak Wi-Fi antennas so they will have to be close to the computer's Wi-Fi antenna.  
+   Note 2: If a window pops up automatically when you connect to the Wi-Fi , close it and use a regular browser instead.  
 4. Open a browser tab and navigate to `http://10.0.0.1`  
 5. Click "Choose File"  
 6. Select `firmware.bin` from your latest build(eg: ...ExpressLRS\src\.pio\build\[target]\firmware.bin)  
