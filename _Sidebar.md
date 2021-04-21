@@ -10,7 +10,7 @@
 # Software
 - [User Defines](User-Defines)
 - [Updating ELRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Updating-ExpressLRS-(from-GitHub))
-- [Wi-Fi Updating](https://github.com/AlessandroAU/ExpressLRS/wiki/Wi-Fi-Updating)
+- [Wi-Fi Updating](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)
 - [Lua script](https://github.com/ExpressLRS/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#lua-script)
 - [Glossary](Glossary)
 # Hardware
