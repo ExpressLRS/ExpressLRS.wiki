@@ -32,7 +32,7 @@ If you absolutely cannot get passthrough to work
 4. **ATOMIC OPTION**.... Use [ST-LINK method](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2). This will remove your Frsky bootloader. This means you will not be able to flash frsky firmware back to the rx.
 
 ## Antenna Wiring
-Currently, **only** the `right antenna` works with ELRS❗ 
+This receiver supports diversity when built with the `-DUSE_DIVERSITY` option. Without that option, **only** the `right antenna` works with ELRS❗ 
 
 <img src="https://media.discordapp.net/attachments/738450139693449258/775492960204488725/20201110_003213.jpg" width="40%">
 
