@@ -1,4 +1,4 @@
-## This is documentation for the develop branch
+## This is documentation for 1.0RC1 and above
 
 ### :warning: Put your arm switch on AUX1 :warning:
 
