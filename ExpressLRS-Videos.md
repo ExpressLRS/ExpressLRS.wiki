@@ -15,6 +15,7 @@
 
 ## Range tests
 
+The range tests are [here](https://github.com/ExpressLRS/ExpressLRS/wiki/Range-Competition).
 * 6km flight on 100hz: https://www.youtube.com/watch?v=kN89mINbmQc
 * 5km on 100hz: https://www.youtube.com/watch?v=PtPKxvaykJM&t=5s
 * Testing various packet rates on 5": https://www.youtube.com/watch?v=UmiRitJbL2A
