@@ -94,7 +94,7 @@ Blackbox is handy for evaluating the performance of the RF link for a flight. Se
 
 ### Telemetry
 
-Initially ExpressLRS had very limited telemetry support but with Version 1 RC 3 this changed and full support telemetry was added as optional feature.
+Initially ExpressLRS had very limited telemetry support but with Version 1 RC 1 this changed and full support telemetry was added as optional feature.
 The default setting only includes the link status message that includes the RSSI and Link quality.
 
 To receive all messages the feature telemetry has to be enabled: [Documentation](https://github.com/ExpressLRS/ExpressLRS/wiki/user-defines#telemetry).
