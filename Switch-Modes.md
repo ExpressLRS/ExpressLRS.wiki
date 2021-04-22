@@ -11,7 +11,6 @@ ExpressLRS has two options for how switches are transmitted: Normal mode and `HY
 | AUX1 | 1-bit / 2-position | Every packet, ARM channel |
 | AUX2-AUX8 | 1-bit / 2-position | Every packet |
 
-You can stop reading here, the rest of this document is really about Option 2.
 
 2. The other option is `HYBRID_SWITCHES_8` where the switches are broken into different types
 
@@ -43,7 +42,7 @@ Approx. Channel Input (us) | Channel Output (us) | Ardupilot Mode
 
 ## AUX8
 
-AUX8 is the wide range channel, supporting an industry-leading 16 positions. You can stack all your modes in here, Bardwell style, or get some low-res camera pan action-- 180 degrees / 16 actually isn't terrible. Clever math-heads might note that there's no "center position" (1500us) in a 16-position switch, so using AUX8 with a 3-position switch means it will come out as 1533 at the flight controller.
+AUX8 is the wide range channel, supporting 16 positions. You can stack all your modes in here, Bardwell style, or get some low-res camera pan action-- 180 degrees / 16 actually isn't terrible. Clever math-heads might note that there's no "center position" (1500us) in a 16-position switch, so using AUX8 with a 3-position switch means it will come out as 1533 at the flight controller.
 
 Switch Position | Channel Output (us) | Switch Position | Channel Output (us)
 --|--|--|--
