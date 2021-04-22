@@ -57,19 +57,15 @@ Typically, you want to keep **320LU** value for OpenTX based radios, and **100LU
 ```
 #-DHYBRID_SWITCHES_8
 ```
-The switch mode MUST match on the transmitter and all receivers that you use with it. Do not mix switch modes. Older versions of the firmware (prior to November 30th 2020) didn't check to make sure the transmitter and receiver are using the same mode, so the switch positions could be misinterpreted leading to unexpected behaviour, possibly including unintentional arming. Current versions include a check that should prevent receivers and transmitters with different switch settings from establishing a link, but it is still recommended to pick one switch mode and use it for all your transmitters and receivers.
+Changes how the AUX channels are sent over the air. The default option is Normal Mode with 8x 2-position low-latency switches. Enabling `HYBRID_SWITCHES_8` changes this to 1x 2-pos + 6x 7-pos + 1x 16-pos, with only the 2-position being low-latency. In Normal Mode, all switches are sent with every packet, in Hybrid Mode, only AUX1 is sent with every packet and the rest are rotated through. Note: The switch mode MUST match between the RX and TX. A detailed explanation of the differences between the two options can be found in [Switch Modes](https://github.com/ExpressLRS/ExpressLRS/wiki/Switch-Modes), but
+  1. If only two position switches are needed, and they must be updated as fast as possible: Normal Mode
+  2. Almost everyone: Hybrid Mode
 
-There are 2 available choices here. 
-1. The default choice is to have 4 `1bit` switches (which corresponds to 2 position switches). 🥈 
-
-2. The other option is `DHYBRID_SWITCHES_8` where the first switch is treated as a **low-latency switch to be used for arm/disarm** 🏃 . It is sent with every packet. For the remaining `7 switches` the first `3 bits` are the switch ID, followed by `2 bits` for the switch value. Switches that have changed **are given priority**, otherwise each switch value is sent in a round-robin 🐦. All switches are encoded for `3 position` support. All analog channels 🤖 are reduced to `10 bit resolution` to free up space in the RC packet for switches. For all use cases besides *absolute speed* **we recommend using hybrid switches over sequential or 1-bit switches**. The only "downside" ⬇️  is the reduced channel resolution, but that turns out to not be important because _Betaflight only interprets channels as 10bit_, so no resolution is actually lost.
-
-
-## Output Power Limit (R9M only)
-There has been some reports of the R9M modules showing instability at >250mw with stock cooling. This in part because the ELRS uses a higher duty cycle for transmission compared to stock firmware. By default the power is limited to 250mw you can unlock up to 1000mw by enabling the following option. Do this at your own risk if you make no cooling modifications. 
+## Output Power Limit
+There has been some reports of the R9M modules showing instability at >250mw with stock cooling. This in part because the ELRS uses a higher duty cycle for transmission compared to stock firmware. By default the power of any TX is limited to 250mw but you can unlock up to 1000mw (for hardware that supports it) by enabling the following option. Do this at your own risk if you make no cooling modifications-- R9M modules will burn themselves out without cooling.
 
 ````
-#-DR9M_UNLOCK_HIGHER_POWER 
+#-DUNLOCK_HIGHER_POWER 
 ````
 We published [R9M Fan Mod Cover](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover), a custom 3d printed backplate with room for a fan and extra cooling to allow for maximum power (1-2W depending on the mod).
  
@@ -79,29 +75,27 @@ We published [R9M Fan Mod Cover](https://github.com/AlessandroAU/ExpressLRS/wiki
 ```
 -DFAST_SYNC
 ```
-Experimental Option that adds faster initial syncing. Merged in [Pull 243](https://github.com/AlessandroAU/ExpressLRS/pull/243)
+Option that adds faster initial syncing, by changing how long the receiver waits for a connection in each mode while not connected. This option is now the default, but disabling it can help syncing at lower packet rates (50Hz and below).
+
 ```
 #-DNO_SYNC_ON_ARM
-#-DARM_CHANNEL=AUX1
 ```
-**no sync on arm** doesn't transmit sync packets while armed. If you are using a different channel than the default you **need** to edit 🔥 (or you may not be able to gain sync safely - default is listed in `#DARM_CHANNEL` as AUX1 which is Channel 5). This is useful for racing as there is less time & packets wasted 🗑️ on sending sync packets. **HOWEVER** if you are doing serious long range ⛰️, keep this commented because in the case of a sustained failsafe, link can not be regained while armed.
+**no sync on arm** doesn't transmit sync packets while armed. This is useful for racing as there is less time & packets wasted 🗑️ on sending sync packets. **HOWEVER** if you are doing serious long range ⛰️, keep this commented because in the case of a sustained failsafe, link can not be regained while armed.
 
-NB This feature assumes that a low value of the arm switch is disarmed, and a high value is armed. If you have the arm switch reversed it will not work correctly and the link won't be established. For this reason it may be best not to enable no sync on arm when you are first setting up ExpressLRS as it can be a source of confusion.
+AUX1 is the channel ExpressLRS uses to detect "ARMED", and this feature assumes that a low value of the arm switch is disarmed, and a high value is armed. OpenTX can invert your switch if you prefer it to be mechanically inverted. It may be best not to enable no sync on arm when you are first setting up ExpressLRS as it can be a source of confusion.
  
-Merged in [Pull 165](https://github.com/AlessandroAU/ExpressLRS/pull/165)
-
 ```
 -DFEATURE_OPENTX_SYNC
 #-DFEATURE_OPENTX_SYNC_AUTOTUNE
 ```
-These features enable **lower latency** 🏃‍♂️ and **offset** from the OpenTX radio to the TX. The first lowers latency and should be kept enabled. The second is more experimental and can lower the offset from the radio by tuning it as close as possible to `0`. Merged in [Pull 160](https://github.com/AlessandroAU/ExpressLRS/pull/160). Both require [OpenTX `2.3` Nightly builds](https://www.open-tx.org/downloads) starting from the N473 build or above. It also will be supported in OpenTX 2.4 and above. In order to install it, you will have to use OpenTX companion application. As an alternative, the ExpressLRS team has released their [OpenTX version](https://github.com/ExpressLRS/ExpressLRS/tree/master/OpenTX) with the required changes.
+These features enable **lower latency** 🏃‍♂️ and **offset** from the OpenTX radio to the TX The first lowers latency and should be kept enabled.The second is more experimental and can lower the offset from the radio by tuning it as close as possible to `0`, but is experimental (even in 1.0) and is best left disabled. 
+
+Both require [OpenTX `2.3` Nightly builds](https://www.open-tx.org/downloads) starting from the N473 build or above. It also will be supported in OpenTX 2.4 and above. In order to install it, you will have to use OpenTX companion application.
 
 ```
 #-DLOCK_ON_FIRST_CONNECTION
-#-DLOCK_ON_50HZ
 ```
 RF Mode Locking - Default mode is for the RX to cycle through the available RF modes with 5s pauses going from highest to lowest mode and finding which mode the Tx transmitting. `LOCK_ON_FIRST_CONNECTION` allows the RX to cycle, but once a connection has been established once the Rx will no longer cycle through the RF modes (until it receives a power reset).
-`LOCK_ON_50HZ` locks the RX at `50Hz` mode from the powerup. (Only recommended for longrange, and partly redundant with previous feature.) Merged in [Pull 143](https://github.com/AlessandroAU/ExpressLRS/pull/143)
 
 ## Compatability Options
 ```
@@ -121,9 +115,9 @@ This is useful for `F4 FCs` which do not have an uninverted uart option 🔼. Th
 ## Other Options
 
 ```
--DAUTO_WIFI_ON_BOOT
+-DAUTO_WIFI_ON_INTERVAL=20
 ```
-This will automatically turn the wifi 📶 on for **any module** that has an `ESP8285` on it if no connection is found after ~10 seconds from boot. This enables pushing firmware updates to the RX by connecting to its wifi network and visiting `http://10.0.0.1`.
+⚠️ Must be defined if you plan to update your RX over wifi without using a button on the RX ⚠️ This will automatically turn the wifi 📶 on for **any module** that has an `ESP8285` on it if no TX connection is established after N seconds from boot (the 20 is the time). This enables pushing firmware updates to the RX by connecting to its wifi network and visiting `http://10.0.0.1`.
 
 ```
 #-DJUST_BEEP_ONCE
@@ -142,8 +136,8 @@ To write your own melody, **[this (Sheet Music 101)](https://github.com/nseidle/
 This enables communication with the **[ESP Backpack](https://github.com/AlessandroAU/ExpressLRS/wiki/ESP-Backpack-Addon)** for over-the-air updates (`env:FrSky_TX_R9M_via_WiFi`) 🖥️ and debugging via WebSocket 🔍. Uncommented by default, does not need to be changed.
 
 ```
-#-DUSE-500HZ
+-DUSE-500HZ
 ```
-This enables 500Hz mode for 2.4 GHz RXes and TXes. It requires [OpenTX `2.3` Nightly builds](https://www.open-tx.org/downloads) starting from the N473 build or above. It also will be supported in OpenTX 2.4 and above. In order to install it, you will have to use OpenTX companion application. As an alternative, the ExpressLRS team has released their [OpenTX version](https://github.com/ExpressLRS/ExpressLRS/tree/master/OpenTX) with the required changes.
+This enables 500Hz mode for 2.4 GHz RXes and TXes. The drawback is that you have to give up 25Hz mode to add 500Hz mode. It requires [OpenTX `2.3` Nightly builds](https://www.open-tx.org/downloads) starting from the N473 build or above. It also will be supported in OpenTX 2.4 and above. In order to install it, you will have to use OpenTX companion application. As an alternative, the ExpressLRS team has released their [OpenTX version](https://github.com/ExpressLRS/ExpressLRS/tree/master/OpenTX) with the required changes.
 
 
