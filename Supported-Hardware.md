@@ -7,8 +7,8 @@ For reference, :heavy_check_mark: means **full support**, :heavy_minus_sign: mea
 
 ## 2.4GHz
 ### TX
-| Name | Price | Rev.? | Required Mods | Power limit | Wifi | STLink | FTDI | OTX |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Name | Price | Rev.? | Required Mods | Power limit | Wifi | STLink | FTDI | OTX | Target |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Ghost TX](https://www.immersionrc.com/fpv-products/ghost/) | $80 | :x: | None! | 250 mW | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-Ghost-TX) | :x: | :x: |
 | [DIY JR](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280) | ~$45 | :heavy_minus_sign: | Just Build It! | 250 mW   | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)* | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-DIY-TXes-via-USB) | :x: |
 | [DIY Slim](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280_Slim) | ~$45 | :heavy_minus_sign: | Just Build It! |  250 mW | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)* | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-DIY-TXes-via-USB) | :x: |
@@ -19,8 +19,8 @@ For reference, :heavy_check_mark: means **full support**, :heavy_minus_sign: mea
 \* Feature available after the first flash                                                  
 
 ### RX
-| Name | Price | Rev.? | STLink | FTDI | OTX | 
-| --- | --- | --- | --- | --- | --- |
+| Name | Price | Rev.? | STLink | FTDI | OTX |  Target |
+| --- | --- | --- | --- | --- | --- | --- |
 | [Ghost Atto](https://www.immersionrc.com/fpv-products/ghost/)  | $30 | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :x: |
 | [Ghost Zepto](https://www.immersionrc.com/fpv-products/ghost/) |  $30 | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :x: |
 | [Nano RX](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/RX_Nano)| ~$25 | :heavy_minus_sign: | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx) | :x: |
@@ -31,8 +31,8 @@ For reference, :heavy_check_mark: means **full support**, :heavy_minus_sign: mea
 
 ## 900Mhz
 ### TX
-| Name | Price | Rev.? | Required Mods | Power limit | USB | STLink | FTDI | OTX |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Name | Price | Rev.? | Required Mods | Power limit | USB | STLink | FTDI | OTX | Target |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [TTGO LoRa v1](http://www.lilygo.cn/products.aspx?TypeId=50003&fid=t3:50003:3) | ~$30 | :heavy_minus_sign: | Enclosure, Pin Header & Voltage Reg | 10mW | :heavy_check_mark: | :x: | :x: | :x: |
 | [TTGO LoRa v2](http://www.lilygo.cn/products.aspx?TypeId=50003&fid=t3:50003:3) | ~$40 | :heavy_minus_sign: | Enclosure, Pin Header & Voltage Reg | 50mW | :heavy_check_mark: | :x: | :x: | :x: |
 | [FrSky R9M (2018)](https://www.frsky-rc.com/product/r9m/) | N/A | :heavy_check_mark: | [Inverter mod on module](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018) and maybe on [Transmitter](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018#transmitter-notes) | 1W* | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m) | :heavy_minus_sign: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX) |
@@ -44,8 +44,8 @@ For reference, :heavy_check_mark: means **full support**, :heavy_minus_sign: mea
 \** FrSky is running the rf chip out of specification at 100mW, so it's being limited to 50mW in ELRS
 
 ### RX
-| Name | Price | Rev.? | STLink | FTDI | OpenTX |
-| --- | --- | --- | --- | --- | --- |
+| Name | Price | Rev.? | STLink | FTDI | OpenTX | Target |
+| --- | --- | --- | --- | --- | --- | --- |
 | [FrSky R9 Mini](https://www.frsky-rc.com/product/r9-mini-ota/)* | $20 | :heavy_check_mark: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2) | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter) | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX) |
 | [FrSky R9mm](https://www.frsky-rc.com/product/r9-mm-ota/)* | $20 | :heavy_check_mark: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2) | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-FTDI-adapter) | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX) |
 | [FrSky R9 Slim+](https://www.frsky-rc.com/product/r9-slim-ota/)* | $25 | :heavy_check_mark: | :heavy_minus_sign: | :heavy_minus_sign: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9slim-PLUS-(2-Antennas)-with-TX) |
