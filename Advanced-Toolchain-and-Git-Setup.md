@@ -1,5 +1,3 @@
-# Alternate Method - Installing Git, Python, Platformio and VSCode by yourself 
-
 ## Toolchain and Git Setup
 
 `ExpressLRS` is written in C++ using the Arduino framework. 
