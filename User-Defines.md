@@ -10,7 +10,7 @@ With more features being added consistently, [`./src/user_defines.txt`](https://
 ```
 -DMY_BINDING_PHRASE="default ExpressLRS binding phrase"
 ```
-This step is simple but **important**. Both the TX and RX NEED to have the same binding phrase or **ExpressLRS WILL NOT WORK**. Set something memorable, and limit to alphanumeric phrases conforming to the Latin alphabet. 📜
+This step is simple but **important**. Both the TX and RX NEED to have the same binding phrase or **ExpressLRS WILL NOT WORK**. Anyone using the same binding phrase as you will be able to control your model, so be unique. Set something memorable, and limit to alphanumeric phrases conforming to the Latin alphabet. 📜 
 <sub><sup>This phrase gets md5 hashed and gets built into the binary you will be flashing.</sup></sub>
 
 ## Regulatory Domain
@@ -96,6 +96,11 @@ Both require [OpenTX `2.3` Nightly builds](https://www.open-tx.org/downloads) st
 #-DLOCK_ON_FIRST_CONNECTION
 ```
 RF Mode Locking - Default mode is for the RX to cycle through the available RF modes with 5s pauses going from highest to lowest mode and finding which mode the Tx transmitting. `LOCK_ON_FIRST_CONNECTION` allows the RX to cycle, but once a connection has been established once the Rx will no longer cycle through the RF modes (until it receives a power reset).
+
+```
+#-DUSE_DIVERSITY
+```
+Enable antenna-switching diversity for RX that support it.
 
 ## Compatability Options
 ```
