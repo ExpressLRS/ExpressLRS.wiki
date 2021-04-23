@@ -15,3 +15,5 @@ In VSCode with the ExpressLRS project open, click on the `New Terminal` button i
 Ensure the native platform is installed by entering `pio platform install native` in the terminal window.
 
 Now you can enter `pio test -e native` to run the tests.
+
+It also possible to use the pio module and select native/Advanced/Test in the target selection list.
