@@ -2,7 +2,7 @@
 
 # **NOTE: This will overwrite your frsky bootloader. You will not be able to flash back to frsky firmware.**
 
-1. Disable 'Readout Protection'. To do this download the [ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) and follow this quick [how to video](https://youtu.be/SEYQ1HpRmk0).
+1. Disable 'Readout Protection'. To do this download the [ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) and follow this quick [how to video](https://youtu.be/SEYQ1HpRmk0). Or alternatively under linux you can use [openocd](https://github.com/ExpressLRS/ExpressLRS/wiki/Using-openocd-to-disable-Readout-Protection-on-an-R9M-or-an-R9MM).
 
 2. Connect your STLink v2 to the 4 small pads GND, DIO (Data), CLK (Clock), 3.3V:
 <img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/Doc/r9mm_mini_pinout.png" width="50%">
