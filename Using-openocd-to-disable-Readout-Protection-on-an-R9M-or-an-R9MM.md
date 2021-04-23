@@ -1,4 +1,4 @@
- If you are using linux then you can use the ST-LINK utility from st.com. But fortunately you can achieve the same effect with openocd on the linux command line. This tutorial is assuming you have a V2 stlink
+ If you are using linux then you can't use the ST-LINK utility from st.com. But fortunately you can achieve the same effect with openocd on the linux command line. This tutorial is assuming you have a V2 stlink
 
 1. install openocd from your distro's repository. for debian/ubuntu use: `sudo apt-get install openocd`
 2. change directories to openocd script repository: `cd /usr/share/openocd`
