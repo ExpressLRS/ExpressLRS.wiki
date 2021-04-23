@@ -1,6 +1,6 @@
 ![Software-Banner](https://github.com/ExpressLRS/ExpressLRS/blob/master/img/software.png)
 # User Defines Explained
-With more features being added consistently, [`./src/user_defines.txt`](https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/src/user_defines.txt) has gotten complicated 🤷‍♂️. So we will break it down! 🔨 
+With more features being added consistently, [`./src/user_defines.txt`](https://github.com/AlessandroAU/ExpressLRS/blob/master/src/user_defines.txt) has gotten complicated 🤷‍♂️. So we will break it down! 🔨 
 
 ## Defines 101
 - To enable/disable anything in the user defines, simply add or remove a `#` in front of anything that has a `-D`.
