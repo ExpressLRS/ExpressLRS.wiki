@@ -8,7 +8,7 @@ This is the old method of flashing your TX. You can now also flash [from an upda
 
 If you're the type of person that prefers a youtube video rather than written instructions, please see: https://www.youtube.com/watch?v=OyChwqE3Q0I otherwise, follow the instructions below.
 
-Before flashing please disable 'Readout Protection'.  To do this download the [ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) and follow this quick [how to video](https://youtu.be/SEYQ1HpRmk0). Or alternativly under linux you can use [openocd](https://github.com/ExpressLRS/ExpressLRS/wiki/Using-openocd-to-disable-Readout-Protection-on-an-R9M-or-an-R9MM).
+Before flashing please disable 'Readout Protection'.  To do this download the [ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) and follow this quick [how to video](https://youtu.be/SEYQ1HpRmk0). Or alternatively under linux you can use [openocd](https://github.com/ExpressLRS/ExpressLRS/wiki/Using-openocd-to-disable-Readout-Protection-on-an-R9M-or-an-R9MM).
    
 1. Remove the top cover, unscrew the antenna SMA, remove the PCB from the base enclosure.
 2. Solder patch wires to these 4 pads:
