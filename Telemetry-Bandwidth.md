@@ -2,8 +2,8 @@ Telemetry Burst describes the allocation of telemetry packets in ExpressLRS adde
 
 The LINK rate chosen was one every 512ms, roughly 2 per second but slightly higher to allow more rates to have an additional burst packet at lower ratios.
 
-| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Bandwidth (no Burst) | Bandwidth (Burst)
-|---|---|---|---|---|---|
+| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Burst Count | Bandwidth (no Burst) | Bandwidth (Burst)
+|---|---|---|---|--|---|---|
 500 | 1:128 | 256 | 3.9 | 1 | 78bps | 78bps
 500 | 1:64 | 128 | 7.8 | 3 | 156bps | 234bps
 500 | 1:32 | 64 | 15.6 | 7 | 312bps | 547bps
@@ -11,7 +11,7 @@ The LINK rate chosen was one every 512ms, roughly 2 per second but slightly high
 500 | 1:8 | 16 | 62.5 | 31 | 1250bps | 2422bps
 500 | 1:4 | 8 | 125.0 | 63 | 2500bps | 4922bps
 500 | 1:2 | 4 | 250.0 | 127 | 5000bps | 9922bps
-| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Bandwidth (no Burst) | Bandwidth (Burst)
+| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Burst Count | Bandwidth (no Burst) | Bandwidth (Burst)
 250 | 1:128 | 512 | 2.0 | 1 | 39bps | 39bps
 250 | 1:64 | 256 | 3.9 | 1 | 78bps | 78bps
 250 | 1:32 | 128 | 7.8 | 3 | 156bps | 234bps
@@ -19,7 +19,7 @@ The LINK rate chosen was one every 512ms, roughly 2 per second but slightly high
 250 | 1:8 | 32 | 31.2 | 15 | 625bps | 1172bps
 250 | 1:4 | 16 | 62.5 | 31 | 1250bps | 2422bps
 250 | 1:2 | 8 | 125.0 | 63 | 2500bps | 4922bps
-| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Bandwidth (no Burst) | Bandwidth (Burst)
+| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Burst Count | Bandwidth (no Burst) | Bandwidth (Burst)
 200 | 1:128 | 640 | 1.6 | 1 | 31bps | 31bps
 200 | 1:64 | 320 | 3.1 | 1 | 62bps | 62bps
 200 | 1:32 | 160 | 6.2 | 2 | 125bps | 167bps
@@ -27,7 +27,7 @@ The LINK rate chosen was one every 512ms, roughly 2 per second but slightly high
 200 | 1:8 | 40 | 25.0 | 11 | 500bps | 917bps
 200 | 1:4 | 20 | 50.0 | 24 | 1000bps | 1920bps
 200 | 1:2 | 10 | 100.0 | 50 | 2000bps | 3922bps
-| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Bandwidth (no Burst) | Bandwidth (Burst)
+| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Burst Count | Bandwidth (no Burst) | Bandwidth (Burst)
 150 | 1:128 | 853 | 1.2 | 1 | 23bps | 23bps
 150 | 1:64 | 426 | 2.3 | 1 | 47bps | 47bps
 150 | 1:32 | 213 | 4.7 | 1 | 94bps | 94bps
@@ -35,7 +35,7 @@ The LINK rate chosen was one every 512ms, roughly 2 per second but slightly high
 150 | 1:8 | 53 | 18.8 | 8 | 375bps | 667bps
 150 | 1:4 | 26 | 37.5 | 18 | 750bps | 1421bps
 150 | 1:2 | 13 | 75.0 | 37 | 1500bps | 2921bps
-| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Bandwidth (no Burst) | Bandwidth (Burst)
+| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Burst Count | Bandwidth (no Burst) | Bandwidth (Burst)
 100 | 1:128 | 1280 | 0.8 | 1 | 16bps | 16bps
 100 | 1:64 | 640 | 1.6 | 1 | 31bps | 31bps
 100 | 1:32 | 320 | 3.1 | 1 | 62bps | 62bps
@@ -43,7 +43,7 @@ The LINK rate chosen was one every 512ms, roughly 2 per second but slightly high
 100 | 1:8 | 80 | 12.5 | 5 | 250bps | 417bps
 100 | 1:4 | 40 | 25.0 | 11 | 500bps | 917bps
 100 | 1:2 | 20 | 50.0 | 24 | 1000bps | 1920bps
-| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Bandwidth (no Burst) | Bandwidth (Burst)
+| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Burst Count | Bandwidth (no Burst) | Bandwidth (Burst)
 50 | 1:128 | 2560 | 0.4 | 1 | 8bps | 8bps
 50 | 1:64 | 1280 | 0.8 | 1 | 16bps | 16bps
 50 | 1:32 | 640 | 1.6 | 1 | 31bps | 31bps
@@ -51,7 +51,7 @@ The LINK rate chosen was one every 512ms, roughly 2 per second but slightly high
 50 | 1:8 | 160 | 6.2 | 2 | 125bps | 167bps
 50 | 1:4 | 80 | 12.5 | 5 | 250bps | 417bps
 50 | 1:2 | 40 | 25.0 | 11 | 500bps | 917bps
-| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Bandwidth (no Burst) | Bandwidth (Burst)
+| Air Rate | Telem Ratio | Telem Interval (ms) | Packets/second | Burst Count | Bandwidth (no Burst) | Bandwidth (Burst)
 25 | 1:128 | 5120 | 0.2 | 1 | 4bps | 4bps
 25 | 1:64 | 2560 | 0.4 | 1 | 8bps | 8bps
 25 | 1:32 | 1280 | 0.8 | 1 | 16bps | 16bps
