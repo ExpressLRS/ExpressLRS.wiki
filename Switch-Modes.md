@@ -24,7 +24,7 @@ The first switch (AUX1) is sent with every packet. Put. Your. Arm. On. AUX1. For
 
 ## AUX1
 
-:warning: Put your arm switch on AUX1 :warning:. AUX1 is the low-latency switch, sent with every packet, and only supports on/off (2-position) operation. ExpressLRS uses AUX1 to determine if your model is armed.
+:warning: Put your arm switch on AUX1 :warning:. AUX1 is the low-latency switch, sent with every packet, and only supports on/off (2-position) operation. ExpressLRS uses AUX1 to determine if your model is armed, and should set up on the transmitter so that ~1000 is disarmed, ~2000 is armed.
 
 ## AUX2-7
 
