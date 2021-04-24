@@ -1,26 +1,26 @@
-![Hardware-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/hardware.png)
+![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/hardware.png)
 # R9M Fan Mod Cover
 
 Initially this mod is brought to life by [Niklas Voigt](https://discordapp.com/users/773143572354039828) and Seba112PL as beta tester and is still a work in progress.. if you have suggestions don't hesitate to contact.
 
 ⚠️**With this mod your R9M can handle 1W max**
 
-<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-top.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-top.png" width="auto" height="400px" /><img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-bottom.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-bottom.png" width="auto" height="400px" />
+<img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/STL/R9M-Fan-Mod-Case/view-top.png" data-canonical-src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/STL/R9M-Fan-Mod-Case/view-top.png" width="auto" height="400px" /><img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/STL/R9M-Fan-Mod-Case/view-bottom.png" data-canonical-src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/STL/R9M-Fan-Mod-Case/view-bottom.png" width="auto" height="400px" />
 
 You need a **20x20mm** or **25x25mm** **fan** in **5V** version. 
 Both sizes are supported. To secure the fan into the cover you can use **2x M2 screws**, a thread is already in the print.
-U can solder the pins of the fan directly to the **5v port of the R9M** or use the [**Controllable Fan Mod**](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover#controllable-fan-mod) which can control the fan out of software (fan blows only at >250mw). 
+U can solder the pins of the fan directly to the **5v port of the R9M** or use the [**Controllable Fan Mod**](https://github.com/ExpressLRS/ExpressLRS/wiki/R9M-Fan-Mod-Cover#controllable-fan-mod) which can control the fan out of software (fan blows only at >250mw). 
 
 R9M Fan Mod Cover is build out of four Parts and a Sticker:
 
-<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-description.png" data-canonical-src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/STL/R9M-Fan-Mod-Case/view-description.png" width="50%" height="auto" />
+<img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/STL/R9M-Fan-Mod-Case/view-description.png" data-canonical-src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/STL/R9M-Fan-Mod-Case/view-description.png" width="50%" height="auto" />
 
 ### Download:
-* [R9M-Fan-Case-Cover.stl](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-Cover.stl)
-* [R9M-Fan-Case-Pins.stl](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-Pins.stl)
-* [R9M-Fan-Case-XT30.stl](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-XT30.stl)
-* [R9M-Fan-Case-Standoff.stl](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-Standoff.stl) (2x)
-* [R9M-ExpressLRS-900Mhz.pdf](https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/R9M-ExpressLRS-900Mhz.pdf)
+* [R9M-Fan-Case-Cover.stl](https://github.com/ExpressLRS/ExpressLRS/raw/master/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-Cover.stl)
+* [R9M-Fan-Case-Pins.stl](https://github.com/ExpressLRS/ExpressLRS/raw/master/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-Pins.stl)
+* [R9M-Fan-Case-XT30.stl](https://github.com/ExpressLRS/ExpressLRS/raw/master/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-XT30.stl)
+* [R9M-Fan-Case-Standoff.stl](https://github.com/ExpressLRS/ExpressLRS/raw/master/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-Standoff.stl) (2x)
+* [R9M-ExpressLRS-900Mhz.pdf](https://github.com/ExpressLRS/ExpressLRS/raw/master/STL/R9M-Fan-Mod-Case/R9M-ExpressLRS-900Mhz.pdf)
 
 or from [Thingiverse](https://www.thingiverse.com/thing:4829360)
 ***
@@ -40,7 +40,7 @@ The PB9 pad location on the R9M2019 module is a bit different. Please see the ph
 
 # 2W Mod (⚠️Only do this if you know what you are doing!⚠️)
 
-Additionally to the [3D printed Cover](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover#r9m-fan-mod-cover) & the [Controllable Fan Mod](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover#controllable-fan-mod) you'll need:
+Additionally to the [3D printed Cover](https://github.com/ExpressLRS/ExpressLRS/wiki/R9M-Fan-Mod-Cover#r9m-fan-mod-cover) & the [Controllable Fan Mod](https://github.com/ExpressLRS/ExpressLRS/wiki/R9M-Fan-Mod-Cover#controllable-fan-mod) you'll need:
 
 * Fan + Heatsink ` "2507 25MM 25x25x13MM Hydrulic bearing Graphics card Cooling fan with heat sink 5V 12V m.2 SSD Fan with 2pin"`
 * Thermalpad 0.5mm ` "1pc 100mmx100mmx0.5mm GPU Northbridge IC LED Chipset Heatsink Cooling Conductive Silicone Thermal Pad,100x100x0.5mm w/ 3.2W/M-K"`
@@ -62,7 +62,7 @@ If you don't know how to allow the 2W in the firmware, don't do this mod!🤦‍
 
 ***
 # Here are some makes:
-<img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/STL/R9M-Fan-Mod-Case/view-real.jpg" width="auto" height="250px"/>
+<img src="https://github.com/ExpressLRS/ExpressLRS/raw/master/STL/R9M-Fan-Mod-Case/view-real.jpg" width="auto" height="250px"/>
 <img src="https://cdn.discordapp.com/attachments/596350022191415320/779739399637827605/20201121_170555.jpg" width="auto" height="250px">
 <img src="https://cdn.discordapp.com/attachments/793420078304460811/796689855773147156/IMG_20210107_113957.jpg" width="auto" height="250px">
 <img src="https://cdn.discordapp.com/attachments/596350022191415320/809119705650561034/20210210_094701.jpg" width="auto" height="250px">
