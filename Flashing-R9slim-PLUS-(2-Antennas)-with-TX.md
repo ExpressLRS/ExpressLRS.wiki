@@ -6,7 +6,9 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 
 ## Flashing Bootloader
 
-1. **Copy** [`r9slimPlus_elrs_bl.frk`](https://github.com/AlessandroAU/ExpressLRS/blob/master/src/bootloader/r9slim_plus_elrs_bl.frk?raw=true) to your memory card.
+1. **Copy** the correct bootloader to your memory card.
+    - If you have an **ACCST** Slim+ download and copy [r9slim_plus_elrs_bl.frk](https://github.com/ExpressLRS/ExpressLRS/blob/master/src/bootloader/r9slim_plus_elrs_bl.frk?raw=true) to your memory card.
+    - Otherwise if you have an **OTA/Access** Slim+ download and copy [r9slim_plus_ota_elrs_bl.frk](https://github.com/ExpressLRS/ExpressLRS/blob/master/src/bootloader/r9slim_plus_ota_elrs_bl.frk?raw=true) to your memory card.
 2. **Wire** the receiver to the `SmartPort` as shown in the image below (🟠   - `S.Port`) 
 <img src="https://media.discordapp.net/attachments/738450139693449258/775804526971977758/image0.jpg?width=1092&height=1456" width="40%">
 
@@ -27,8 +29,8 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 ## Troubleshooting
 If you absolutely cannot get passthrough to work  
 1. Confirm you wiring - TX to RX, RX to TX
-2. Confirm your betaflight setup. Correct port, CRSF, serial_inverted = OFF, half_duplex = OFF (do "get serial" in CLI)
-3. Confirm you have correct bootloader and that you downloaded it correctly, read note at top about downloading.  
+2. Confirm your betaflight setup. Correct port, CRSF, serialrx_inverted = OFF, serialrx_half_duplex = OFF (do "get serial" in CLI)
+3. Confirm you have the correct bootloader for your accst/access varient of receiver flashed.
 4. **ATOMIC OPTION**.... Use [ST-LINK method](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2). This will remove your Frsky bootloader. This means you will not be able to flash frsky firmware back to the rx.
 
 ## Antenna Wiring
