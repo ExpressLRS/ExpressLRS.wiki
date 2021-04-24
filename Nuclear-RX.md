@@ -8,7 +8,7 @@ Up to 500Hz packet rate
 
 <img src="https://media.discordapp.net/attachments/738450139693449258/834252910422392832/IMG_0665.JPG?width=910&height=682" width="40%">
 
-When you get your Nuclear RX, it will likely be on the latest release firmware. You'll probably have to update it to work with your TX. To update, follow the steps in the [Wi-Fi updating](https://github.com/ExpressLRS/ExpressLRS/wiki/Wi%E2%80%90Fi-Updating) page.
+When you get your Nuclear RX, it will likely be on the latest release firmware. You'll probably have to update it to work with your TX. To update, follow the steps in the [Wi-Fi updating](https://github.com/ExpressLRS/ExpressLRS/wiki/Wi%E2%80%90Fi-Updating) page. Alternatively, [betaflight passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough) should work, but the boot jumper must be bridged while applying power to the RX.
 
 LED Status:  
 Blinking Slowly - Waiting for Connection  
