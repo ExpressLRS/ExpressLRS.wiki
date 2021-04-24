@@ -1,4 +1,4 @@
-![Hardware-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/hardware.png)
+![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/hardware.png)
 # How to to enable "400k"
 
 - To benefit from the higher bitrate of 400 kilobit per second using `OpenTX` you need to **add a pullup resistor to the inverter** of the serial port 🗻🆙
