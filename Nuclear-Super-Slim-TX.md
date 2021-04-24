@@ -8,7 +8,7 @@ If you ordered a Nuclear TX that wasn't fully assembled, this should help you fi
 
 ### Print a case
 
-The latest version of the Nuclear TX STL files can be found [here](). Print the pieces in the orientation in the image and use support. Tree support in Cura works great. Keep in mind that PLA may melt if left in a hot car or in direct sunlight.  
+The latest version of the Nuclear TX STL files can be found [here](https://github.com/SpencerGraffunder/ExpressLRS/tree/nuclear-hardware/PCB/2400MHz/TX_SX1280_Super_Slim/stl). Print the pieces in the orientation in the image and use support. Tree support in Cura works great. Keep in mind that PLA may melt if left in a hot car or in direct sunlight.  
 <img src="https://github.com/SpencerGraffunder/ExpressLRS/blob/nuclear-hardware/PCB/2400MHz/TX_SX1280_Super_Slim/img/printlayout.png?raw=true?width=910&height=682" width="40%">
 
 ### Assemble
