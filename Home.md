@@ -82,7 +82,7 @@ Development is ongoing but the following hardware is currently compatible
 
 ## Software Installation/Quick Start
 
-1. [Configurator Setup](https://github.com/ExpressLRS/ExpressLRS/wiki/Configurator-or-Toolchain-and-Git-Setup) :robot:
+1. [Configurator Setup](https://github.com/ExpressLRS/ExpressLRS/wiki/Configurator-Setup) :robot:
 2. [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) 🧑‍✈️ 
 3. [Transmitter and Flight Controller Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup) :seat:
 4. [Binding](https://github.com/AlessandroAU/ExpressLRS/wiki/Binding) [🛫](https://github.com/AlessandroAU/ExpressLRS/wiki/_Binding-Phrases)
