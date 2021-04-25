@@ -3,7 +3,12 @@
 
 ExpressLRS can be flashed to a range of different targets for both the transmitter module (TX) and the receiver (RX). This page describes the hardware options and their differences. See [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) for info on how to get ExpressLRS onto these targets. 
 
-For reference, :heavy_check_mark: means **full support**, :heavy_minus_sign: means **supported**, but **not documented**, and :x: means **unsupported**. All prices are in United State Dollars unless otherwise noted. `Rev.?` means reversible, written in shorthand for space.
+For reference,  
+:heavy_check_mark: **Full support**  
+:heavy_minus_sign:  **Supported**,but **not documented**  
+:x:  **Unsupported**.  
+:link: **Link** to specific wiki flashing page.  
+All prices are in United State Dollars unless otherwise noted. `Rev.?` means reversible, written in shorthand for space.
 
 ## 2.4GHz
 ### TX
@@ -21,8 +26,8 @@ For reference, :heavy_check_mark: means **full support**, :heavy_minus_sign: mea
 ### RX
 | Name | Price | Rev.? | STLink | FTDI | OTX |  Target |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Ghost Atto](https://www.immersionrc.com/fpv-products/ghost/)  | $30 | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :x: |
-| [Ghost Zepto](https://www.immersionrc.com/fpv-products/ghost/) |  $30 | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :x: |
+| [Ghost Atto](https://www.immersionrc.com/fpv-products/ghost/)  | $30 | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :x: | `GHOST_ATTO_2400_RX_via_X`|
+| [Ghost Zepto](https://www.immersionrc.com/fpv-products/ghost/) |  $30 | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :x: |`GHOST_ATTO_2400_RX_via_X`|
 | [Nano RX](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/RX_Nano)| ~$25 | :heavy_minus_sign: | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx) | :x: | `DIY_2400_RX_ESP8285_SX1280_via_X` |
 | [Nano Ceramic RX](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/RX_Nano_Ceramic)| ~$30 | :heavy_minus_sign: | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx) | :x: | `DIY_2400_RX_ESP8285_SX1280_via_X` |
 | SIYI FM30 mini | $23 | :x: | :heavy_check_mark: | :x: | Betaflight | 
