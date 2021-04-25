@@ -2,7 +2,8 @@
 
 ### Intro
 
-There two ways to build & flash ExpressLRS. The recommended and most user friendly way is to use our ExpressLRS Configurator application. It contains all required dependencies and works on all major operating systems. For advanced users who want to modify the code, you can setup the development toolchain by following [this guide](https://github.com/ExpressLRS/ExpressLRS/wiki/Advanced-Toolchain-and-Git-Setup).
+There are two ways to build & flash ExpressLRS. The recommended way is to use ExpressLRS Configurator.  
+For advanced users who want to modify the code, you can setup the development toolchain by following [this guide](https://github.com/ExpressLRS/ExpressLRS/wiki/Advanced-Toolchain-and-Git-Setup).
 
 ### Configurator Setup
 
