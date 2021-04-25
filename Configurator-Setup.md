@@ -1,4 +1,4 @@
-![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/quick-start.png)
+![Setup-Banner](https://github.com/ExpressLRS/ExpressLRS/raw/master/img/quick-start.png)
 
 ### Intro
 
