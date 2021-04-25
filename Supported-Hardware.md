@@ -8,7 +8,8 @@ For reference,
 :heavy_minus_sign:  **Supported**,but **not documented**  
 :x:  **Unsupported**.  
 :link: **Link** to specific wiki flashing page.  
-All prices are in United State Dollars unless otherwise noted. `Rev.?` means reversible, written in shorthand for space.
+`Rev.?` Denotes reversible, written in shorthand for space.  
+All prices are in United State Dollars unless otherwise noted. 
 
 ## 2.4GHz
 ### TX
