@@ -4,7 +4,7 @@
 
 👷 :x: the wiki is currently being revamped for the release of new hardware and our very own configurator.
 
-### :hatching_chick: [Get started quickly!](https://github.com/ExpressLRS/ExpressLRS/wiki/Configurator-or-Toolchain-and-Git-Setup)
+### :hatching_chick: [Get started quickly!](https://github.com/ExpressLRS/ExpressLRS/wiki/Configurator-Setup)
 
 # [FAQ](https://github.com/AlessandroAU/ExpressLRS/wiki/FAQ)
 
