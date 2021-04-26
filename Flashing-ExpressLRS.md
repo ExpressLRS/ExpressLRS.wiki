@@ -20,7 +20,7 @@
 - The R900mini can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Jumper-R900-Mini-with-STLink)** and updated via **[Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)**
 
 ### DIY 900M RXes  
-- All DIY RXes can be flashed using the **[FTDI Method](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx)** and updated via **[WiFi](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)**
+- All DIY RXes can be flashed using the **[FTDI Method](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx)** and updated via **[WiFi](https://github.com/ExpressLRS/ExpressLRS/wiki/Wi%E2%80%90Fi-Updating)**
 
 ## 2.4 GHz Hardware  
 ### ImmersionRC RXes  
@@ -29,10 +29,10 @@
 - The GHOST TX can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-TX)** (currently only supported on the `develop` branch)
 
 ### DIY 2.4G RXes  
-- All DIY RXes can be flashed using the **[FTDI Method](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx)** and updated via **[WiFi](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)**
+- All DIY RXes can be flashed using the **[FTDI Method](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx)** and updated via **[WiFi](https://github.com/ExpressLRS/ExpressLRS/wiki/Wi%E2%80%90Fi-Updating)**
 
 ### DIY 2.4G TXes  
-- All DIY TXes can be flashed using the **[USB Method](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-DIY-TXes-via-USB)** and updated via **[WiFi](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)**
+- All DIY TXes can be flashed using the **[USB Method](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-DIY-TXes-via-USB)** and updated via **[WiFi](https://github.com/ExpressLRS/ExpressLRS/wiki/Wi%E2%80%90Fi-Updating)**
 
 
 ## ✅ Congratulations! You are getting close!
