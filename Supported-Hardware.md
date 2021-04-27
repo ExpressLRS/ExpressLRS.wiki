@@ -1,4 +1,4 @@
-![Hardware-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/hardware.png)
+![Hardware-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master/img/hardware.png)
 # Off-The-Shelf Hardware
 
 ExpressLRS can be flashed to a range of different targets for both the transmitter module (TX) and the receiver (RX). This page describes the hardware options and their differences. See [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) for info on how to get ExpressLRS onto these targets. 
