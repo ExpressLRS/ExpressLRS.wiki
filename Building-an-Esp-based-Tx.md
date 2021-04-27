@@ -1,4 +1,4 @@
-![Hardware-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/hardware.png)
+![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/hardware.png)
 # Custom ESP 2.4 GHz TX (for JR module bay)
 
 All of the info on this topic can be found 👉[Here](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280)
