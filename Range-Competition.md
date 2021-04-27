@@ -1,4 +1,4 @@
-![Community-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/community.png)
+![Community-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master/img/community.png)
 # Long Range Leaderboard
 
 One of the most frequently asked questions that gets asked by people who are interested in, but haven't yet tried ELRS is *"How far does it go, and at what packet rate?"*
