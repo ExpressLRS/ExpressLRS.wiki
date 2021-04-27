@@ -79,14 +79,9 @@ By default, ExpressLRS uses one-bit switches for the AUX channels. This means a 
 
 ### RSSI and Link Quality
 
-To get RSSI and Link Quality displayed in the OSD, set RSSI Channel to "Disabled" in the Receiver tab of the Betaflight Configurator. On the OSD menu, use the "Link Quality" and "RSSI **dBm value**" elements. (**Don't rely on "RSSI".** It being an arbitrarily scaled version of "RSSI dBm value", makes it difficult to compare.)
+To get RSSI and Link Quality displayed in the OSD, set RSSI Channel to "Disabled" in the Receiver tab of the Betaflight Configurator. On the OSD menu, use the "Link Quality" and "RSSI **dBm value**" elements (not "RSSI Value").
 
-If you wish to enable the rssi dbm warning, you'll have to change the alarm level using `set osd_rssi_dbm_alarm = -100` in CLI, to give it a senseable use. Around -100 is the earliest you should start worrying. Sensitivity depends on rate, but starts at -105.
-
-- `Link Quality` displays the mode and the received packages out of the last 100 expected. (`5:99` is Mode 5 (200hz) and 99/100 packages were received.
-- `RSSI dBm` refers to measure of power level that the RX is receiving measured in dBm. The closer to 0, the better. (Typical values would be around `-30` on the bench, dropping during flight).
-
-Incase you're using DJI Goggles, you're required to use "RSSI" as OSD element. Therefore you have to decide between LQ or RSSI, by selecting either AUX11 (LQ) or AUX12 (RSSI) as RSSI Source.
+If you wish to enable the rssi dbm warning, you'll have to change the alarm level using `set osd_rssi_dbm_alarm = -100` in CLI. A sensible value is 5-10 higher than the sensitivity shown in the ELRS.lua for the packet rate (e.g. 250Hz=-108, so -103 to -98 for the alarm). If using DJI Goggles, you're required to use "RSSI Value" as the OSD element. Therefore you have to decide between LQ or RSSI, by selecting either AUX11 (LQ) or AUX12 (RSSI) as RSSI Source on the Receiver tab. More information about signal strength indicators is found in [Signal Strength and RSSI Explained](Signal-Strength-and-RSSI-Explained).
 
 ### Blackbox
 
@@ -101,12 +96,10 @@ To receive all messages the feature telemetry has to be enabled: [Documentation]
 It's possible to flash your TX module with telemetry support enabled and use it with a RX that does not have telemetry enabled.
 So you can flash certain receives with telemetry support and others without it and use it with the same TX module.
 
-The RX transmits all telemetry messages it receives from the flight controller. Disabling certain messages only works if the flight controller
+The RX transmits a subset of telemetry it receives from the flight controller. Disabling certain messages only works if the flight controller
 firmware does support it. For Betaflight this is possible with the telemetry_disabled_* cli settings (e.g. get telemetry_disabled_lat_long to check status of this sensor).
 
-Since telemetry messages are sent with low priority it takes some time to transmit the data. The telemetry rate in the lua settings script controls how often a telemetry 
-message should be sent. So a ratio of 1:2 means that every second message is a telemetry message, so the telemetry data is transferred very fast.
-A ratio 1:64 means that only one of 64 messages is a telemetry message and so the transfer happens much slower.
+Since telemetry messages are sent with low priority it takes some time to transmit the data. The telemetry rate in the lua settings script controls how often a telemetry message should be sent. So a ratio of 1:2 means that every second message is a telemetry message, so the telemetry data is transferred very fast. A ratio 1:64 means that only one of 64 messages is a telemetry message and so the transfer happens much slower.
 
 The refresh rate also impacts the transfer speed. 50 Hz is slower compared to 200 Hz. So if you need fast a fast telemetry update rate
 choose high refresh rate, and a ratio that favors telemetry messages e.g. 200 Hz and 1:16 usually works good. For detailed information on telemetry bandwidth at different rates and ratios, see [Telemetry Bandwidth](Telemetry-Bandwidth).
