@@ -5,7 +5,7 @@
 Flashing the Ghost RX's is currently a **1 WAY** flash once you flash ExpressLRS to these RX's you **will not** be able to use them with Ghost TX.  You will need a `StLink V2` to flash the RX's
 
 1. Wire `3.3v`, `GND`, `CLK`, and `DIO` to their respective pins on the RX from the StLink.
-<img src="https://github.com/AlessandroAU/ExpressLRS/raw/master-dev/img/GHST_ATTO_V1.1_PINOUT.png" width = "30%">
+<img src="https://github.com/AlessandroAU/ExpressLRS/raw/master/img/GHST_ATTO_V1.1_PINOUT.png" width = "30%">
 
 2. Select the `env:GHOST_ATTO_2400_via_STLINK` in VisualStudio target and **Upload**.
 3. After connecting RX and TX to a flight controller and setting up the receiver with the CRSF serial protocol, the `env:GHOST_ATTO_2400_via_Passthrough` target may now be used for future uploads through [Passthrough](https://github.com/AlessandroAU/ExpressLRS/wiki/BF-Passthrough).
