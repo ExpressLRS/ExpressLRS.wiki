@@ -29,13 +29,14 @@ This is a relatively simple one - enable whatever regulatory domain you are in. 
 ```
 #-DENABLE_TELEMETRY
 ```
-Enable advanced telemetry support. This option must be enabled on both **TX** and **RX**. All telemetry fields passed by the flight controller are tunneled back to the TX, unaltered. This includes:
+Enable advanced telemetry support. This option must be enabled on both **TX** and **RX**. The following telemetry messages are supported:
 
 * GPS
 * BATTERY_SENSOR
 * ATTITUDE
 * DEVICE_INFO
 * FLIGHT_MODE
+* MSP_RESP
 
 **Note #1**: Increase the telemetry rate with the
 ExpressLRS lua script. Increase the rate until the sensor lost
