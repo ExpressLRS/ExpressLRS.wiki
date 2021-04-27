@@ -3,7 +3,7 @@
 # Flashing Jumper R900 Mini with STLink
 
 1. Wire `3.3v`, `GND`, `CLK` (C), and `DIO` (D) to their respective pins on the RX from the StLink.
-<img src="https://github.com/AlessandroAU/ExpressLRS/blob/master-dev/img/r900mini-rx/r900mini-side2-closeup.jpg" width = "75%">
+<img src="https://github.com/AlessandroAU/ExpressLRS/blob/master/img/r900mini-rx/r900mini-side2-closeup.jpg" width = "75%">
 
 Because those pins are so small one option is to only solder a wire on the `CLK` and `DIO` then power it with the 5v pin with an external power source. 
 
