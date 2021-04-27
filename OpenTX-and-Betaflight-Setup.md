@@ -1,4 +1,4 @@
-![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/quick-start.png)
+![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master/img/quick-start.png)
 # OpenTX & Betaflight Setup
 ## OpenTX
 - [OpenTX-ELRS-Build](https://github.com/ExpressLRS/ExpressLRS/tree/master/OpenTX) Use ELRS OpenTX build (as of Apr 8, 2021) 
@@ -69,6 +69,7 @@ As with any serial-based receiver, you need to attach the TX/RX pads to a UART o
 ### Protocol
 
 Similar to in OpenTX, we use the CRSF protocol to communicate between the ExpressLRS receiver and Betaflight, so on the "Configuration" tab, you need to select "Serial-based receiver" on the "Receiver" panel, and select "CRSF" as the protocol. Telemetry is optional here, as we only send a limited subset of values back to the TX in ExpressLRS.
+Also note: RSSI ADC is disabled.
 
 ![](https://icantfly.xyz/wp-content/uploads/2019/01/image-59.png)
 
