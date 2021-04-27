@@ -19,7 +19,7 @@ This is the lowest theoretical RSSI value that can be distinguished by the radio
 
 ## RSSI Channel
 
-RSSI and LQI are included already in the protocol used to communicate to the flight controller. There is no need to change it from Disabled. However, because ExpressLRS also sends RSSI and LQI as channels (AUX11/ch15 and AUX12/ch16), there may be some cases you might want to use it, described in the [RSSI Value OSD field](#RSSI-Value-OSD-field) section below.
+RSSI and LQI are included already in the protocol used to communicate to the flight controller, so the "RSSI Channel" should be set to Disabled. However, because ExpressLRS also sends LQI and RSSI as channels (AUX11/ch15 and AUX12/ch16 respectively), there may be some cases you might want to use it, described in the [RSSI Value OSD field](#RSSI-Value-OSD-field) section below. Changes to RSSI Channel in Betaflight requires a reboot to take effect.
 
 ## RSSI OSD Fields
 
@@ -30,8 +30,8 @@ RSSI and LQI are included already in the protocol used to communicate to the fli
 ## RSSI Value OSD field
 
 * Disabled is set as the "RSSI Channel" field in Betaflight, this displays RSSI dBm scaled as a percentage from -130dBm to 0dBm. Not recommended since what percentage of 130 is the Sensitivity Limit for your selected rate? Math!
-* AUX11/ch15 is set as the "RSSI Channel", this displays the RSSI dBm scaled as a percentage from the current Sensitivity Limit to -50dBm and is a decent indicator of how much range is left before the LQI cliff.
-* AUX12/ch16 is set as the "RSSI Channel", this is simply LQI although the value might be slightly off due to rounding.
+* AUX11/ch15 is set as the "RSSI Channel", this is simply LQI although the value might be slightly off due to rounding.
+* AUX12/ch16 is set as the "RSSI Channel", this displays the RSSI dBm scaled as a percentage from the current Sensitivity Limit to -50dBm and is a decent indicator of how much range is left before the LQI cliff.
 
 ## What about SNR?
 
