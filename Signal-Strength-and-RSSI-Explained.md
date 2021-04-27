@@ -11,7 +11,7 @@ Consider you're having a conversation in a quiet room. Your partner speaks loudl
 
 ## Which do I care about?
 
-Both really. LQI is most important because you can't fly if you're not getting packets. RSSI is important because it tells you how close you are to the radio receiver not being able to pick bits out of the air. I'd say if you have just one, pick LQI, because that tells you what percentage of packets are getting through and you get to make the decision if it isn't enough. What you can't tell from LQI alone is when that number is going to drop off a cliff, and it could happen *extremely* fast because you hit the RSSI sensitivity limit.
+Both really. LQI is most important because you can't fly if you're not getting packets. RSSI is important because it tells you how close you are to the radio receiver not being able to pick packets up at all. I'd say if you have just one, pick LQI, because that tells you what percentage of packets are getting through and you get to make the decision if it isn't enough. What you can't tell from LQI alone is when that number is going to drop off a cliff, and it could happen *extremely* fast because you hit the RSSI sensitivity limit.
 
 ## RSSI Sensitivity Limit
 
