@@ -12,7 +12,7 @@ Before flashing please disable 'Readout Protection'.  To do this download the [S
    
 1. Remove the top cover, unscrew the antenna SMA, remove the PCB from the base enclosure.
 2. Solder patch wires to these 4 pads:
-<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/FrSky%20R9M%20(2018%20model)%20st%20link%20connection.png" width="70%">
+<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master/img/FrSky%20R9M%20(2018%20model)%20st%20link%20connection.png" width="70%">
 
 3. Connect your STLink v2 to the 4 wires as follows:
 
