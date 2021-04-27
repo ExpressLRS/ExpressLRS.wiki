@@ -68,8 +68,7 @@ As with any serial-based receiver, you need to attach the TX/RX pads to a UART o
 
 ### Protocol
 
-Similar to in OpenTX, we use the CRSF protocol to communicate between the ExpressLRS receiver and Betaflight, so on the "Configuration" tab, you need to select "Serial-based receiver" on the "Receiver" panel, and select "CRSF" as the protocol. Telemetry is optional here, as we only send a limited subset of values back to the TX in ExpressLRS.
-Also note: RSSI ADC is disabled.
+Similar to in OpenTX, we use the CRSF protocol to communicate between the ExpressLRS receiver and Betaflight, so on the "Configuration" tab, you need to select "Serial-based receiver" on the "Receiver" panel, and select "CRSF" as the protocol. Telemetry is optional here and will reduce your stick update rate due to those transmit slots being used for telemetry.
 
 ![](https://icantfly.xyz/wp-content/uploads/2019/01/image-59.png)
 
@@ -110,7 +109,7 @@ message should be sent. So a ratio of 1:2 means that every second message is a t
 A ratio 1:64 means that only one of 64 messages is a telemetry message and so the transfer happens much slower.
 
 The refresh rate also impacts the transfer speed. 50 Hz is slower compared to 200 Hz. So if you need fast a fast telemetry update rate
-choose high refresh rate, and a ratio that favors telemetry messages e.g. 200 Hz and 1:16 usually works good.
+choose high refresh rate, and a ratio that favors telemetry messages e.g. 200 Hz and 1:16 usually works good. For detailed information on telemetry bandwidth at different rates and ratios, see [Telemetry Bandwidth](Telemetry-Bandwidth).
 
 To finish the telemetry setup open the telemetry page on your transmitter and select "Discover new sensors" and wait for the list to fill.
 You will notice that there is a * sign for each row. This star indicates that this telemetry sensor was just updated. 
