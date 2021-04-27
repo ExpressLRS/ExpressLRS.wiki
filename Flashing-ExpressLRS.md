@@ -1,4 +1,4 @@
-![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master-dev/img/quick-start.png)
+![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master/img/quick-start.png)
 # How to Flash ExpressLRS?
 
 ## Void of Warranty 
