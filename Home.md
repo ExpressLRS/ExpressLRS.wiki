@@ -18,7 +18,7 @@
 * Runs at up to 250hz (or down to 50hz) updates per second (transmission rate) depending on your preference of **range or low latency**:
   * At 868/915 MHz a packet rate of **up to 200 Hz** is supported. Stick latency can be low as 6.5ms as seen on firmware with `crsfshot` (aka `OpenTX 2.4` mixer scheduling) support. 🧠 
   * At **2.4 GHz** up to 500 Hz is supported (only on 2.3.10). 🚤 
-  * Due to the optimized packet structure **only basic telemetry** that gives up/downlink information is currently supported. Basic telemetry currently includes: RQLY, TQLY, RSSI x2, SNR x2, and VBAT⚠️
+* Full telemetry/MSP support is available as optional feature
 
 ## Build Status
 
