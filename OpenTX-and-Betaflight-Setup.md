@@ -1,7 +1,7 @@
 ![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master/img/quick-start.png)
 # OpenTX & Betaflight Setup
 ## OpenTX
-- [OpenTX-ELRS-Build](https://github.com/ExpressLRS/ExpressLRS/tree/master/OpenTX) Use ELRS OpenTX build (as of Apr 8, 2021) 
+- [OpenTX-2.3.12 nightlies builds](https://www.open-tx.org/2019/05/17/2.3-nightlies) Use OpenTX nightlies (as of Apr 30, 2021)
 - [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
 - [Serial Baud-Rate](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#serial-baud-rate)
 - [ADC Filter](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#adc-filter)
