@@ -6,6 +6,10 @@
 👾👾👾 You are __voiding any warranty__ in regards to the vendor of the product you are flashing. We will try to help you out if something goes bad but this is **AT YOUR OWN RISK**! Don't fret, this is worth it! ⭐ 
 
 ## 900 MHz Hardware
+### Happymodel TX
+- The 900Mhz Happymodel TX is identical to an R9M and can use the **[TX Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX)**. The bootloader is already flashed from the factory.  
+### Happymodel RX
+- Update your 900Mhz Happymodel RX via **[BF Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)**. The bootloader is already flashed from the factory.  
 ### FrSky TXes  
 - For a stock R9M use the **[TX Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX)**  
   - If you previously flashed your device with an **`STLink`** you will need to use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m)**  
