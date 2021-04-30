@@ -7,7 +7,7 @@ For advanced users who want to modify the code, you can setup the development to
 
 ### Configurator Setup
 
-[Download](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases) the latest ExpressLRS Configurator application for your platform, following the instructions written by jurgenlas.
+[Download](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases) the latest ExpressLRS Configurator application for your platform, following the instructions written by [jurgelenas](https://github.com/jurgelenas/).
 
 Go to the [supported hardware](https://github.com/ExpressLRS/ExpressLRS/wiki/Supported-Hardware) page to find the correct target for your hardware.
 
