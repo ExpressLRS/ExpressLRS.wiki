@@ -22,3 +22,5 @@ When you get your Nuclear RX, it will likely be on the latest release firmware. 
 <img src="https://github.com/SpencerGraffunder/ExpressLRS/blob/nuclear-hardware/PCB/2400MHz/TX_SX1280_Super_Slim/img/ftdi.png?raw=true?raw=true?width=910&height=682" width="40%">
 
 Note: The version of the boards with the 6-pad layout for programming has the TX and RX named backwards. The actual order of the pins is TX, RX, 3V3, GND, GND.
+
+If you're unable to compile code, you can use the prebuilt binaries from (here)[https://github.com/SpencerGraffunder/ExpressLRS/tree/built-binaries/bin] for wifi updates.
