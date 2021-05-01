@@ -74,7 +74,7 @@ Similar to in OpenTX, we use the CRSF protocol to communicate between the Expres
 
 ### Modes
 
-By default, ExpressLRS uses one-bit switches for the AUX channels. This means a three-position switch will only send two positions (fully off, or 1000, and fully on, or 2000) to Betaflight on the AUX channels. Set your modes appropriately if you are using one-bit switches, or enable one of the other switch modes in ExpressLRS. There are options that enable 3-pos switches if desired.
+By default, ExpressLRS uses one-bit switches for the AUX channels. This means a three-position switch will only send two positions (fully off, or 1000, and fully on, or 2000) to Betaflight on the AUX channels. Set your modes appropriately if you are using one-bit switches, or enable HYBRID_SWITCHES_8 for expanded position options. [Switch Modes](Switch-Modes)
 ![](https://oscarliang.com/ctt/uploads/2018/09/betaflight-configurator-modes-tab-empty.jpg)
 
 ### RSSI and Link Quality
