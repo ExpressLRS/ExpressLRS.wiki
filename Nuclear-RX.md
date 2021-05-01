@@ -16,4 +16,4 @@ Fast Double Blink - Binding Mode
 Super Fast Blink - Wi-Fi Updating Mode  
 Solid On - Connected  
 
-If you're unable to compile code, you can use the prebuilt binaries from (here)[https://github.com/SpencerGraffunder/ExpressLRS/tree/built-binaries/bin] for wifi updates.
+If you're unable to compile code, you can use the prebuilt binaries from [here](https://github.com/SpencerGraffunder/ExpressLRS/tree/built-binaries/bin) for wifi updates.
