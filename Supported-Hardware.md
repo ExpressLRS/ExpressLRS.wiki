@@ -36,6 +36,7 @@ All prices are in United State Dollars unless otherwise noted.
 | HappyModel EP1, EP2 | $13-$17 | :heavy_minus_sign: | :x: | :x: | Wi-Fi | `HappyModel_EP_2400_RX_via_X` |
 
 \* Feature available after the first flash
+
 \**Passthrough can be achieved if your Flight Controller is equipped with Betaflight or Inav firmware.
 
 ## 900Mhz
@@ -63,4 +64,5 @@ All prices are in United State Dollars unless otherwise noted.
 | HappyModel ES915RX | $25? | :heavy_minus_sign: | :x: | :x: | Passthrough** |
  
 \* OTA and non-OTA versions are both supported
+
 \** Passthrough can be achieved if your Flight Controller is equipped with Betaflight or Inav firmware.
