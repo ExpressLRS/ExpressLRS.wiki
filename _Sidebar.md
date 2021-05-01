@@ -29,7 +29,7 @@
 - [RCGroups![external](https://en.wikipedia.org/w/skins/Vector/resources/skins.vector.styles/images/external-link-ltr-icon.svg)](https://www.rcgroups.com/forums/showthread.php?3437865-ExpressLRS-DIY-LoRa-based-race-optimized-RC-link-system)
 
 # Testing
-- [LQ & RSSI Explained](Signal-Health:-LQI-and-RSSI-Explained)
+- [LQ & RSSI Explained](https://github.com/ExpressLRS/ExpressLRS/wiki/Signal-Health:-LQI-and-RSSI-Explained)
 - [Unit Testing](Unit-Testing)
 - [CRC Testing](CRC-Testing)
 - [SMD Antenna](SMD-Antenna)
