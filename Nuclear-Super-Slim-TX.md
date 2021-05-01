@@ -23,4 +23,4 @@ When you get your Nuclear RX, it will likely be on the latest release firmware. 
 
 Note: The version of the boards with the 6-pad layout for programming has the TX and RX named backwards. The actual order of the pins is TX, RX, 3V3, GND, GND.
 
-If you're unable to compile code, you can use the prebuilt binaries from (here)[https://github.com/SpencerGraffunder/ExpressLRS/tree/built-binaries/bin] for wifi updates.
+If you're unable to compile code, you can use the prebuilt binaries from [here](https://github.com/SpencerGraffunder/ExpressLRS/tree/built-binaries/bin) for wifi updates.
