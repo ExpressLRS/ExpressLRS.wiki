@@ -19,7 +19,7 @@ This is the lowest theoretical RSSI value that can be distinguished by the radio
 
 ## RSSI Channel
 
-RSSI and LQI are included already in the protocol used to communicate to the flight controller, so the "RSSI Channel" should be set to Disabled.
+RSSI and LQI are included already in the protocol used to communicate to the flight controller, so the "RSSI Channel" should be set to Disabled. RSSI_ADC  / "Analog RSSI input" on the Configuration tab should also be disabled.
 
 ## Available RSSI OSD Fields
 
