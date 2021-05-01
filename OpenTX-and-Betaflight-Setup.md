@@ -82,7 +82,7 @@ By default, ExpressLRS uses one-bit switches for the AUX channels. This means a 
 To get RSSI and Link Quality displayed in the OSD, set RSSI Channel to "Disabled" in the Receiver tab of the Betaflight Configurator, and RSSI_ADC 
  should be disabled on the Configuration tab. Both of these are the default. On the OSD menu, use the "Link Quality" and "RSSI **dBm value**" elements (not "RSSI Value").
 
-If you wish to enable the rssi dbm warning, you'll have to change the alarm level using `set osd_rssi_dbm_alarm = -100` in CLI. A sensible value is 5-10 higher than the sensitivity shown in the ELRS.lua for the packet rate (e.g. 250Hz=-108, so -103 to -98 for the alarm). If using DJI Goggles, you're required to use "RSSI Value" as the OSD element. Therefore you have to decide between LQ or RSSI, by selecting either AUX11 (LQ) or AUX12 (RSSI) as RSSI Channel on the Receiver tab. More information about signal metrics is found in [Signal Health: LQI and RSSI Explained](Signal-Health:-LQI-and-RSSI-Explained).
+If you wish to enable the rssi dbm warning, you'll have to change the alarm level using `set osd_rssi_dbm_alarm = -100` in CLI. A sensible value is 5-10 higher than the sensitivity shown in the ELRS.lua for the packet rate (e.g. 250Hz=-108, so -103 to -98 for the alarm). If using DJI Goggles, you're required to use "RSSI Value" as the OSD element. Therefore you have to decide between LQ or RSSI, by selecting either AUX11 (LQ) or AUX12 (RSSI) as RSSI Channel on the Receiver tab. More information about signal metrics is found in [Signal Health: LQI and RSSI Explained](https://github.com/ExpressLRS/ExpressLRS/wiki/Signal-Health:-LQI-and-RSSI-Explained).
 
 ### Blackbox
 
