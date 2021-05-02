@@ -74,11 +74,6 @@ We published [R9M Fan Mod Cover](https://github.com/AlessandroAU/ExpressLRS/wiki
 
 ## Performance Options
 ```
--DFAST_SYNC
-```
-Option that adds faster initial syncing, by changing how long the receiver waits for a connection in each mode while not connected. This option is now the default, but disabling it can help syncing at lower packet rates (50Hz and below).
-
-```
 #-DNO_SYNC_ON_ARM
 ```
 **no sync on arm** doesn't transmit sync packets while armed. This is useful for racing as there is less time & packets wasted 🗑️ on sending sync packets. **HOWEVER** if you are doing serious long range ⛰️, keep this commented because in the case of a sustained failsafe, link can not be regained while armed.
