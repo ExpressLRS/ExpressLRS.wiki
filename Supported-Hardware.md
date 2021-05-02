@@ -31,7 +31,7 @@ All prices are in United State Dollars unless otherwise noted.
 | [Ghost Zepto](https://www.immersionrc.com/fpv-products/ghost/) |  $30 | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :x: |`GHOST_ATTO_2400_RX_via_X`|
 | [Nano RX](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/RX_Nano)| ~$25 | :heavy_minus_sign: | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx) | :x: | `DIY_2400_RX_ESP8285_SX1280_via_X` |
 | [Nano Ceramic RX](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/RX_Nano_Ceramic)| ~$30 | :heavy_minus_sign: | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx) | :x: | `DIY_2400_RX_ESP8285_SX1280_via_X` |
-| SIYI FM30 mini | $23 | :x: | :heavy_check_mark: | :x: | * Passthr. **| `FM30_RX_MINI_via_STLINK` |
+| SIYI FM30 mini | $23 | :x: | :heavy_check_mark: | :x: | * Passthrough **| `FM30_RX_MINI_via_STLINK` |
 | HappyModel PP1 | $15-$20 | :heavy_minus_sign: | :x: | :x: | Passthrough** | `HappyModel_PP_2400_RX_via_X` |
 | HappyModel EP1, EP2 | $13-$17 | :heavy_minus_sign: | :x: | :x: | Wi-Fi | `HappyModel_EP_2400_RX_via_X` |
 
