@@ -1,6 +1,6 @@
 This page contains old user_defines.txt that have been removed or superseded by new defines.
 
-New items should be added to the top of the list so the last entry here is the oldest. 
+New items should be added to the top of the list so the last entry here is the oldest. The order of each entry should be [code]definename[/code] followed by the original text of the documentation, ending with a separate paragraph "**REMOVED** [version] [replacement or reason for removal]".
 
 ## Obsolete Defines
 ```
