@@ -143,4 +143,6 @@ This enables communication with the **[ESP Backpack](https://github.com/Alessand
 ```
 This enables 500Hz mode for 2.4 GHz RXes and TXes. The drawback is that you have to give up 25Hz mode to add 500Hz mode. It requires [OpenTX `2.3` Nightly builds](https://www.open-tx.org/downloads) starting from the N473 build or above. It also will be supported in OpenTX 2.4 and above. In order to install it, you will have to use OpenTX companion application.
 
+## Obsolete user_defines
 
+See [Obsolete user_defines](Obsolete-user_defines)
