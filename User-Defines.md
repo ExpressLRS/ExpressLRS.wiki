@@ -113,7 +113,7 @@ This enables integration with Jye's **[FENIX rx5805 pro-diversity module](https:
 ```
 #-DUSE_R9MM_R9MINI_SBUS
 ```
-This is useful for `F4 FCs` which do not have an uninverted uart option 🔼. This is only one way, so you lose the telemetry downlink to your radio as well as passthrough flashing. This will output out of the default `S.BUS` 🚌 pin on your `R9MM/R9Mini`. `set serialrx_inverted = ON` may also be needed within Betaflight 🐝 for compatibility
+**This does not turn on SBUS protocol** it simply changes the pin used for communication from those two side pins (A9 and A10) to use the pin labeled "SBUS" on the RX, which is inverted. This is useful for `F4 FCs` which only have an inverted receiver input UART RX. 🔼. This is only one way, so you lose the telemetry downlink to your radio as well as passthrough flashing. Enabling this turns on CRSF protocol output on the `S.BUS` 🚌 pin on your `R9MM/R9Mini`. `set serialrx_inverted = ON` may also be needed within Betaflight 🐝 for compatibility
 
 ## Other Options
 
