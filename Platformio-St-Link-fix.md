@@ -1,4 +1,5 @@
 Platformio has an older version of stlink. You can copy in the current version.
+If you error out st-link tasks in the configurator, this will fix it.
 
 requirements:
 st-link utilty
