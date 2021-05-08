@@ -14,6 +14,7 @@
 - [Wi-Fi Updating](https://github.com/ExpressLRS/ExpressLRS/wiki/Wi%E2%80%90Fi-Updating)
 - [Lua script](https://github.com/ExpressLRS/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#lua-script)
 - [Disabling Readout Linux](https://github.com/ExpressLRS/ExpressLRS/wiki/Using-openocd-to-disable-Readout-Protection-on-an-R9M-or-an-R9MM)
+- [Platformio St-link fix](https://github.com/ExpressLRS/ExpressLRS/wiki/Platformio-St-link-fix)
 - [Glossary](Glossary)
 # Hardware
 - [Supported HW](Supported-Hardware)
