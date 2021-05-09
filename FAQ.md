@@ -9,7 +9,7 @@ It is faster than most links out there with the lowest latency of 6.5ms (at 200h
 
 *  ## What's the difference between the different Happymodel 2.4GHz receivers (PP, EP1, EP2)?
 
-The difference between the PP and the EP1/EP2 is only the processor. The PP uses an STM and the EP1/EP2 use an ESP. The ESP versions are updated over [wifi updating](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating) versus Betaflight passthrough for the STM, with the latter being slightly faster to flash. The EP1 is the same as the EP2 except it has a U.FL/IPEX1 connector for an external antenna. The wifi capability of the ESP is not used apart from the update procedure, and the wifi is only enabled shortly after power-up if no TX connection is received (`AUTO_WIFI_ON_INTERVAL` if bound, 60s otherwise). Receiver performance should be identical between the two.
+The difference between the PP and the EP1/EP2 is only the processor. The PP uses an STM and the EP1/EP2 use an ESP. The ESP versions are updated over [[Wi‐Fi Updating]] versus Betaflight passthrough for the STM, with the latter being slightly faster to flash. The EP1 is the same as the EP2 except it has a U.FL/IPEX1 connector for an external antenna. The wifi capability of the ESP is not used apart from the update procedure, and the wifi is only enabled shortly after power-up if no TX connection is received (`AUTO_WIFI_ON_INTERVAL` if bound, 60s otherwise). Receiver performance should be identical between the two.
 If you're confused by the PP being more expensive, it's because there is a shortage of the STM part. 
 
 *  ## How do I flash the r9m module?
