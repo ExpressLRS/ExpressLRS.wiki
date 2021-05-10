@@ -18,7 +18,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 1. **Wire** the receiver to the flight controller as shown, please add `+` and `-` for the power, remove SBUS/S.Port wires from RX and FC if installed :atom: 
 <img src="https://media.discordapp.net/attachments/738450139693449258/771835630426128444/image0.png" width="40%">
 
-### IMPORTANT! If you previously were using F.port you will have modified the serial inversion settings, these must be set back to default before flashing will work!. Go to betalight cli, type **serialrx_inverted = OFF**, press enter, then **serialrx_halfduplex = OFF**, then type **save** and enter once more.
+#### IMPORTANT! If you previously were using F.port you will have modified the serial inversion settings, these must be set back to default before flashing will work!. Go to betalight cli, type `set serialrx_inverted = OFF`, then `set serialrx_halfduplex = OFF`, then `save`.
 
 2. **Configure** serial port for `Crossfire` using the configurator "like usual" ⚔️ 
 3. **Disconnect** the configurator and **unplug** the FC 🟥 
@@ -26,14 +26,12 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
     - If RX is powered by USB **Press Button** while plugging in the FC, then Upload
     - If RX is powered by LiPo: **Plug** the flight controller, then Upload, then when PIO says `Attempting to reboot into bootloader`, plug in Battery 🔌
 
-
 ## Troubleshooting
 If you absolutely cannot get passthrough to work  
 1. Confirm you wiring - TX to RX, RX to TX
 2. Confirm your betaflight setup. Correct port, CRSF, serial_inverted = OFF, half_duplex = OFF (do "get serial" in CLI)
 3. Confirm you have correct bootloader and that you downloaded it correctly, read note at top about downloading.  
 4. **ATOMIC OPTION**.... Use [ST-LINK method](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-R9MM-R9MINI-using-STLink-v2). This will remove your Frsky bootloader. This means you will not be able to flash frsky firmware back to the rx.
-
 
 ## Updating
 Updating is simple, just upload the latest firmware using the `env:Frsky_RX_R9MM_R9MINI_via_BetaflightPassthrough` target in `platformio`.  
