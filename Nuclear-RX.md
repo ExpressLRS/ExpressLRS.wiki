@@ -10,6 +10,8 @@ Up to 500Hz packet rate
 
 When you get your Nuclear RX, it will likely be on the latest release firmware. You'll probably have to update it to work with your TX. To update, follow the steps in the [Wi-Fi updating](https://github.com/ExpressLRS/ExpressLRS/wiki/Wi%E2%80%90Fi-Updating) page. Alternatively, [betaflight passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough) should work, but the boot jumper must be bridged while applying power to the RX.
 
+When building, use one of the `DIY_2400_RX_ESP8285_SX1280_via_X` targets. To use `via_wifi`, put your RX in binding mode, connect your computer to the RX's Wi-Fi, and hit upload.
+
 LED Status:  
 Blinking Slowly - Waiting for Connection  
 Fast Double Blink - Binding Mode  
