@@ -7,12 +7,22 @@ ExpressLRS is competing with some of the best commercial solutions out there, bu
 
 It is faster than most links out there with the lowest latency of 6.5ms (at 200hz). At 50hz 1W it is capable of ranges 30km+ (The tested record so far is 30km)
 
-*  ## What's the difference between the different Happymodel 2.4GHz receivers (PP, EP1, EP2)?
+* ## Why do I need to update OpenTX?
+
+ExpressLRS needs your radio to support crsfshot (a.k.a. Mixersync) to work properly.
+This will give you the lowest possible latency and consistency of the RC link.
+When your radio does not have crsfshot working, this often shows in your ExpressLRS Lua script.
+The Lua script top bar will show inconsistent numbers like 0:63 or is stuck at 0:250 at every packer rate rate you select.
+**The Lua script top bar should always show 0:<user selected packet rate>**
+For example: 0:50, 0:150, 0:250, 0:500, ...
+When that is the case your radio has crsfshot working and you're good to go. 
+
+* ## What's the difference between the different Happymodel 2.4GHz receivers (PP, EP1, EP2)?
 
 The difference between the PP and the EP1/EP2 is only the processor. The PP uses an STM and the EP1/EP2 use an ESP. The ESP versions are updated over [[Wi‐Fi Updating]] versus Betaflight passthrough for the STM, with the latter being slightly faster to flash. The EP1 is the same as the EP2 except it has a U.FL/IPEX1 connector for an external antenna. The wifi capability of the ESP is not used apart from the update procedure, and the wifi is only enabled shortly after power-up if no TX connection is received (`AUTO_WIFI_ON_INTERVAL` if bound, 60s otherwise). Receiver performance should be identical between the two.
 If you're confused by the PP being more expensive, it's because there is a shortage of the STM part. 
 
-*  ## How do I flash the r9m module?
+* ## How do I flash the r9m module?
 
 Currently, there are 2 good options: using the STlink V2 or using openTX. (Opentx is a lot easier 😉)
 
