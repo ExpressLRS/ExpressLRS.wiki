@@ -13,7 +13,7 @@ ExpressLRS needs your radio to support crsfshot (a.k.a. Mixersync) to work prope
 This will give you the lowest possible latency and optimal consistency of the RC link.
 When your radio does not have crsfshot working, this often shows in your ExpressLRS Lua script.
 The Lua script top bar will show inconsistent numbers like 0:63 or is stuck at 0:250 at every packet rate rate you select.
-**The Lua script top bar should always show 0:[user selected packet rate]**
+**The Lua script top bar should always show a stable 0:[user selected packet rate]**
 For example: 0:50, 0:150, 0:250, 0:500, ...
 When that is the case your radio has crsfshot working and you're good to go. Click [here](https://github.com/ExpressLRS/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#opentx) to read more on OpenTX.
 
