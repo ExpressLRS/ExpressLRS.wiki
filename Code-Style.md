@@ -7,7 +7,7 @@ This is a very incomplete code stylization guide for ELRS, for new developers
 #pragma once
 ```
 
-- 
+- Bracket placement
 ```cpp
 brackets go here {
    code
