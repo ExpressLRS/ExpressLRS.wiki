@@ -101,7 +101,24 @@ It's possible to flash your TX module with telemetry support enabled and use it 
 So you can flash certain receives with telemetry support and others without it and use it with the same TX module.
 
 The RX transmits a subset of telemetry it receives from the flight controller. Disabling certain messages only works if the flight controller
-firmware does support it. For Betaflight this is possible with the telemetry_disabled_* cli settings (e.g. get telemetry_disabled_lat_long to check status of this sensor).
+firmware does support it. For Betaflight this is possible with the telemetry_disabled_* cli settings:
+```
+# Disable Attitude telemetry item
+set telemetry_disabled_pitch = ON
+set telemetry_disabled_roll = ON
+set telemetry_disabled_heading = ON
+# Disable Battery telemetry item
+set telemetry_disabled_voltage = ON
+set telemetry_disabled_current = ON
+set telemetry_disabled_fuel = ON
+# Disable GPS telemetry item
+set telemetry_disabled_altitude = ON
+set telemetry_disabled_lat_long = ON
+set telemetry_disabled_ground_speed = ON
+set telemetry_disabled_heading = ON
+# Disable Flight Mode telemetry item (BF >4.2.9)
+set telemetry_disabled_mode = ON 
+```
 
 Since telemetry messages are sent with low priority it takes some time to transmit the data. The telemetry rate in the lua settings script controls how often a telemetry message should be sent. So a ratio of 1:2 means that every second message is a telemetry message, so the telemetry data is transferred very fast. A ratio 1:64 means that only one of 64 messages is a telemetry message and so the transfer happens much slower.
 
