@@ -21,7 +21,7 @@
 - [Supported HW](Supported-Hardware)
 - [R9M Inverter Mod](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018)
 - [R9M Fan Mod Cover](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover)
-- [R9M Backpack Addon](ESP-Backpack-Addon)
+- [R9M/ELRS915TX Backpack Addon](ESP-Backpack-Addon)
 - [DIY TX](Building-an-Esp-based-Tx)
 - [DIY RX](Building-an-Esp-Rx)
 # Community
