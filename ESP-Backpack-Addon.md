@@ -1,5 +1,5 @@
 ![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/hardware.png)
-Addon for **R9M modules** to allow
+Addon for **R9M modules** and the **Happymodel ELRS915TX** to allow
 
 * Logging to Browser and via Websocket
 * Flashing ESP Backpack (self)
@@ -59,6 +59,22 @@ Let's get together:
 
 ![solder map](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/r9m_backpack_pins.jpg)
 ![alessandros version](https://media.discordapp.net/attachments/596350022191415320/735303077036294184/IMG_20200620_0408312.jpg)
+
+## Connecting to Happymodel ELRS915TX
+
+The ESP module is wired:
+
+* NRSET -> ESP DIO5
+* BOOT0 -> ESP DIO4
+* TX -> ESP RX
+* RX -> ESP TX
+* 3.3v -> ESP 3.3v
+* GND -> ESP GND
+
+At the time of writing updating the ELRS915TX over wifi is not supported.
+
+![ELRS915TX pinout](https://cdn.discordapp.com/attachments/738450139693449258/843765223172210708/Happymodel_ES915TX_Pinout_for_esp_backpack.jpg)
+![completed mod by qubic](https://cdn.discordapp.com/attachments/738450139693449258/843764901801099274/image0.jpg)
 
 ## Connect via WiFi
 
