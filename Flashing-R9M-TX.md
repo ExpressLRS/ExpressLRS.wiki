@@ -7,8 +7,9 @@
 This works for both the `R9M` and `R9 Lite` TX modules
 
 ## OpenTX
-An updated build of Opentx will be required to flash the .elrs file 
-- Using the [OpenTX Nightly Companion Software](https://www.open-tx.org/2019/05/17/2.3-nightlies), download the .bin file for your radio
+An updated build of Opentx will be required to flash the .elrs file. See here why: [FAQ: Why do I need to update OpenTX](https://github.com/ExpressLRS/ExpressLRS/wiki/FAQ#why-do-i-need-to-update-opentx) 
+- Currently, the most stable version of OpenTX to use with ExpressLRS is 2.3.10 ExpressLRS version found here: [ExpressLRS OpenTX 2.3.10](https://github.com/ExpressLRS/ExpressLRS/tree/250-500-race-modes/OpenTX)
+- If your radio isn't supported by the 2.3.10 ExpressLRS Binaries, your next best option at the moment is the OpenTX Nightly. Using the [OpenTX Nightly Companion Software](https://www.open-tx.org/2019/05/17/2.3-nightlies), download the .bin file for your radio
 - Flash the bin to your radio using normal OpenTX updating protocols (remember to back everything up!)
 
 ## Files
