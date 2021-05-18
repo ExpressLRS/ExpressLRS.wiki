@@ -35,7 +35,8 @@ Afterward, just flash your RX/TX using your preferred method (Remember, for RX y
 If you have ESP-based hardware, you can also use [WiFi updating](https://github.com/AlessandroAU/ExpressLRS/wiki/WIFI-Updating) using the UART firmware.
 
 # UART Updating
-In case you need to update your Happy Model EP1 and EP2 RX by UART (USB-RS232) with a FTDI programmer.
+In case you need to update your for example Happy Model EP1 and EP2 RX by UART (USB-RS232) with a FTDI programmer.
+
 Make sure you follow the next steps.
 * 1] Connect the programmer and receiver RX with TX and TX with RX (cross wired connection)
 * 2] Select 3.3 volt on the programmer (5 volt will brick your receiver)
