@@ -22,6 +22,10 @@ When that is the case your radio has crsfshot working and you're good to go. Cli
 The difference between the PP and the EP1/EP2 is only the processor. The PP uses an STM and the EP1/EP2 use an ESP. The ESP versions are updated over [[Wi‐Fi Updating]] versus Betaflight passthrough for the STM, with the latter being slightly faster to flash. The EP1 is the same as the EP2 except it has a U.FL/IPEX1 connector for an external antenna. The wifi capability of the ESP is not used apart from the update procedure, and the wifi is only enabled shortly after power-up if no TX connection is received (`AUTO_WIFI_ON_INTERVAL` if bound, 60s otherwise). Receiver performance should be identical between the two.
 If you're confused by the PP being more expensive, it's because there is a shortage of the STM part. 
 
+* ## Will x Receiver work with y TX Module from z Manufacturer?
+
+Any Receiver and TX Module from the same Band (2.4GHz or 900Mhz) will work together. Supported R9 receivers will work with the 900Mhz modules from Happy Model, Namimno RC and the R9M, same with the other 900Mhz receivers, DIY or off-the-shelf. Likewise, any 2.4Ghz receivers should work with any 2.4Ghz TX Modules, from any manufacturer and even the DIY ones. This is as long as they have the same binding phrase and configuration options (Regulatory Domain, Performance Options and Extra Data).
+
 * ## How do I flash the r9m module?
 
 Currently, there are 2 good options: using the STlink V2 or using openTX. (Opentx is a lot easier 😉)
