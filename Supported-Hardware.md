@@ -15,7 +15,7 @@ All prices are in United State Dollars unless otherwise noted.
 ### TX
 | Name | Price | Rev.? | Required Mods | Power limit | Wi-Fi | STLink | FTDI | OTX | Target |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Ghost TX](https://www.immersionrc.com/fpv-products/ghost/) | $80 | :x: | None! | 250 mW | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-Ghost-TX) | :x: | :x: |
+| [Ghost TX](https://www.immersionrc.com/fpv-products/ghost/) | $80 | :x: | None! | 250 mW | :heavy_check_mark: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-Ghost-TX) | :x: | :x: |
 | [DIY JR](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280) | ~$45 | :heavy_minus_sign: | Just Build It! | 250 mW   | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)* | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-DIY-TXes-via-USB) | :x: | `DIY_2400_TX_ESP32_SX1280_E28_via_UART` |
 | [DIY Slim](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280_Slim) | ~$45 | :heavy_minus_sign: | Just Build It! |  250 mW | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)* | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-DIY-TXes-via-USB) | :x: | `DIY_2400_TX_ESP32_SX1280_E28_via_UART` |
 | [DIY Slimmer](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/TX_SX1280_Slimmer) | ~$45 | :heavy_minus_sign: | Just Build It! | 250 mW | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)* | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-DIY-TXes-via-USB) | :x: |  `DIY_2400_TX_ESP32_SX1280_E28_via_UART` |
@@ -27,8 +27,8 @@ All prices are in United State Dollars unless otherwise noted.
 ### RX
 | Name | Price | Rev.? | STLink | FTDI | OTX |  Target |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Ghost Atto](https://www.immersionrc.com/fpv-products/ghost/)  | $30 | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :x: | `GHOST_ATTO_2400_RX_via_X`|
-| [Ghost Zepto](https://www.immersionrc.com/fpv-products/ghost/) |  $30 | :x: | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :x: |`GHOST_ATTO_2400_RX_via_X`|
+| [Ghost Atto](https://www.immersionrc.com/fpv-products/ghost/)  | $30 | Passthrough** | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :x: | `GHOST_ATTO_2400_RX_via_X`|
+| [Ghost Zepto](https://www.immersionrc.com/fpv-products/ghost/) |  $30 | Passthrough** | [:heavy_check_mark::link:](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx) | :x: | :x: |`GHOST_ATTO_2400_RX_via_X`|
 | [Nano RX](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/RX_Nano)| ~$25 | :heavy_minus_sign: | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx) | :x: | `DIY_2400_RX_ESP8285_SX1280_via_X` |
 | [Nano Ceramic RX](https://github.com/AlessandroAU/ExpressLRS/tree/master/PCB/2400MHz/RX_Nano_Ceramic)| ~$30 | :heavy_minus_sign: | :x: | [:heavy_check_mark::link:](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx) | :x: | `DIY_2400_RX_ESP8285_SX1280_via_X` |
 | SIYI FM30 mini | $23 | :x: | :heavy_check_mark: | :x: | * Passthrough **| `FM30_RX_MINI_via_STLINK` |
