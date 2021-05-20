@@ -10,7 +10,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
     - If you have an **ACCST** Slim+ download and copy [r9slim_plus_elrs_bl.frk](https://github.com/ExpressLRS/ExpressLRS/blob/master/src/bootloader/r9slim_plus_elrs_bl.frk?raw=true) to your memory card.
     - Otherwise if you have an **OTA/Access** Slim+ download and copy [r9slim_plus_ota_elrs_bl.frk](https://github.com/ExpressLRS/ExpressLRS/blob/master/src/bootloader/r9slim_plus_ota_elrs_bl.frk?raw=true) to your memory card.
 2. **Wire** the receiver to the `SmartPort` as shown in the image below (🟠   - `S.Port`) 
-<img src="https://media.discordapp.net/attachments/738450139693449258/775804526971977758/image0.jpg?width=1092&height=1456" width="40%">
+<img src="https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/r9slim-to-tx.jpeg" width="40%">
 
 3. **Flash** the `.frk` via the `S.port` flashing option in `OpenTX` ⚡ 
 4. **Unplug** receiver ✂️ 
@@ -18,7 +18,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 ## Flashing ExpressLRS
 
 1. **Wire** the receiver to the flight controller as shown :atom: 
-<img src="https://media.discordapp.net/attachments/738450139693449258/775492927568216094/20201110_004928.jpg" width="40%">
+<img src="https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/r9slim%20wiring.jpeg" width="40%">
 
 2. **Configure** serial port for `Crossfire` using the configurator "like usually" ⚔️ 
 3. **Disconnect** the configurator and **unplug** the FC 🟥 
@@ -36,7 +36,7 @@ If you absolutely cannot get passthrough to work
 ## Antenna Wiring
 This receiver supports diversity when built with the `-DUSE_DIVERSITY` option. Without that option, **only** the `right antenna` works with ELRS❗ 
 
-<img src="https://media.discordapp.net/attachments/738450139693449258/775492960204488725/20201110_003213.jpg" width="40%">
+<img src="https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/r9slim%20antenna.jpeg" width="40%">
 
 ## Updating
 Updating is simple, just upload the latest firmware using the `env:Frsky_RX_R9SLIMPLUS_via_BetaflightPassthrough` target in `platformio` 
