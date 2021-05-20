@@ -8,7 +8,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 1. **Copy** [`r9mm_elrs_bl.frk`](https://github.com/AlessandroAU/ExpressLRS/blob/master/src/bootloader/r9mm_elrs_bl.frk?raw=true) to your memory card.
 (**NOTE**: If you have the issue where red+green leds are illuminated constantly you might have a bad buttton on the RX, use this file instead which has the button disabled: https://discordapp.com/channels/596350022191415318/596350022191415320/777565041921884210)
 2. **Wire** the receiver to the `SmartPort` as shown in the image below (⚫  - `GND`, 🔴  - `5V`, 🟡  - `S.Port`) 
-<img src="https://cdn.discordapp.com/attachments/738450139693449258/773630998822780948/image0.jpg" width="40%">
+<img src="https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/r9mm-to-tx.jpeg" width="40%">
 
 3. **Flash** the `.frk` via the `S.port` flashing option in `OpenTX` ⚡ 
 4. **Unplug** receiver ✂️ 
@@ -16,7 +16,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 ## Flashing ExpressLRS
 
 1. **Wire** the receiver to the flight controller as shown, please add `+` and `-` for the power, remove SBUS/S.Port wires from RX and FC if installed :atom: 
-<img src="https://media.discordapp.net/attachments/738450139693449258/771835630426128444/image0.png" width="40%">
+<img src="https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/r9mm%20wiring.jpeg" width="40%">
 
 #### IMPORTANT! If you previously were using F.port you will have modified the serial inversion settings, these must be set back to default before flashing will work!. Go to betalight cli, type `set serialrx_inverted = OFF`, then `set serialrx_halfduplex = OFF`, then `save`.
 
