@@ -26,7 +26,7 @@ Before flashing please disable 'Readout Protection'.  To do this download the [S
 4. To be safe, **attach an antenna** prior to powering up
 5. Plug your STLink into your computer (install drivers if required)
 6. In the platformio toolbar, expand the folder in the tree for `env:FrSky_TX_R9M_via_STLINK`, and click **Upload**
-<img src="https://cdn.discordapp.com/attachments/738450139693449258/743892628256587781/Screen_Shot_2020-08-14_at_11.03.37_AM.png" width="30%">
+<img src="https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/R9MTarget.png" width="30%">
 
 7. If the upload was successful, you should see the success message in the terminal output, and the R9M will play the startup tones.
 
