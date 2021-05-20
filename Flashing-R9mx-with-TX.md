@@ -8,7 +8,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 
 1. **Copy** [`r9mx_elrs_bl.frk`](https://github.com/ExpressLRS/ExpressLRS/blob/master/src/bootloader/r9mx_elrs_bl.frk?raw=true) to your memory card.
 2. **Wire** the receiver to the `SmartPort` as shown in the image below (⚫  - `GND`, 🔴  - `5V`, 🟡  - `S.Port`) 
-<img src="https://media.discordapp.net/attachments/738450139693449258/776221962228727849/r9mx_copy.png" width="40%">
+<img src="https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/r9mx-to-tx.png" width="40%">
 
 3. **Flash** the `.frk` via the `S.port` flashing option in `OpenTX` ⚡ 
 4. **Unplug** receiver ✂️ 
@@ -16,7 +16,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 ## Flashing ExpressLRS
 
 1. **Wire** the receiver to the flight controller as shown, please add `+` and `-` for the power :atom: 
-<img src="https://cdn.discordapp.com/attachments/738450139693449258/771846339176824872/image0.jpg" width="40%">
+<img src="https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/r9mx%20wiring.jpeg" width="40%">
 
 2. **Configure** serial port for `Crossfire` using the configurator "like usually" ⚔️ 
 3. **Disconnect** the configurator and **unplug** the FC 🟥 
