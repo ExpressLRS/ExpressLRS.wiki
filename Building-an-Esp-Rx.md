@@ -1,4 +1,4 @@
-![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master-dev/img/hardware.png)
+![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/hardware.png)
 # Custom Receiver Hardware
 
 Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
@@ -9,7 +9,7 @@ Possibly one of the biggest benefits from using `ExpressLRS` is custom hardware!
 
 ## Custom ESP 2.4 GHz RX
 
-<a href="https://github.com/ExpressLRS/ExpressLRS-Hardware/tree/master-dev/PCB/2400MHz/RX_20x20"><img src="https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/PCB/2400MHz/RX_20x20/img/1280_top.png" width="20%" alt="2.4 GHz 20x20"></a>
+<a href="https://github.com/ExpressLRS/ExpressLRS-Hardware/tree/master/PCB/2400MHz/RX_20x20"><img src="https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/PCB/2400MHz/RX_20x20/v2.0/img/top.PNG" width="20%" alt="2.4 GHz 20x20"></a>
 
 - 20x20 footprint and uses 0805 size SMD components. SMD components have been positioned on the PCB in a soldering iron friendly way. 🚸 
 
