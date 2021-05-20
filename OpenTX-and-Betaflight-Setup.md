@@ -1,4 +1,4 @@
-![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master/img/quick-start.png)
+![Setup-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-hardware/master/img/quick-start.png)
 # OpenTX & Betaflight Setup
 ## OpenTX
 - [OpenTX-2.3.12 nightlies](https://www.open-tx.org/2019/05/17/2.3-nightlies) (Use OpenTX nightlies as of Apr 30, 2021)

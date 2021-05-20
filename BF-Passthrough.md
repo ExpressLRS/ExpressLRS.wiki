@@ -1,4 +1,4 @@
-![Other-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/other.png)
+![Other-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/other.png)
 # Updating through BF Passthrough
 
 ## General Instructions

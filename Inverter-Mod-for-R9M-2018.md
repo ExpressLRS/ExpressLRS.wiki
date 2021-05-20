@@ -1,4 +1,4 @@
-![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/hardware.png)
+![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/hardware.png)
 # How to to enable "400k"
 
 - To benefit from the higher bitrate of 400 kilobit per second using `OpenTX` you need to **add a pullup resistor to the inverter** of the serial port 🗻🆙
@@ -12,7 +12,7 @@
 
 Easy - connect a **300Ω to 1000Ω resistor** between the `3.3V` and inverter pin as shown on the picture 👧
 
-<img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/FrSky%20R9M%20(2018%20model)%20resistor%20mod.png" width="100%">
+<img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/FrSky%20R9M%20(2018%20model)%20resistor%20mod.png" width="100%">
 
 ## Transmitter Notes
 

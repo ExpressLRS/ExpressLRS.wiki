@@ -20,7 +20,7 @@ We recommend using VSCode's built-in Git client, as it requires the least 3rd pa
 1. 🔽 **Download** a copy of [git](https://git-scm.com/downloads) (this is also needed for `PlatformIO`)
 2. Install `git`, click **yes** to the default options (there are a **LOT** 💯)
 3. IMPORTANT! Make sure you select this option during install, it adds git to PATH which is necessary for VScode cloning (the next step). 
-<img src="https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master/img/git_path_option.png" width=50%>
+<img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-hardware/master/img/git_path_option.png" width=50%>
 
 
 ## Cloning

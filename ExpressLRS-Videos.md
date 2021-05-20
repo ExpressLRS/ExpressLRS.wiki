@@ -1,4 +1,4 @@
-![Community-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/community.png)
+![Community-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/community.png)
 ## Flashing:
 * Jye with a quick Frsky flash: https://www.youtube.com/watch?v=DG3f-lnNlms
 * UAV Tech R9 bootloader and VisualStudio Code: https://www.youtube.com/watch?v=vdoVFcmHq8Q

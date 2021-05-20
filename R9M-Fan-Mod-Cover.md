@@ -1,11 +1,11 @@
-![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/hardware.png)
+![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/hardware.png)
 # R9M Fan Mod Cover
 
 Initially this mod is brought to life by [Niklas Voigt](https://discordapp.com/users/773143572354039828) and Seba112PL as beta tester and is still a work in progress.. if you have suggestions don't hesitate to contact.
 
 ⚠️**With this mod your R9M can handle 1W max**
 
-<img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/STL/R9M-Fan-Mod-Case/view-top.png" data-canonical-src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/STL/R9M-Fan-Mod-Case/view-top.png" width="auto" height="400px" /><img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/STL/R9M-Fan-Mod-Case/view-bottom.png" data-canonical-src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/STL/R9M-Fan-Mod-Case/view-bottom.png" width="auto" height="400px" />
+<img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/STL/R9M-Fan-Mod-Case/view-top.png" data-canonical-src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/STL/R9M-Fan-Mod-Case/view-top.png" width="auto" height="400px" /><img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/STL/R9M-Fan-Mod-Case/view-bottom.png" data-canonical-src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/STL/R9M-Fan-Mod-Case/view-bottom.png" width="auto" height="400px" />
 
 You need a **20x20mm** or **25x25mm** **fan** in **5V** version. 
 Both sizes are supported. To secure the fan into the cover you can use **2x M2 screws**, a thread is already in the print.
@@ -13,7 +13,7 @@ U can solder the pins of the fan directly to the **5v port of the R9M** or use t
 
 R9M Fan Mod Cover is build out of four Parts and a Sticker:
 
-<img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/STL/R9M-Fan-Mod-Case/view-description.png" data-canonical-src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/STL/R9M-Fan-Mod-Case/view-description.png" width="50%" height="auto" />
+<img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/STL/R9M-Fan-Mod-Case/view-description.png" data-canonical-src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/STL/R9M-Fan-Mod-Case/view-description.png" width="50%" height="auto" />
 
 ### Download:
 * [R9M-Fan-Case-Cover.stl](https://github.com/ExpressLRS/ExpressLRS/raw/master/STL/R9M-Fan-Mod-Case/R9M-Fan-Case-Cover.stl)

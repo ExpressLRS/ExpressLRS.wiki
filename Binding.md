@@ -1,4 +1,4 @@
-![Setup-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/quick-start.png)
+![Setup-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/quick-start.png)
 # Binding
 
 Binding can be done with either a hard coded unique binding phrase or in a more traditional way where you put the receiver and transmitter into bind mode, and they link up. Only the 'unique phrase' is currently supported in the non-development code.

@@ -1,4 +1,4 @@
-![Software](https://github.com/ExpressLRS/ExpressLRS/blob/master/img/software.png)
+![Software](https://github.com/ExpressLRS/ExpressLRS-hardware/blob/master/img/software.png)
 # Glossary
 Below you can find a list of terms you might not be sure about, as well as some common abbreviations:
 

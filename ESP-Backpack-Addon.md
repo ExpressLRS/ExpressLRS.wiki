@@ -1,4 +1,4 @@
-![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/hardware.png)
+![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/hardware.png)
 Addon for **R9M modules** and the **Happymodel ELRS915TX** to allow
 
 * Logging to Browser and via Websocket
@@ -57,7 +57,7 @@ Let's get together:
 * ❗ Removing transistor `J6` is not required in contrary to as shown on the picture
 * Please note the alternative location to reach `TX1` to keep you from having to solder on the chip's leg 💁
 
-![solder map](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/r9m_backpack_pins.jpg)
+![solder map](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/r9m_backpack_pins.jpg)
 ![alessandros version](https://media.discordapp.net/attachments/596350022191415320/735303077036294184/IMG_20200620_0408312.jpg)
 
 ## Connecting to Happymodel ELRS915TX

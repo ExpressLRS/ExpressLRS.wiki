@@ -1,4 +1,4 @@
-![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master/img/quick-start.png)
+![Setup-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-hardware/master/img/quick-start.png)
 # Flashing ExpressLRS using the Configurator
 Once you have set up the toolchain 🧰, it's time to flash ExpressLRS. All following instructions written using release v0.4.8, where some UI elements may be subject to change.
 ## Selecting the Latest Release

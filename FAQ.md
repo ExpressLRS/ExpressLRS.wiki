@@ -1,4 +1,4 @@
-![FAQ-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/master/img/faq.png)
+![FAQ-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/faq.png)
 * ## Why ExpressLRS?
 
 ExpressLRS is competing with some of the best commercial solutions out there, but all are expensive 🙁. Well, eLRS is not 😄, it can be set up for around 60$ (Using second-hand r9 hardware). It also is better than many (higher sensitivity, lower latency👌)

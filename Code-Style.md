@@ -1,4 +1,4 @@
-![Software-Banner](https://github.com/ExpressLRS/ExpressLRS/blob/master/img/software.png)
+![Software-Banner](https://github.com/ExpressLRS/ExpressLRS-hardware/blob/master/img/software.png)
 # Code Stylization for ExpressLRS
 This is a very incomplete code stylization guide for ELRS, for new developers
 

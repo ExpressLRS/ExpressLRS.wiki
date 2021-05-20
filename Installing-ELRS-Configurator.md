@@ -1,4 +1,4 @@
-![Setup-Banner](https://raw.githubusercontent.com/AlessandroAU/ExpressLRS/master/img/quick-start.png)
+![Setup-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-hardware/master/img/quick-start.png)
 # Installing ELRS Configurator
 
 Currently, there are **two** different ELRS configurations, both built by community members. As there is not an officially supported one, this guide will show how to use either for the initial installation of ELRS. 💻 
