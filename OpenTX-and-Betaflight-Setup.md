@@ -46,9 +46,8 @@ For faster access to the Lua script, save the `ELRS.lua` File from this link: [E
 
 NB If you're prompted with `Syntax Error`, make sure you downloaded the raw file, and not html. The file is also available in your local clone, it's located at `src/lua/ELRS.lua`.
 
-![](https://cdn.discordapp.com/attachments/738450139693449258/773821440675545098/20201105_072819.jpg)
-![](https://db3pap001files.storage.live.com/y4maADvoLjY55HkyG5csrY0w7qcwcoI5Yk7MSgo2kbUO05vWNnDAB2GfFh7oEFEVfpuTmIzkI5BZ4z2Bv-MKhEBCPSHT2ZGBJ3uZhy8wZ39fGGu9SnlEui35Wo-vtt2eWkitei8NMEdMI5LVvJ7IntEUggiiuNX_q7iFlMv81AadVMSnCSfEhBkJ9AWlWBDS0eh?width=1024&height=498&cropmode=none
-)
+![](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/lua1.jpeg)
+![](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/lua2)
 
 Also the Lua script was recently updated with an important feature, top right it shows an indicator 0:200 which tells you how many bad UART packets and how many packets/second it's getting from the radio. It can be used to confirm the communication between the Radio and the R9M module is working properly. 
 
@@ -58,7 +57,7 @@ The value should match the selected air rate (200 for 200Hz, 50 for 50Hz, etc..)
 
 If it doesn't and is stuck at 250 that means crsfshot isn't working.
 
-![](https://db3pap001files.storage.live.com/y4mRcOuzmzQxVR7YVNPVpnCf10KZNO-Jo_dEb8QJiMW5yGK-fJfU1Oa8huxBTLDqqMs3EIJav6HEQliExqKQsm0pbdyailxMDBZVAhnwUWS51j6fWK98p-1iHvMRIH5FxdVWP1rioH8nTI2SNMqykTBzHCaDwsDNVzEZuk0nXwvVEWiELDycAnHAstYYS3lblAx?width=1024&height=498&cropmode=none)
+![](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/lua3)
 
 
 ## Betaflight
@@ -134,15 +133,15 @@ the transmitter will issue a "telemetry warning". To prevent this warning use th
 
 It should look like this (and if it does not there is something wrong with your setup):
 
-![Link data update speed](https://media.discordapp.net/attachments/738450139693449258/834184725278752788/link.gif)
+![Link data update speed](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/link.gif)
 
 The remaining values are updated at a different rate (depending on refresh rate and tlm ratio). So if you use 50 Hz and 1:64 it will happen really slow, and the update takes multiple seconds for each sensor:
 
-![Slow update rate](https://media.discordapp.net/attachments/738450139693449258/834184926529978368/slow.gif)
+![Slow update rate](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/slow.gif)
 
 If you use 200Hz and 1:2 tlm ratio the stars will not even blink because the update happens so fast:
 
-![Fast update rate](https://media.discordapp.net/attachments/738450139693449258/834184883147374652/fast.gif)
+![Fast update rate](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/fast.gif)
 
 ### MSP
 
