@@ -1,5 +1,6 @@
 ![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/hardware.png)
-Addon for **R9M modules** and the **Happymodel ELRS915TX** to allow
+
+Addon for **R9M modules** and the **Happymodel ELRS915TX** to allow:
 
 * Logging to Browser and via Websocket
 * Flashing ESP Backpack (self)
@@ -58,7 +59,7 @@ Let's get together:
 * Please note the alternative location to reach `TX1` to keep you from having to solder on the chip's leg 💁
 
 ![solder map](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/r9m_backpack_pins.jpg)
-![alessandros version](https://media.discordapp.net/attachments/596350022191415320/735303077036294184/IMG_20200620_0408312.jpg)
+![alessandros version](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/sandro%20backpack.jpeg)
 
 ## Connecting to Happymodel ELRS915TX
 
@@ -73,8 +74,8 @@ The ESP module is wired:
 
 At the time of writing updating the ELRS915TX over wifi is not supported.
 
-![ELRS915TX pinout](https://cdn.discordapp.com/attachments/738450139693449258/843765223172210708/Happymodel_ES915TX_Pinout_for_esp_backpack.jpg)
-![completed mod by qubic](https://cdn.discordapp.com/attachments/738450139693449258/843764901801099274/image0.jpg)
+![ELRS915TX pinout](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/es915%20pinout.jpeg)
+![completed mod by qubic](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/quibic%20mod.jpeg)
 
 ## Connect via WiFi
 
@@ -82,4 +83,4 @@ Initially, the module will open an accesspoint for you to connect and change the
 
 **WORK IN PROGRESS**
 
-![web frontend](https://cdn.discordapp.com/attachments/733424557636976692/736343201153024091/unknown.png)
+![web frontend](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/web%20fronted.png)
