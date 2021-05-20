@@ -30,7 +30,7 @@
 ### ImmersionRC RXes  
 - The Atto / Zepto can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx)** and updated via **[Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)**  
 ### ImmersionRC TXes  
-- The GHOST TX can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-TX)** (currently only supported on the `develop` branch)
+- The GHOST TX can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-TX)** 
 
 ### SIYI FM30 TX
 - The FM30 can be flashed by STLink method and updated by USB (DFU) by the following link [SIYI FM30 + FRmini flash and update manual](http://www.jupacreations.com/ExpressLRS_with_SIYI_FM30_TX_and_RX-23-4-2021.pdf).
