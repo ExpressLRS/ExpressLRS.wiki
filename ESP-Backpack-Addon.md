@@ -1,6 +1,6 @@
 ![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/hardware.png)
 
-Addon for **R9M modules**, **HappyModel ELRS915TX**, **HappyModel ES24TX** to allow:
+Addon for **R9M modules**, **HappyModel ELRS915TX**, and **HappyModel ES24TX** to allow:
 
 * Logging to Browser and via Websocket
 * Flashing ESP Backpack (self)
