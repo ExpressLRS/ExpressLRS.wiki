@@ -1,6 +1,6 @@
 ![Hardware-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/hardware.png)
 
-Addon for **R9M modules** and the **Happymodel ELRS915TX** to allow:
+Addon for **R9M modules**, **HappyModel ELRS915TX**, **HappyModel ES24TX** to allow:
 
 * Logging to Browser and via Websocket
 * Flashing ESP Backpack (self)
@@ -84,3 +84,7 @@ Initially, the module will open an accesspoint for you to connect and change the
 **WORK IN PROGRESS**
 
 ![web frontend](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/web%20fronted.png)
+
+## Why does the ES24TX have a wifi AP, is there any way to turn it off?
+
+No there is no way to disable it, HappyModel should not have put any firmware on it. You're welcome to wipe it with esptool.
