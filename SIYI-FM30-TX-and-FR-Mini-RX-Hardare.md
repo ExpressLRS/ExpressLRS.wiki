@@ -18,7 +18,7 @@ The only way to flash the FM30 series is using STLINK. Luckily, their pads are p
   * Before you press CONNECT. Short the RST line from the TX to GND. Press CONNECT and quickly remove the wire from the GND pad.
   * If it works, the GUI will tell you that the board is readout protected and must be disabled. Do this.
 
-## Updating FM30
+## Updating FM30 TX
 
 Updating the TX is a lot easier and can be done via DFU without needing an STLINK.
 
@@ -46,9 +46,9 @@ Error during download get_status
 * The bluetooth module is currently disabled but will be enabled in 1.1 for sending CRSF telemetry (tested and working with Android Telemetry Viewer). No, the bluetooth can not be used as a bluetooth HID joystick, it is serial only.
 * There is a second antenna input inside the TX, but this is not used either. ExpressLRS does not support transmitter antenna diversity. I have put an FrSky wire antenna inside the case to have no external antenna, but it reduces RSSI by at least 10dBm and becomes slightly deaf when the handset is between the module and the model, so I don't think this is a great idea but hey if you have a better idea let us know.
 
-# Flashing FM30 RX
+# Flashing FR Mini RX (FM30 Mini)
 
-What ExpressLRS calls the "FM30 RX" is actually called the "FR Mini" RX. Sorry that is my bad. Flashing the RX is a little more challenging due to the smaller pads that need to be soldered to, but the procedure is the same. This also is a one-way trip, there is no returning to stock firmware after flashing.
+What ExpressLRS calls the "FM30 Mini RX" is actually called the "FR Mini" RX. Sorry that is my bad. Flashing the RX is a little more challenging due to the smaller pads that need to be soldered to, but the procedure is the same. This also is a one-way trip, there is no returning to stock firmware after flashing.
 
 ![RX Flashing](https://user-images.githubusercontent.com/42233240/105626341-4b9d3580-5e2f-11eb-8b77-9ec8f9bd90be.jpg)
 
@@ -56,7 +56,7 @@ What ExpressLRS calls the "FM30 RX" is actually called the "FR Mini" RX. Sorry t
 * Connect the other side to an STLINK programmer
 * Flash using the `FM30_RX_MINI_via_STLINK` environment
 
-## FM30 RX to Flight Controller
+## FR Mini RX to Flight Controller
 
 Power wires go to VIN and GND pinheader pins as expected. Unfortunately, we can not use the OUT pin on the Mini's pinheader to send data to the flight controller. This pin is unidirectional. Solder wires to the TX2 and RX2 pads. Note that the 0402 resistors adjacent to each pad are connected to them, so one end of them is also a valid soldering target. Recommended: ziptie the TX/RX wires to the power wires to provide strain relief.
 
