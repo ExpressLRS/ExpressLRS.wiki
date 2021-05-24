@@ -19,7 +19,7 @@ Well, the final verdict is not out yet, but you might try any of the following.
 
 The nice thing about the OpenTX build above is that it also adds two additional `Sync` lines to show the current OpenTX/UART behaviour.
 This will show in your Model memory (Page2/11) where you select the external module.
-The first `Sync` line shows something like `L00002R04000u` L and R indicates the microseconds of Lag and Rate.
+The first `Sync` line shows something like `L00002R04000u`. L and R indicates the microseconds of Lag and Rate.
 The Lag is how much OpenTX is trying to compensate to nail the rate you selected.
 The R is just the Packet Rate you selected using the ExpressLRS Lua script.
 The second `Sync` line shows something like `G11 C00 F00`. This stand for `G` (good packets), `C` (CRC error), `F` (Framing error)
