@@ -18,6 +18,7 @@ Well, the final verdict is not out yet, but you might try any of the following.
 * Select `115200 baud` using the above OpenTX version. (ExpressLRS will lock you out on 500Hz packet rate, but below that rate might be stable now.)
 
 The nice thing about the OpenTX build above is that it also adds two additional `Sync` lines to show the current OpenTX/UART behaviour.
+![https://imgur.com/a/gkPEsBZ](Sync)
 This will show in your Model memory (Page2/11) where you select the external module.
 The first `Sync` line shows something like `L00002R04000u`. L and R indicates the microseconds of Lag and Rate.
 The Lag is how much OpenTX is trying to compensate to nail the rate you selected. (Negative and positive values are OK, closer to zero is better.)
