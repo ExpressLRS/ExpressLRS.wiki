@@ -18,7 +18,7 @@ Well, the final verdict is not out yet, but the following may help to resolve th
 
 * Do a hardware mod as well on your X9D(+) as you can read all about here in [PR# 59](https://github.com/EdgeTX/edgetx/pull/59) for EdgeTX.
    * This requires changing the 10k resistor `R82` to a 1k resistor. 
-* Download [this OpenTX version](https://heatermeter.com/dl/elrs/), based on a recent 2.3.12 nightly build and enable `ONEBIT`
+* Download a OneBit_Status firmware using [this OpenTX version](https://heatermeter.com/dl/elrs/), based on a recent 2.3.12 nightly build and enable `ONEBIT`
 
 <img src = "https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki/SampleMode_Normal.jpg" width = "30%"> <img src = "https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki/SampleMode_OneBit.jpg" width = "30%">
 * Select `115200 baud` using the above OpenTX version. (ExpressLRS will lock you out on 500Hz packet rate, but below that rate should be stable now.)
