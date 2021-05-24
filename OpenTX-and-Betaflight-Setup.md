@@ -9,6 +9,7 @@ For the most stable solution you can still use these [ExpressLRS builds](https:/
 - [Serial Baud-Rate](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#serial-baud-rate)
 - [ADC Filter](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#adc-filter)
 - [Lua Script](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#lua-script)
+- [X9D+ Issues](https://github.com/ExpressLRS/ExpressLRS/wiki/X9D-(Plus)-Troubleshooting)
 
 ## Betaflight
 - [Serial Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#serial-setup)
