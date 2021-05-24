@@ -1,7 +1,7 @@
 For quite some time we had the impression that the X9D+ radio works well with high baud rates, needed for ExpressLRS.
 However some users report it's not working as it should. Like:
 * ExpressLRS Lua script just shows `Connecting...`
-* ExpressLRS Lua script shows instable behaviour, especially on the higher packet rates.
+* ExpressLRS Lua script shows instable behaviour, especially on the higher packet rates. (250/500Hz)
 
 (The ExpressLRS Lua top bar should always show a stable 0:[user selected packet rate])
 
@@ -13,5 +13,13 @@ As you maybe know, for the Taranis QX7(S) you can do the [Crossfire inverter mod
 But what about a fix for the X9D+ ?
 
 Well, the final verdict is not out yet, but you might try any of the following.
-* Do a harware mod as well on your X9D+ as you can read all about here in [PR# 59](https://github.com/EdgeTX/edgetx/pull/59) from EdgeTX.
+* Do a harware mod as well on your X9D+ as you can read all about here in [PR# 59](https://github.com/EdgeTX/edgetx/pull/59) for EdgeTX.
 * Download [THIS](https://heatermeter.com/dl/elrs/) OpenTX version, based of a recent 2.3.12 nightly build and enable `ONEBIT`
+* Select 115200 baud using the above OpenTX version. (ExpressLRS will lock you out on 500Hz packet rate, but below that might be stable for you now.)
+
+The nice thing about the OpenTX build above is that it also adds two additional `Sync` lines to show the current OpenTX/UART behaviour.
+This will show in your Model memory (Page2/11) where you select the external module.
+The first `Sync` line shows something like `L00002R04000u` L and R indicates the microseconds of Lag and Rate.
+The Lag is how much OpenTX is trying to compensate to nail the rate you selected.
+The R is just the Packet Rate you selected using the ExpressLRS Lua script.
+The second `Sync` line shows something like `G11 C00 F00`. This stand for `G` (good packets), `C` (CRC error), `F` (Framing error)
