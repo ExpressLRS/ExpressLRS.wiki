@@ -14,7 +14,7 @@ But what about a fix for the X9D(+) ?
 
 Well, the final verdict is not out yet, but you might try any of the following.
 * Do a harware mod as well on your X9D(+) as you can read all about here in [PR# 59](https://github.com/EdgeTX/edgetx/pull/59) for EdgeTX.
-* Download [THIS](https://heatermeter.com/dl/elrs/) OpenTX version, based of a recent 2.3.12 nightly build and enable `ONEBIT`
+* Download [this OpenTX version](https://heatermeter.com/dl/elrs/), based of a recent 2.3.12 nightly build and enable `ONEBIT`
 * Select 115200 baud using the above OpenTX version. (ExpressLRS will lock you out on 500Hz packet rate, but below that might be stable for you now.)
 
 The nice thing about the OpenTX build above is that it also adds two additional `Sync` lines to show the current OpenTX/UART behaviour.
