@@ -8,6 +8,6 @@ All of the info on this topic can be found 👉[Here](https://github.com/Express
 
 # Custom Super Slim ESP 2.4 GHz TX (for lite module bay)
 
-The super slim is an evolution of the slim. It uses the same base hardware as the JR size one. It's the same size as an R9M Lite, and fits in all handsets with a lite module bay such as the X-Lite, X9 Lite, and Tango 2 (with the proper adapter). The rest of the info can be found 👉[Here](https://github.com/ExpressLRS/ExpressLRS-Hardware/tree/develop/PCB/2400MHz/TX_SX1280_Super_Slim)
+The super slim is an evolution of the slim. It uses the same base hardware as the JR size one. It's the same size as an R9M Lite, and fits in all handsets with a lite module bay such as the X-Lite, X9 Lite, and Tango 2 (with the proper adapter). The rest of the info can be found 👉[Here](https://github.com/ExpressLRS/ExpressLRS-Hardware/tree/master/PCB/2400MHz/TX_SX1280_Super_Slim)
 
 <img src="https://cdn.discordapp.com/attachments/596350022191415320/804895358329028618/image0.jpg" width=40%>
