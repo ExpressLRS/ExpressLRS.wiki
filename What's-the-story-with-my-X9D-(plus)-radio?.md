@@ -23,6 +23,6 @@ The first `Sync` line shows something like `L00002R04000u`. L and R indicates th
 The Lag is how much OpenTX is trying to compensate to nail the rate you selected. (Negative and positive values are OK, closer to zero is better.)
 The R is just the Packet Rate you selected using the ExpressLRS Lua script.
 The second `Sync` line shows something like `G11 C00 F00`. This stand for `G` (good packets), `C` (CRC error), `F` (Framing error)
-Of course the goal is to have zero errors here.
+Of course the goal is to have zero errors here. (Don't forget to power your vehicle so a link is established!)
 
 * If this has helped you in any way (good or bad) with your X9D(+) radio, let us know on the ExpressLRS discord!
