@@ -8,7 +8,7 @@ However some users report it's not working as it should with ExpressLRS. Like:
 What do we suspect might be the issue?
 
 Maybe the X9D(+) radio also suffers from a slow inverter circuit that messes up the 400000 baud UART signals.
-As you maybe know, for the Taranis QX7(S) you can do the [Crossfire inverter mod](https://blog.seidel-philipp.de/fixed-inverter-mod-for-tbs-crossfire-and-frsky-qx7/) or select a lower baud rate in the Hardware menu (Page 6/7) of OpenTX.
+As you maybe know, for the Taranis QX7(S) you can do the [Crossfire inverter mod](https://blog.seidel-philipp.de/fixed-inverter-mod-for-tbs-crossfire-and-frsky-qx7/) or select a lower baud rate in the Hardware menu (Page 6/7) of OpenTX to fix the issue.
 
 But what about a fix for the X9D(+) ?
 
