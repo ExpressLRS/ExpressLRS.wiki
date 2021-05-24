@@ -12,5 +12,6 @@ As you maybe know, for the Taranis QX7(S) you can do the [Crossfire inverter mod
 
 But what about a fix for the X9D+ ?
 
-Well, the final verdict is not out yet, but you might try the following.
+Well, the final verdict is not out yet, but you might try any of the following.
 * Do a harware mod as well on your X9D+ as you can read all about here in [PR# 59](https://github.com/EdgeTX/edgetx/pull/59) from EdgeTX.
+* Download [THIS](https://heatermeter.com/dl/elrs/) OpenTX version, based of a recent 2.3.12 nightly build and enable `ONEBIT`
