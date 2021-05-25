@@ -26,6 +26,7 @@ You need 2 files on your Radio's SD card to flash, both should be in the `/FIRMW
   * Flash the frk file by holding OK and selecting "Flash external module"
 * Flash `firmware.elrs` to your TX module
   * Same procedure as above except hold OK and select "Flash external ELRS"
+  * To update, only this second step/file is required from now on
 * You should now hear the ELRS startup tones and you are finished. 🚁 
 
 Unless you have a QX7 or other Radio which allows a selectable baud-rate of `115200` you **WILL** need to do the resistor mod to enable `400k` baud on the [R9M 2018](https://github.com/ExpressLRS/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018)
