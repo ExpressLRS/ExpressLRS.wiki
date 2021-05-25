@@ -24,7 +24,7 @@ Well, the final verdict is not out yet, but the following may help to resolve th
 * Select `115200 baud` using the above OpenTX version. (ExpressLRS will lock you out on 500Hz packet rate, but below that rate should be stable now.)
 
 The nice thing about the OpenTX build above is that it also adds two additional `Sync` lines to show the current OpenTX/UART behavior.
-This will show in your Model memory (Page 2/11) where you select the external module:
+This will show in your Model Setup (Page 2/11) where you select the external module type (where you selected CRSF to enable ELRS):
 
 <img src = "https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki/Sync.jpg" width = "30%">
 
