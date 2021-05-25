@@ -1,11 +1,11 @@
 ![FAQ-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Hardware/master/img/faq.png)
 * ## Why ExpressLRS?
 
-ExpressLRS is competing with some of the best commercial solutions out there, but all are expensive 🙁. Well, eLRS is not 😄, it can be set up for around 60$ (Using second-hand r9 hardware). It also is better than many (higher sensitivity, lower latency👌)
+ExpressLRS is competing with some of the best commercial solutions out there, but all are expensive 🙁. Well, ELRS is not 😄, it can be set up for around 60$ (Using second-hand r9 hardware). It also is better than many (higher sensitivity, lower latency👌)
 
 * ## Is it better than the commercial solutions?
 
-It is faster than most links out there with the lowest latency of 6.5ms (at 200hz). At 50hz 1W it is capable of ranges 30km+ (The tested record so far is 30km)
+It is faster than most links out there with a latency of 6.5ms (at 200hz). At 250hz 100mW 2.4GHz it is capable of ranges 30km+.
 
 * ## Why do I need to update OpenTX?
 
@@ -26,9 +26,9 @@ If you're confused by the PP being more expensive, it's because there is a short
 
 Any Receiver and TX Module from the same Band (2.4GHz or 900Mhz) will work together. Supported R9 receivers will work with the 900Mhz modules from Happy Model, Namimno RC and the R9M, same with the other 900Mhz receivers, DIY or off-the-shelf. Likewise, any 2.4Ghz receivers should work with any 2.4Ghz TX Modules, from any manufacturer and even the DIY ones. This is as long as they have the same binding phrase and configuration options (Regulatory Domain, Performance Options and Extra Data).
 
-* ## How do I flash the r9m module?
+* ## How do I flash the R9M module?
 
-Currently, there are 2 good options: using the STlink V2 or using openTX. (Opentx is a lot easier 😉)
+[Flashing R9M TX](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-R9M-TX). Overview: flash our bootloader using OpenTX, then our firmware also using OpenTX.
 
 * ## How do I flash the receiver?
 
