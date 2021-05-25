@@ -19,8 +19,8 @@ When that is the case your radio has crsfshot working and you're good to go. Cli
 
 * ## What's the difference between the different Happymodel 2.4GHz receivers (PP, EP1, EP2)?
 
-The difference between the PP and the EP1/EP2 is only the processor. The PP uses an STM and the EP1/EP2 use an ESP. The ESP versions are updated over [[Wi‐Fi Updating]] versus Betaflight passthrough for the STM, with the latter being slightly faster to flash. The EP1 is the same as the EP2 except it has a U.FL/IPEX1 connector for an external antenna. The wifi capability of the ESP is not used apart from the update procedure, and the wifi is only enabled shortly after power-up if no TX connection is received (`AUTO_WIFI_ON_INTERVAL` if bound, 60s otherwise). Receiver performance should be identical between the two.
-If you're confused by the PP being more expensive, it's because there is a shortage of the STM part. 
+The difference between the PP and the EP1/EP2 is only the processor. The PP is the original design and uses an STM32 while the EP1/EP2 use an ESP82xx. Both offer firmware update through Betaflight passthrough, but the EPx also support firmware upload over wifi. The EP1 is the same as the EP2 except it has a U.FL/IPEX1 connector for an external antenna. The wifi capability of the ESP is not used apart from the update procedure, and the wifi is only enabled shortly after power-up if no TX connection is received (`AUTO_WIFI_ON_INTERVAL` if bound, 60s otherwise). Receiver performance should be identical between the two.
+If you're confused by the PP being more expensive, it's because there is a shortage of the STM part.
 
 * ## Will x Receiver work with y TX Module from z Manufacturer?
 
@@ -38,7 +38,7 @@ Right now there are 5 options but 3 currently work for flashing the bootloader. 
 
 Make sure to enable the "Use_500hz" option when you flash the TX and RX. You must also be on a version of OpenTX that supports Mixer Sync (TBS Nightly, ELRS Nightly, or current 2.3.12 Nightly).
 
-To confirm your update rate is working as intended, you can use the ExpressLRS LUA script to check the current update rate and confirm you are getting 500hz.
+To confirm your update rate is working as intended, you can use the ExpressLRS Lua script to check the current update rate and confirm you are getting 500hz.
 
 * ## How many channels does ELRS support?
 12 channels(suspicious asterisk). There is not enough bandwidth to support all full-resolution channels (e.g. for pan/tilt servos). It is possible that future versions could include some tricks to expand this by sending extra channel data in a slow upload, but it is not a priority for development. Therefore, ELRS provides:
@@ -47,24 +47,21 @@ To confirm your update rate is working as intended, you can use the ExpressLRS L
     * **Standard Mode** 4x 2-position channels sent every frame (increased to 8x in 1.0), OR
     * **HYBRID_SWITCHES_8 Mode** 8x 3-position channels, where CH5 (AUX1/ARM) is sent every frame, and the other 7 are sent round-robin (7 frames to send all channels) also changed in 1.0, see [Switch Modes](https://github.com/ExpressLRS/ExpressLRS/wiki/Switch-Modes)
 
-* ## What does RQLY, TQLY, RSSI x2, SNR x2, and VBAT mean?
+* ## What does RQLY, TQLY, RSSI x2, SNR x2 mean?
 
-| Datapoint| Description   |   Interval | Critical Range |Info |
-|------|-----------------------------------------|---|---|---|
-| RQly | Uplink - link quality (valid packets)                |  0 - 100      |          | The number of successful packets out of the last 100 from TX → RX |
-| TQly | Downlink - link quality (valid packets)              |  0 - 99        |          | An approximate indicator of telemetry packets received RX → TX |
-| 1RSS | Uplink - received signal strength antenna 1 (RSSI)   | -128 - 0         |          | RSSI as reported by the radio chip. Values vary depending on mode, antenna quality, output power and distance |
-| 2RSS | Uplink - received signal strength antenna 2 (RSSI)   |          |          | Second antenna RSSI, used in diversity mode |
-| RSNR | Uplink - signal-to-noise ratio                       |          |          | SNR reported by the radio. Value varies mostly by radio chip and gets lower with distance (once the agc hits its limit)|
-| TSNR | Downlink - signal-to-noise ratio                     |          |          | SNR reported by the radio in the TX module when receiving telemetry packets |
-| ANT  | Sensor for debugging only                            |          |          |  |
-| RFMD | Uplink - update rate                                 |          |          |  |
-| TPWR | Uplink - transmitting power                          |          |          |  |
-| TRSS | Downlink - signal strength antenna                   |          |          |  |
-| RxBt |                                                      |          |          |  |
-| Curr |                    |          |          |  |
-| Capa |                    |          |          |  |
-| Bat_ |                    |          |          |  |
+| Datapoint| Description   |   Range | Info |
+|------|-----------------------------------------|---|---|
+| RQly | Uplink - link quality (valid packets)                |  0 - 100  | The number of successful packets out of the last 100 from TX → RX |
+| 1RSS | Uplink - received signal strength antenna 1 (RSSI)   | -128 - 0  | RSSI dBm as reported by the RX. Values vary depending on mode, antenna quality, output power and distance |
+| 2RSS | Uplink - received signal strength antenna 2 (RSSI)   |           | Second antenna RSSI, used in diversity mode |
+| ANT  | RX active Antenna                                    |           | Not populated currently |
+| RSNR | Uplink - signal-to-noise ratio                       |           | SNR reported by the RX. Value varies mostly by radio chip and gets lower with distance (once the agc hits its limit)|
+| RFMD | Uplink - update rate                                 |           |  |
+| TPWR | Uplink - transmitting power                          |           | 50mW reported as 0, as CRSF/OpenTX do not have this option |
+| TQly | Downlink - link quality (valid packets)              |  0 - 100  | An LQ indicator of telemetry packets received RX → TX |
+| TRSS | Downlink - received signal strength (RSSI)           |           | RSSI dBm of telemetry packets received by TX |
+| TSNR | Downlink - signal-to-noise ratio                     |           | SNR reported by the radio in the TX module when receiving telemetry packets |
+
 
 * ## Is it normal to get "RF Signal Critical" when plugging in?
 Yes. When the connection is first established, the link quality starts at 0 and climbs as packets are received. Expect low RF Signal warnings until enough packets are reported received to pass your warning threshold set in OpenTX -> Telemetry -> RSSI -> Low alarm / Critical alarm.
