@@ -4,7 +4,7 @@
 For quite some time we had the impression that the X9D(+) radio works well with high baud rates, needed for ExpressLRS.
 However some users report it's not working as it should with ExpressLRS. For example:
 * ExpressLRS Lua script just shows `Connecting...`
-* ExpressLRS Lua script shows unstable behavior, especially on the higher packet rates, showing values different from 0:['YOUR RATE']
+* ExpressLRS Lua script shows unstable behavior, especially on the higher packet rates, showing values different from 0:['YOUR PACKET RATE']
 
 ## So what could be wrong?
 
