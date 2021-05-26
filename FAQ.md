@@ -47,6 +47,10 @@ To confirm your update rate is working as intended, you can use the ExpressLRS L
     * **Standard Mode** 4x 2-position channels sent every frame (increased to 8x in 1.0), OR
     * **HYBRID_SWITCHES_8 Mode** 8x 3-position channels, where CH5 (AUX1/ARM) is sent every frame, and the other 7 are sent round-robin (7 frames to send all channels) also changed in 1.0, see [Switch Modes](https://github.com/ExpressLRS/ExpressLRS/wiki/Switch-Modes)
 
+* ## Is my binding phrase a secret?
+
+No, just like what channel your VTX is on is not a secret. The binding phrase is not security, it is anti-collision. If everyone kept their VTX channel a secret, the chances of you blasting someone out of the sky accidentally is pretty high. To provide the best chance of not interfering with other pilots and them not interfering with you, be sure you're not using the same dumb bind phrase as someone else. Express your style with a hilarious or saucy bind phrase.
+
 * ## What does RQLY, TQLY, RSSI x2, SNR x2 mean?
 
 | Datapoint| Description   |   Range | Info |
