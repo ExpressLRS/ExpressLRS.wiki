@@ -38,10 +38,10 @@ If you have ESP-based hardware, you can also use [WiFi updating](https://github.
 In case you need to update your for example Happy Model EP1 and EP2 RX by UART (USB-RS232) with a FTDI programmer.
 
 ![FTDI](http://www.jupacreations.com/elrs/rs232.JPG)
-![Connections Happy Model EP1-EP2](http://www.jupacreations.com/elrs/ep1.jpg)
-
 
 Make sure you follow the next steps.
+
+![Connections Happy Model EP1-EP2](http://www.jupacreations.com/elrs/ep1.jpg)
 
 * 1] Connect the programmer and receiver RX with TX and TX with RX (cross wired connection)
 * 2] Select 3.3 volt on the programmer (5 volt will brick your receiver)
