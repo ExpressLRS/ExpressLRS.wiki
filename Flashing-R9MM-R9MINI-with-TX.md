@@ -6,7 +6,7 @@ If you have an `OpenTX` Transmitter with a `SmartPort`, you can now flash your r
 ## Flashing Bootloader
 
 1. **Copy** [`r9mm_elrs_bl.frk`](https://github.com/AlessandroAU/ExpressLRS/blob/master/src/bootloader/r9mm_elrs_bl.frk?raw=true) to your memory card.
-(**NOTE**: If you have the issue where red+green leds are illuminated constantly you might have a bad buttton on the RX, use this file instead which has the button disabled: [`r9mm_no_btn_elrs_bl.frk`](https://github.com/ExpressLRS/ExpressLRS/blob/master/src/bootloader/r9mm_no_btn_elrs_bl.frk))
+(**NOTE**: If you have the issue where red+green leds are illuminated constantly you might have a bad buttton on the RX, use this file instead which has the button disabled: [`r9mm_no_btn_elrs_bl.frk`](https://github.com/ExpressLRS/ExpressLRS/blob/master/src/bootloader/r9mm_no_btn_elrs_bl.frk?raw=true))
 2. **Wire** the receiver to the `SmartPort` as shown in the image below (⚫  - `GND`, 🔴  - `5V`, 🟡  - `S.Port`) 
 <img src="https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/r9mm-to-tx.jpeg" width="40%">
 
