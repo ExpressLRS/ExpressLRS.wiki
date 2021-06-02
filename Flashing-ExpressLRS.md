@@ -29,7 +29,7 @@
 ## 2.4 GHz Hardware
 
 ### Happy Model PP & EP RXes
-- Are factory delivered with ELRS bootlader installed. Can be updated by Wi-Fi, **[Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)** and UART.
+- Are factory delivered with ELRS bootlader installed. Can be updated by **[WiFi](https://github.com/ExpressLRS/ExpressLRS/wiki/Wi%E2%80%90Fi-Updating)**, **[Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)** and UART.
 
 ### ImmersionRC RXes  
 - The Atto / Zepto can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx)** and updated via **[Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)**  
