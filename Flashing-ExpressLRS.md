@@ -26,19 +26,22 @@
 ### DIY 900M RXes  
 - All DIY RXes can be flashed using the **[FTDI Method](https://github.com/ExpressLRS/ExpressLRS/wiki/Building-an-Esp-Rx#flashing-custom-rx)** and updated via **[WiFi](https://github.com/ExpressLRS/ExpressLRS/wiki/Wi%E2%80%90Fi-Updating)**
 
-## 2.4 GHz Hardware  
+## 2.4 GHz Hardware
+
+### Happy Model PP & EP RXes
+- Are factory delivered with ELRS bootlader installed. Can be updated by Wi-Fi, Passtrough and UART.
+
 ### ImmersionRC RXes  
 - The Atto / Zepto can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-Rx)** and updated via **[Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)**  
 ### ImmersionRC TXes  
 - The GHOST TX can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-TX)** 
 
 ### SIYI FM30 TX
-- The FM30 can be flashed by STLink method and updated by USB (DFU) by the following link [SIYI FM30 + FRmini flash and update manual](http://www.jupacreations.com/ExpressLRS_with_SIYI_FM30_TX_and_RX-23-4-2021.pdf).
+- The FM30 TX ELRS bootloader can be flashed by STLink method and updated by USB (DFU) by the following link [SIYI FM30 + FRmini flash and update manual](http://www.jupacreations.com/ExpressLRS_with_SIYI_FM30_TX_and_RX-23-4-2021.pdf).
 
 
 ### SIYI FRmini RX
-- The FM30 can be flashed by STLink method and updated by Passthrough by the following link [SIYI FM30 + FRmini flash and update manual](http://www.jupacreations.com/ExpressLRS_with_SIYI_FM30_TX_and_RX-23-4-2021.pdf)
-
+- The FRmini RX ELRS bootloader can be flashed by STLink method and updated by Passthrough by the following link [SIYI FM30 + FRmini flash and update manual](http://www.jupacreations.com/ExpressLRS_with_SIYI_FM30_TX_and_RX-23-4-2021.pdf)
 
 
 ### DIY 2.4G RXes  
