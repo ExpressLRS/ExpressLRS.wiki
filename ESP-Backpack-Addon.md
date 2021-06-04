@@ -72,7 +72,7 @@ The ESP module is wired:
 * 3.3v -> ESP 3.3v
 * GND -> ESP GND
 
-At the time of writing updating the ELRS915TX over wifi is not supported.
+Updating the ELRS915TX over wifi is supported from 1.0.0 RC8 onwards.
 
 ![ELRS915TX pinout](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/es915%20pinout.jpeg)
 ![completed mod by qubic](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/quibic%20mod.jpeg)
