@@ -13,7 +13,7 @@ You need to have a **unique** binding phrase in the [`user_defines.txt`](https:/
 
 ## Traditional Binding
 
-For traditional binding, the binding phrase must be commented out in user_defines on both the RX and TX.
+For traditional binding, the binding phrase must be commented out in user_defines on the RX.
 
 1. Power off your transmitter
 2. Plug in and unplug your receiver three times
