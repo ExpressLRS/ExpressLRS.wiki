@@ -11,7 +11,7 @@
    Note 2: If a window pops up automatically when you connect to the Wi-Fi , close it and use a regular browser window instead.  
 4. Open a browser tab and navigate to `http://10.0.0.1`  
 5. Click "Choose File"  
-6. Select `firmware.bin` from your latest build(eg: ...ExpressLRS\src\.pio\build\[target]\firmware.bin)  
+6. Select `firmware.bin` from your latest build(eg: ...ExpressLRS\src\.pio\build\\[target]\firmware.bin)  
 7. Click "Update"  
 8. Wait for the page to refresh and your URL bar to say 10.0.0.1/update (it'll look like the page is frozen for a bit)  
 
