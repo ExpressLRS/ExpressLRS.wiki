@@ -5,7 +5,7 @@ Binding can be done with either a hard coded unique binding phrase or in a more 
 
 ## Unique Phrase
 
-You need to have a **unique** binding phrase in the [`user_defines.txt`](https://github.com/ExpressLRS/ExpressLRS/wiki/User-Defines#binding-phrase) file.  After flashing your TX and RX will automatically be bound. [Is my binding phrase a secret?](https://github.com/ExpressLRS/ExpressLRS/wiki/FAQ#is-my-binding-phrase-a-secret)
+You need to have a **unique** binding phrase in the [`user_defines.txt`](https://github.com/ExpressLRS/ExpressLRS/wiki/User-Defines#binding-phrase) file or entered in the "Custom Binding Phrase" box in the Configurator.  After flashing your TX and RX will automatically be bound. [Is my binding phrase a secret?](https://github.com/ExpressLRS/ExpressLRS/wiki/FAQ#is-my-binding-phrase-a-secret)
 
 ```
 -DMY_BINDING_PHRASE="default ExpressLRS binding phrase"
