@@ -13,6 +13,7 @@
 5. Click "Choose File"  
 6. Select `firmware.bin` from your latest build(eg: ...ExpressLRS\src\.pio\build\\[target]\firmware.bin)  
 7. Click "Update"  
-8. Wait for the page to refresh and your URL bar to say 10.0.0.1/update (it'll look like the page is frozen for a bit)  
+8. Wait for the page to refresh and your URL bar to say 10.0.0.1/update (it'll look like the page is frozen for a bit)
+9. **WAIT AT LEAST 10 SECONDS** after the page refreshes indicating the upload is complete. It takes time for the firmware to flash *after* the upload, so do not pull the power until you see activity on the LED of the device or you will soft brick your device due to pulling power mid-flash.
 
 Done! You now have the latest version of ELRS on your hardware. Go Fly! 🚁
