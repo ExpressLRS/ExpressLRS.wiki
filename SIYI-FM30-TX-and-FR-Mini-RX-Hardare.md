@@ -65,7 +65,7 @@ Power wires go to VIN and GND pinheader pins as expected. Unfortunately, we can 
 * Currently the best long-range Team2.4 RX, as the RX has the same RF blocks as the TX
 * 100mW full power telemetry (upgrading to 150mW in 1.1)
 * +12.5dB LNA (amplifier) on the receive side
-* Antenna diversity supported in ExpressLRS 1.0
+* Antenna diversity supported in ExpressLRS 1.0. Enable USE_DIVERSITY to use both, else just the left antenna will be used (looking at the side with the IPEX connectors with the antennas furthest away from you).
 * Debug logging sent out OUT pin at 420000 baud
 * Voltage range 3.3V to 5.5V. The LDO is _extremely_ low drop out, with just a handful of millivolts of drop so powering with 3.3V via the VIN pin is fine, no real need to bypass the regulator for low voltage operation. There may be an insignificant increase in output power if powered from 3.35V?
 * RSSI, UAV, and TX3/RX3 pads not used
