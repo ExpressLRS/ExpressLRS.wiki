@@ -1,4 +1,4 @@
-![Setup-Banner](https://github.com/ExpressLRS/ExpressLRS/raw/master/img/quick-start.png)
+![Setup-Banner](https://github.com/ExpressLRS/ExpressLRS-Hardware/raw/master/img/quick-start.png)
 
 ### Intro
 
