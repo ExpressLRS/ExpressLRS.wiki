@@ -3,6 +3,7 @@
 # Welcome to the `ExpressLRS` wiki!
 
 👷 :x: the wiki is currently being revamped for the release of new hardware and our very own configurator.
+Also, it will be replaced with the website within the next few weeks.
 
 ### :hatching_chick: [Get started quickly!](https://github.com/ExpressLRS/ExpressLRS/wiki/Configurator-Setup)
 
