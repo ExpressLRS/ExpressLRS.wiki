@@ -39,6 +39,9 @@ All prices are in United State Dollars unless otherwise noted.
 
 \**Passthrough can be achieved if your Flight Controller is equipped with Betaflight or Inav firmware.
 
+### F/C  
+- [HappyModel AIO 2.4](https://github.com/ExpressLRS/ExpressLRS/wiki/ElrsF2-2G4-HappyModel-aio)
+
 ## 900Mhz
 ### TX
 | Name | Price | Rev.? | Required Mods | Power limit | USB | STLink | FTDI | OTX | Target |
