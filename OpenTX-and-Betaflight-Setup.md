@@ -1,10 +1,7 @@
 ![Setup-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-hardware/master/img/quick-start.png)
 # OpenTX & Betaflight Setup
 ## OpenTX
-- [OpenTX-2.3.12 nightlies](https://www.open-tx.org/2019/05/17/2.3-nightlies) (Use OpenTX nightlies as of Apr 30, 2021)
-Recently the OpenTX nightlies contained a crsfshot bug, however this seems to be fixed.
-For the most stable solution you can still use these [ExpressLRS builds](https://github.com/ExpressLRS/ExpressLRS/tree/250-500-race-modes/OpenTX).
-(Bugs do happen on nightly builds, that's why they are not stable yet, so yes inconvenient but perfectly normal.) 
+- [OpenTX-2.3.12](https://www.open-tx.org/2021/06/14/opentx-2.3.12) now have CRSFShot/Mixer Sync/Sync Pulses. Alternatively you can still use the  [ExpressLRS builds](https://github.com/ExpressLRS/ExpressLRS/tree/250-500-race-modes/OpenTX).
 - [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
 - [Serial Baud-Rate](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#serial-baud-rate)
 - [ADC Filter](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#adc-filter)
