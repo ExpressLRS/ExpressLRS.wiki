@@ -7,7 +7,7 @@
 This works for both the `R9M` and `R9 Lite` TX modules
 
 ## OpenTX
-[OpenTX 2.3.12](https://www.open-tx.org/2021/06/14/opentx-2.3.12) or newer is required to flash the .elrs file. See here why: [FAQ: Why do I need to update OpenTX](https://github.com/ExpressLRS/ExpressLRS/wiki/FAQ#why-do-i-need-to-update-opentx)
+[OpenTX 2.3.12](https://www.open-tx.org/2021/06/14/opentx-2.3.12) or newer is required to flash the .elrs file. This version also contains support for crsfshot which is also needed. [FAQ: Why do I need to update OpenTX](https://github.com/ExpressLRS/ExpressLRS/wiki/FAQ#why-do-i-need-to-update-opentx)
 
 ## Files
 You need 2 files on your Radio's SD card to flash, both should be in the `/FIRMWARE/` directory ⬆️ 
