@@ -1,7 +1,7 @@
 ![Setup-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-hardware/master/img/quick-start.png)
 # OpenTX & Betaflight Setup
 ## OpenTX
-- [OpenTX-2.3.12](https://www.open-tx.org/2021/06/14/opentx-2.3.12) now have CRSFShot/Mixer Sync/Sync Pulses. Alternatively you can still use the  [ExpressLRS builds](https://github.com/ExpressLRS/ExpressLRS/tree/250-500-race-modes/OpenTX).
+- [OpenTX-2.3.12](https://www.open-tx.org/2021/06/14/opentx-2.3.12) or newer now have CRSFShot/Mixer Sync/Sync Pulses. Alternatively you can still use the  [ExpressLRS builds](https://github.com/ExpressLRS/ExpressLRS/tree/250-500-race-modes/OpenTX).
 - [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
 - [Serial Baud-Rate](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#serial-baud-rate)
 - [ADC Filter](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#adc-filter)
