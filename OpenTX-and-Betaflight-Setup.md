@@ -38,7 +38,7 @@ We recommend turning the ADC filter OFF in [OpenTX](https://www.youtube.com/watc
 
 ### Lua Script
 
-For faster access to the Lua script, save the `ELRS.lua` File from this link: [ExLRS Lua Script](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS/1.0.x-maintenance/src/lua/ELRS.lua) onto the radio's SD Card in the `Scripts/Tools` folder and Long Press the "SYS" button (for T16 or similar Radios) or the "Menu" button (for Taranis X9D or similar Radios) to access the Tools Menu where you can find ELRS script ready to run with only one click.
+For faster access to the Lua script, save the `ELRS.lua` File from this link: [ExLRS Lua Script](https://github.com/ExpressLRS/ExpressLRS/blob/master/src/lua/ELRS.lua?raw=true) onto the radio's SD Card in the `Scripts/Tools` folder and Long Press the "SYS" button (for T16 or similar Radios) or the "Menu" button (for Taranis X9D or similar Radios) to access the Tools Menu where you can find ELRS script ready to run with only one click.
 
 NB If you're prompted with `Syntax Error`, make sure you downloaded the raw file, and not html. The file is also available in your local clone, it's located at `src/lua/ELRS.lua`.
 
