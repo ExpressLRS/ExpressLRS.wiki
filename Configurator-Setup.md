@@ -14,7 +14,7 @@ Go to the [supported hardware](https://github.com/ExpressLRS/ExpressLRS/wiki/Sup
 <img src="https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-Configurator/master/docs/readme/screenshots/main_screen.jpg" width="70%" />
 
 ### LUA SCRIPT
-To aquire the LUA script is to start the Configurator and select any TX protocol. A link becomes available to be clicked and opens a Windows Explorer screen with the option to "Save as" on a preferred location.
+To aquire the LUA script is to start the Configurator and select any TX target. A link becomes available to be clicked and opens a Windows Explorer screen with the option to "Save as" on a preferred location.
 
 ### ✅ Done, Configurator installed! 
 
