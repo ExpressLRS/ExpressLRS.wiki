@@ -55,6 +55,11 @@ If it doesn't and is stuck at 250 that means crsfshot isn't working.
 
 ![](https://github.com/ExpressLRS/ExpressLRS-Hardware/blob/master/img/wiki-from-discord/lua3)
 
+If the display shows "Connecting" and shows in the top bar "??? 0:0" then there is no connection between the ELRS module and the TX.
+Problem can be:
+1] check the wires/connection pins between the ELRS module and the TX
+2] a low power/voltage supplied to the ELRS module
+3] the "Boot" switch is still activated when a UART upgrade has been performed previously
 
 ## Betaflight
 
