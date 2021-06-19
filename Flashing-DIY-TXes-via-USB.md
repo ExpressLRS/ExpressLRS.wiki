@@ -9,7 +9,7 @@
 6. After completion, put your TX in its module case and go fly
 
 ## Updating
-Updating can be handled via **[WiFi](https://github.com/ExpressLRS/ExpressLRS/wiki/WIFI-Updating)**
+Updating can be handled via **[WiFi](https://github.com/ExpressLRS/ExpressLRS/wiki/Wi%E2%80%90Fi-Updating)**
 
 ## ✅ Done! DIY TX Flashed
 :fist_right: [Now it's time to flash your RX](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS#24-ghz-hardware)
