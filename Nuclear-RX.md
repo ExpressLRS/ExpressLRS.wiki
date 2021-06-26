@@ -18,4 +18,6 @@ Fast Double Blink - Binding Mode
 Super Fast Blink - Wi-Fi Updating Mode  
 Solid On - Connected  
 
-If you're unable to compile code, you can use the prebuilt binaries from [here](https://github.com/SpencerGraffunder/ExpressLRS/tree/built-binaries/bin) for wifi updates.
+If for some reason the RX needs to be in boot mode, bridge the jumpers circled here while powering it up.
+
+<img src="https://cdn.discordapp.com/attachments/738450139693449258/858365975489019974/Capture.PNG" width="40%">
