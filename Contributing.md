@@ -44,7 +44,7 @@ Post your PR in the #development channel on Discord, and ask devs to review the 
 
 ## License
 
-Currently, Express LRS is not licensed, because if lawyers get involved it's not worth the effort
+ExpressLRS falls under the [GPLv3 license](https://github.com/ExpressLRS/ExpressLRS/blob/master/LICENSE)
 
 ## What to do?
 
