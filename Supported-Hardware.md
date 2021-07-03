@@ -73,4 +73,4 @@ All prices are in United State Dollars unless otherwise noted.
 \** Passthrough can be achieved if your Flight Controller is equipped with Betaflight or Inav firmware.
 
 ## Module Bay
-A fantastic 3D printed JR Module Bay case was created by [Solidware](https://thangs.com/Solidware/JR-Module-Bay-ExpressLRS-No-Screws-No-Supports-16442). Use this instead of the one that comes with the HappyModel TXes.
+A fantastic 3D printed JR Module Bay case was created by [Solidware](https://thangs.com/Solidware/JR-Module-Bay-ExpressLRS-No-Screws-No-Supports-16442). Use this instead of the one that comes with the HappyModel 900MHz TX.
