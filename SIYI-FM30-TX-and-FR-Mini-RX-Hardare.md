@@ -75,3 +75,20 @@ Power wires go to VIN and GND pinheader pins as expected. Unfortunately, we can 
 * SIYI FM30 TX pinouts reverse-engineered pinouts and information [Support for SIYI FM30 TX](https://github.com/ExpressLRS/ExpressLRS/issues/381) #381
 * SIYI FR Mini RX reverse-engineered pinouts and information [SiYI Rx compatability](https://github.com/ExpressLRS/ExpressLRS/issues/308) #308
 * SIYI FM Mini RX as TX is a planned feature for ExpressLRS 1.1 and will be a good fit for Lite radios
+
+# Linux Flashing
+
+Before both the TX and RX can be flashed using the `st-flash` utility used by PlatformIO on Linux, the STM32 chip must have its "Readout Protection" (RDP) disabled, which was set by SIYI at the factory to make our lives more difficult. If you do not disable readout protection you'll get this cryptic error when flashing:
+```
+2021-07-06T21:08:42 ERROR flash_loader.c: flash loader run error
+2021-07-06T21:08:42 ERROR common.c: stlink_flash_loader_run(0x8000000) failed! == -1
+stlink_fwrite_flash() == -1
+```
+The only way I know of to disable the RDP is to use the STM32CubeProgrammer for Linux, or use a Windows VM / machine to use the ST-LINK.exe GUI / CLI to clear the RDP.
+![STM32CubeProgrammerSteps](https://cdn.discordapp.com/attachments/798006228450017290/862145434311196682/unknown.png)
+* Click the "Connect" button to connect to the ST-LINK device. You'll probably get a popup error **Error: Data read failed**. That's normal. If it says it can't connect or no device is present, you'll have to figure that out first.
+* Click the "OB" button on the left.
+* Expand the "Read Out Protection" section.
+* Select RDP = "AA"
+* Click the "Apply" button at the bottom.
+* You should get a message indicating the "Option bytes successfully programmed". If so you're good to go. Click "Disconnect" at the top and flash from PlatformIO now. You can also flash directly from this GUI if you have the binaries and know their target addresses.
