@@ -1,1 +1,0 @@
-You could also use an Ardunio UNO as USB TTL Converter as shown here https://youtu.be/qqSLwK1DP8Q
