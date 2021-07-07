@@ -40,11 +40,11 @@
 - The GHOST TX can be flashed using the **[StLink Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-Ghost-TX)** 
 
 ### SIYI FM30 TX
-- The FM30 TX ELRS bootloader can be flashed by STLink method and updated by USB (DFU) by the following link [SIYI FM30 + FRmini flash and update manual](http://www.jupacreations.com/ExpressLRS_with_SIYI_FM30_TX_and_RX-23-4-2021.pdf).
+- The FM30 TX ELRS bootloader can be flashed by [STLink method and updated by USB (DFU)](https://github.com/ExpressLRS/ExpressLRS/wiki/SIYI-FM30-TX-and-FR-Mini-RX-Hardare)
 
 
 ### SIYI FRmini RX
-- The FRmini RX ELRS bootloader can be flashed by STLink method and updated by Passthrough by the following link [SIYI FM30 + FRmini flash and update manual](http://www.jupacreations.com/ExpressLRS_with_SIYI_FM30_TX_and_RX-23-4-2021.pdf)
+- The FRmini RX ELRS bootloader can be flashed by [STLink method and updated by Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/SIYI-FM30-TX-and-FR-Mini-RX-Hardare)
 
 
 ### DIY 2.4G RXes  
