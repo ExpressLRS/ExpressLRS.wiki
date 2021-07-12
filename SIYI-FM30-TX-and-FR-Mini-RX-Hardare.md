@@ -63,12 +63,25 @@ Power wires go to VIN and GND pinheader pins as expected. Unfortunately, we can 
 ## RX functionality
 
 * Currently the best long-range Team2.4 RX, as the RX has the same RF blocks as the TX
-* 100mW full power telemetry (upgrading to 150mW in 1.1)
+* 100mW full power telemetry (possible upgrade to 150mW in 1.1)
 * +12.5dB LNA (amplifier) on the receive side
 * Antenna diversity supported in ExpressLRS 1.0. Enable USE_DIVERSITY to use both, else just the left antenna will be used (looking at the side with the IPEX connectors with the antennas furthest away from you).
 * Debug logging sent out OUT pin at 420000 baud
 * Voltage range 3.3V to 5.5V. The LDO is _extremely_ low drop out, with just a handful of millivolts of drop so powering with 3.3V via the VIN pin is fine, no real need to bypass the regulator for low voltage operation. There may be an insignificant increase in output power if powered from 3.35V?
 * RSSI, UAV, and TX3/RX3 pads not used
+
+# FR Mini RX as TX
+
+The RX has the same RF components as the TX does, making it a possible candidate for a small TX module. STLINK initial firmware programming, OpenTX .elrs file for updates. Until this is merged into ExpressLRS mainline, you must flash the TX with [fm30-rx-as-tx branch](https://github.com/CapnBry/ExpressLRS/tree/fm30-rx-as-tx). Wiring to the JR Module Bay requires only 3 pins (JR pins are starting from the top down)
+JR Module Pin | FR Mini Pin | Description
+|--|--|--|
+| CPPM | None | |
+| Heartbeat | None | |
+| VMain | VIN | Use the VIN pin on the pinheader (middle pin), 3.3-3.4V. Do not connect directly to handset battery voltage-- this will burn out the 3.3V regulator even at 10mW output. The LDO has a very small dropout voltage, so there's not much benefit to bypassing this soldering directly to the VDD pad on the programming header |
+| GND | GND | Use either the GND pin on the pinheader (outermost pin) or the GND pad on the programming header.
+| SPORT | TX2 | Use the TX2 pad on the receiver and remove the 4.7K pullup resistor. Without removing the resistor, the module will work okish as a transmitter, but firmware updates through OpenTX will fail with NoSync
+
+![FR Mini RX as TX Wiring](https://cdn.discordapp.com/attachments/738450139693449258/864205774251229224/frmini-rx-as-tx-wiring.jpg)
 
 # Technical Information
 
