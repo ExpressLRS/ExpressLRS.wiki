@@ -138,11 +138,6 @@ To write your own melody, **[this (Sheet Music 101)](https://github.com/nseidle/
 ```
 This enables communication with the **[ESP Backpack](https://github.com/AlessandroAU/ExpressLRS/wiki/ESP-Backpack-Addon)** for over-the-air updates (`env:FrSky_TX_R9M_via_WiFi`) 🖥️ and debugging via WebSocket 🔍. Uncommented by default, does not need to be changed.
 
-```
--DUSE-500HZ
-```
-This enables 500Hz mode for 2.4 GHz RXes and TXes. The drawback is that you have to give up 25Hz mode to add 500Hz mode. It requires [OpenTX `2.3.12`](https://www.open-tx.org/) or above. In order to install it, you will have to use OpenTX companion application.
-
 ## Obsolete user_defines
 
 See [Obsolete user_defines](Obsolete-user_defines)
