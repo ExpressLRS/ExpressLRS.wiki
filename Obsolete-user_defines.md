@@ -4,6 +4,13 @@ New items should be added to the top of the list so the last entry here is the o
 
 ## Obsolete Defines
 ```
+-DUSE-500HZ
+```
+This enables 500Hz mode for 2.4 GHz RXes and TXes. The drawback is that you have to give up 25Hz mode to add 500Hz mode. It requires [OpenTX `2.3.12`](https://www.open-tx.org/) or above. In order to install it, you will have to use OpenTX companion application.
+
+**REMOVED** 1.0.0-RC9 Team2.4 always has 500Hz as an option now, 25Hz removed entirely.
+
+```
 -DFAST_SYNC
 ```
 Option that adds faster initial syncing, by changing how long the receiver waits for a connection in each mode while not connected. This option is now the default, but disabling it can help syncing at lower packet rates (50Hz and below).
