@@ -118,9 +118,9 @@ This enables integration with Jye's **[FENIX rx5805 pro-diversity module](https:
 ## Other Options
 
 ```
--DAUTO_WIFI_ON_INTERVAL=20
+-DAUTO_WIFI_ON_INTERVAL=30
 ```
-⚠️ Must be defined if you plan to update your RX over wifi without using a button on the RX ⚠️ This will automatically turn the wifi 📶 on for **any module** that has an `ESP8285` on it if no TX connection is established after N seconds from boot (the 20 is the time). This enables pushing firmware updates to the RX by connecting to its wifi network and visiting `http://10.0.0.1`.
+⚠️ Must be defined if you plan to update your RX over wifi without using a button on the RX ⚠️ This will automatically turn the wifi 📶 on for **any module** that has an `ESP8285` on it if no TX connection is established after N seconds from boot (the 30 is the time). This enables pushing firmware updates to the RX by connecting to its wifi network and visiting `http://10.0.0.1`.
 
 ```
 #-DJUST_BEEP_ONCE
