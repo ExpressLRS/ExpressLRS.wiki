@@ -72,7 +72,7 @@ Power wires go to VIN and GND pinheader pins as expected. Unfortunately, we can 
 
 # FR Mini RX as TX
 
-The RX has the same RF components as the TX does, making it a possible candidate for a small TX module. STLINK initial firmware programming, OpenTX .elrs file for updates. Until this is merged into ExpressLRS mainline, you must flash the TX with [fm30-rx-as-tx branch](https://github.com/CapnBry/ExpressLRS/tree/fm30-rx-as-tx). Wiring to the JR Module Bay requires only 3 pins (JR pins are starting from the top down)
+The RX has the same RF components as the TX does, making it a possible candidate for a small 100mW TX module. STLINK initial firmware programming, OpenTX .elrs file for updates. Until this is merged into ExpressLRS mainline, you must flash the TX with [fm30-rx-as-tx branch](https://github.com/CapnBry/ExpressLRS/tree/fm30-rx-as-tx). Wiring to the JR Module Bay requires only 3 pins (JR pins are starting from the top down)
 JR Module Pin | FR Mini Pin | Description
 |--|--|--|
 | CPPM | None | |
