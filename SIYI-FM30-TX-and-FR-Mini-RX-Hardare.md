@@ -39,7 +39,7 @@ Error during download get_status
 
 ## TX functionality
 
-* 100mW output power 500Hz (150mW coming in 1.1)
+* 100mW output power 500Hz
 * Green LED: Power, Red LED: Connected to RX
 * The button does nothing at this time
 * The 16 pos switch does nothing at this time
@@ -63,7 +63,7 @@ Power wires go to VIN and GND pinheader pins as expected. Unfortunately, we can 
 ## RX functionality
 
 * Currently the best long-range Team2.4 RX, as the RX has the same RF blocks as the TX
-* 100mW full power telemetry (possible upgrade to 150mW in 1.1)
+* 100mW full power telemetry
 * +12.5dB LNA (amplifier) on the receive side
 * Antenna diversity supported in ExpressLRS 1.0. Enable USE_DIVERSITY to use both, else just the left antenna will be used (looking at the side with the IPEX connectors with the antennas furthest away from you).
 * Debug logging sent out OUT pin at 420000 baud
