@@ -12,7 +12,8 @@
 - Update your 900Mhz Happymodel RX via **[BF Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)**. The bootloader is already flashed from the factory.  
 ### FrSky TXes  
 - For a stock R9M use the **[TX Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX)**  
-  - If you previously flashed your device with an **`STLink`** you will need to use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m)**  
+  - If you previously flashed your device with an **`STLink`** you can update using the **[TX Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX)**, without flashing the bootloader, just flash the **`.elrs`** file.  
+  - If this does not work, you can use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m)**.  
 - For a stock R9M Lite use the **[TX Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX)**, with the R9M bootloader and R9M_Lite Target in platformio  
   - As with the regular R9M, if you've previously flashed your device with an **`STLink`**, you will need to use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m-lite)**.  
 ### FrSky RXes  
