@@ -1,5 +1,5 @@
 ![Setup-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-hardware/master/img/quick-start.png)
-# OpenTX & Betaflight Setup
+# OpenTX & FlightController Setup
 ## OpenTX
 - [OpenTX-2.3.12](https://www.open-tx.org/2021/06/14/opentx-2.3.12) or newer now have CRSFShot/Mixer Sync/Sync Pulses. Alternatively you can still use the  [ExpressLRS builds](https://github.com/ExpressLRS/ExpressLRS/tree/250-500-race-modes/OpenTX).
 - [Protocol](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#crsf-protocol)
@@ -15,6 +15,11 @@
 - [RSSI and LQ](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#rssi-and-link-quality)
 - [Blackbox](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#blackbox)
 - [Feed Forward](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#feedforward-tweaks)
+
+## Ardupilot
+- [Serial Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#ardupilot-serial-setup)
+- [Flight Modes](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#ardupilot-flightmodes)
+- [RSSI and LQ](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#ardupilot-rssi-and-link-quality)
 
 ### CRSF Protocol
 
@@ -158,6 +163,52 @@ a serial baud rate of 400000.
 The initial VTX tables download does take long - but is cached after that. 
 
 If you get a "retrying" message while saving changes it means that the lua script did not receive a response fast enough. But the change usually still goes through so try reloading the page to check if the change was saved. With the recommended settings this does not happen but with slower settings it could happen.
+
+
+## Ardupilot
+
+### Ardupilot Serial Setup
+
+As with any serial-based receiver, you need to attach the TX/RX pads to a UART on your flight controller, then enable the corresponding UART as a serial receiver in Ardupilot.
+in mission planner, you will need to go to the ```config tab -> parameter tree```
+```
+SERIALx_PROT = 23 (RCIN)
+RSSI_TYPE = 3 (ReceiverProtocol)
+```
+
+once you have set the parameter above, restart the flight controller by plugging both USB cable off and battery off, and put connect them again. ardupilot should automatically run with ELRS, but if it fails, set the other parameter as below:
+```
+SERIALx_PROT = 23 (RCIN)
+SERIALx_BAUD = 115
+RC_PROT = 9 (CRSF)
+RSSI_TYPE = 3 (ReceiverProtocol)
+```
+
+### Ardupilot Flightmodes
+Ardupilot default flightmodes channel is channel 8, but ELRS 8 position channel is on channel 12. you will need to set your handset to use channel 12 as flightmodes and set ardupilot parameter:
+```
+FLTMODE_CH=12
+```
+
+### Ardupilot RSSI and Link Quality
+to show RSSI (in %) set:
+```
+RSSI_TYPE = 3 (ReceiverProtocol)
+```
+but if you prefer to see the LQ instead of RSSI, you need to set:
+```
+RSSI_TYPE = 2 (RC Channel PWM value)
+RSSI_CHANNEL = 15 (channel 15 is LQ)
+```
+and if you prefer to see all Rfmode, LQ, and RSSI at the simultaneously, you will need a custom firmware of ardupilot that has a small snippet to show RFmode, LQ, and RSSI. you can get your ardupilot .hex files for the custom firmware here:
+https://github.com/StonedDawg/ardupilot/tree/4.1devrssi/release
+
+click on the FC firmware you need, and then right click on the ```download``` button and ```save link as```.
+and set:
+```
+RSSI_TYPE = 3 (ReceiverProtocol)
+```
+this custom firmware will show XX.YYY.ZZZ (RFmode.LQ.RSSI in dbm). it will also bypass the ardupilot crossfire serial number check, that causes a notication message to keep popping up (CRSF: RFmode is x, rate is xx).
 
 ### Congrats! You now can go fly with ExpressLRS! Tell us how it feels in the discord.
 
