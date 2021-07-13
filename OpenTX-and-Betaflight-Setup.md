@@ -208,7 +208,7 @@ and set:
 ```
 RSSI_TYPE = 3 (ReceiverProtocol)
 ```
-this custom firmware will show XX.YYY.ZZZ (RFmode.LQ.RSSI in dbm). it will also bypass the ardupilot crossfire serial number check, that causes a notication message to keep popping up (CRSF: RFmode is x, rate is xx).
+this custom firmware will show the ```OSD RSSI ELEMENT``` as XX.YYY.ZZZ (RFmode.LQ.RSSI in dbm). it will also bypass the ardupilot crossfire serial number check, that causes a notication message to keep popping up (CRSF: RFmode is x, rate is xx).
 
 ### Congrats! You now can go fly with ExpressLRS! Tell us how it feels in the discord.
 
