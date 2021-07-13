@@ -200,7 +200,7 @@ but if you prefer to see the LQ instead of RSSI, you need to set:
 RSSI_TYPE = 2 (RC Channel PWM value)
 RSSI_CHANNEL = 15 (channel 15 is LQ)
 ```
-and if you prefer to see all Rfmode, LQ, and RSSI at the simultaneously, you will need a custom firmware of ardupilot that has a small snippet to show RFmode, LQ, and RSSI. you can get your ardupilot .hex files for the custom firmware here:
+and if you prefer to see all Rfmode, LQ, and RSSI dBm simultaneously, you will need a custom firmware of ardupilot that has a small snippet to show RFmode, LQ, and RSSI. you can get your ardupilot .hex files for the custom firmware here:
 https://github.com/StonedDawg/ardupilot/tree/4.1devrssi/release
 
 click on the FC firmware you need, and then right click on the ```download``` button and ```save link as```.
