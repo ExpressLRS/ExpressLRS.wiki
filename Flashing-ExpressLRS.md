@@ -16,7 +16,7 @@
   - If this does not work, you can use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m)**.  
 - For a stock R9M Lite use the **[TX Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX)**, with the R9M bootloader and R9M_Lite Target in platformio  
   - As with the regular R9M, if you've previously flashed your device with an **`STLink`**, you can update using the **[TX Method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9M-TX)**, without flashing the bootloader, just flash the **`.elrs`** file.  
-  - If this does not work, you can use the **[old method](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m)**.  
+  - If this does not work, you can use the **[old method](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-TX-with-STLink#r9m-lite)**.  
 ### FrSky RXes  
 - The R9MM / Mini can be flashed via many methods depending on available hardware and preferences. However, **[Flashing With TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9MM-R9MINI-with-TX)** is the current easiest method. Updating is easiest via **[Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)**  
 - The R9MX can be flashed using similar methods to the R9MM / Mini, and again **[Flashing with a TX](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-R9mx-with-TX)** is the current easiest method. Updating is easiest via **[Passthrough](https://github.com/ExpressLRS/ExpressLRS/wiki/BF-Passthrough)**  
