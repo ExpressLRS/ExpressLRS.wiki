@@ -104,7 +104,7 @@ Enable antenna-switching diversity for RX that support it.
 ```
 -DUART_INVERTED
 ```
-This **only works** with `ESP` based TXes (will not work with modules without built-in inversion/uninversion), but enables compatibility with radios that output inverted CRSF, such as the FrSky QX7, TBS Tango 2, RadioMaster TX16S. You want to keep this enabled in most of the cases. If your radio is T8SG V2 or you use Deviation firmware turn this setting off.
+This **only works** with `ESP32` based TXes (will not work with modules without built-in inversion/uninversion), but enables compatibility with radios that output inverted CRSF, such as the FrSky QX7, TBS Tango 2, RadioMaster TX16S. You want to keep this enabled in most of the cases. If your radio is T8SG V2 or you use Deviation firmware turn this setting off.
 ```
 -DUSE_UART2
 ```
@@ -125,7 +125,7 @@ This enables integration with Jye's **[FENIX rx5805 pro-diversity module](https:
 ```
 #-DJUST_BEEP_ONCE
 #-DMY_STARTUP_MELODY="<music string>|<bpm>|<semitone offset>" -or-
-#-DMY_STARTUP_MELODY="<rtttl strong>"
+#-DMY_STARTUP_MELODY="<rtttl string>"
 ```
 For TXes like the R9M, this sets if the TX only beeps one-time **versus** playing a startup song. Currently, it is set to play the startup song 🎼 , but if you don't prefer it, uncomment this to turn it off. ✖️
  
