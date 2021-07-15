@@ -69,7 +69,7 @@ Development is ongoing but the following hardware is currently compatible
     - [DIY Slim TX](https://github.com/ExpressLRS/ExpressLRS-Hardware/tree/master/PCB/2400MHz/TX_SX1280_Slim) (Full Support, 27dBm, supports Wi-Fi Updates, fits Slim Bay)
     - [DIY Slimmer TX](https://github.com/ExpressLRS/ExpressLRS-Hardware/tree/master/PCB/2400MHz/TX_SX1280_Slimmer) (Full Support, 27dBm, supports Wi-Fi Updates, fits Slim Bay)
     - [GHOST TX](https://www.immersionrc.com/fpv-products/ghost/) (Beta Support, 250 mW output power)
-    - [SIYI FM30 TX] (Full Support, 100 mW output power, Only STLink Flashing, update by USB)
+    - [SIYI FM30 TX](https://github.com/ExpressLRS/ExpressLRS/wiki/SIYI-FM30-TX-and-FR-Mini-RX-Hardare) (Full Support, 100 mW output power, Only STLink Flashing, update by USB)
 - **RX**
     - [GHOST Atto](https://www.immersionrc.com/fpv-products/ghost/) (Full Support, Only STLink Flashing)
     - [GHOST Zepto](https://www.immersionrc.com/fpv-products/ghost/) (Full Support, Only STLink Flashing)
@@ -77,7 +77,7 @@ Development is ongoing but the following hardware is currently compatible
     - [DIY Nano RX](https://github.com/ExpressLRS/ExpressLRS-Hardware/tree/master/PCB/2400MHz/RX_Nano) (Full Support, CRSF Nano Footprint, Wi-Fi Updating)
     - [DIY Nano CCG RX](https://github.com/ExpressLRS/ExpressLRS-Hardware/tree/master/PCB/2400MHz/RX_CCG_Nano) (Full Support, CRSF Nano Pinout, STM32 Based)
     - [DIY Nano Ceramic RX](https://github.com/ExpressLRS/ExpressLRS-Hardware/tree/master/PCB/2400MHz/RX_Nano_Ceramic) (Full Support, CRSF Nano Footprint, Wi-Fi Updating, Built in antenna)
-    - [SIYI FRmini RX] (Full Support, Only STLink Flashing, update by Passtrough)
+    - [SIYI FRmini RX](https://github.com/ExpressLRS/ExpressLRS/wiki/SIYI-FM30-TX-and-FR-Mini-RX-Hardare) (Full Support, Only STLink Flashing, update by Passtrough)
 
 **For a more exhaustive list refer to the [Supported Hardware](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware) Page**
 
