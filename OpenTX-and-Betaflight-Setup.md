@@ -27,6 +27,8 @@ ExpressLRS uses the CRSF serial protocol to communicate between the transmitter 
 
 **NOTE: If using 2.4ghz ELRS, internal module must be turned off.**
 
+If the unused internal module is left on alongside the external module, the LUA script will typically report 0:143 for the packet rate. Disable the internal module and it should behave normally.
+
 ![](https://oscarliang.com/ctt/uploads/2018/03/setup-tbs-crossfire-tx-rx-micro-nano-taranis-betaflight-fc-internal-external-rf-mode.jpg)
 ![](https://oscarliang.com/ctt/uploads/2019/12/JUMPER-T16-EXTERNAL-RF-MODE-PROTOCOL-TBS-CROSSFIRE-CRSF.jpg)
 
