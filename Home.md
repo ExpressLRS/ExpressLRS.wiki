@@ -2,7 +2,7 @@
 
 # Welcome to the `ExpressLRS` wiki!
 
-### :hatching_chick: [Get started quickly!](https://github.com/ExpressLRS/ExpressLRS/wiki/Configurator-Setup)
+### :hatching_chick: [Get started quickly!](https://www.expresslrs.org/quick-start/getting-started/)
 
 # [FAQ](https://expresslrs.org/faq)
 
