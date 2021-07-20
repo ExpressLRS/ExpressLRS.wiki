@@ -2,12 +2,11 @@
 
 # Welcome to the `ExpressLRS` wiki!
 
-👷 :x: the wiki is currently being revamped for the release of new hardware and our very own configurator.
-Also, it will be replaced with the website within the next few weeks.
-
 ### :hatching_chick: [Get started quickly!](https://github.com/ExpressLRS/ExpressLRS/wiki/Configurator-Setup)
 
-# [FAQ](https://github.com/AlessandroAU/ExpressLRS/wiki/FAQ)
+# [FAQ](https://expresslrs.org/faq)
+
+# [Website](https://expresslrs.org)
 
 ## Tech Facts
 
@@ -79,35 +78,7 @@ Development is ongoing but the following hardware is currently compatible
     - [DIY Nano Ceramic RX](https://github.com/ExpressLRS/ExpressLRS-Hardware/tree/master/PCB/2400MHz/RX_Nano_Ceramic) (Full Support, CRSF Nano Footprint, Wi-Fi Updating, Built in antenna)
     - [SIYI FRmini RX](https://github.com/ExpressLRS/ExpressLRS/wiki/SIYI-FM30-TX-and-FR-Mini-RX-Hardare) (Full Support, Only STLink Flashing, update by Passtrough)
 
-**For a more exhaustive list refer to the [Supported Hardware](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Hardware) Page**
-
 🐰 Please [join the discord](https://github.com/AlessandroAU/ExpressLRS/wiki#community) to extend hardware support.
-
-## Software Installation/Quick Start
-
-1. [Configurator Setup](https://github.com/ExpressLRS/ExpressLRS/wiki/Configurator-Setup) :robot:
-2. [Flashing ExpressLRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Flashing-ExpressLRS) 🧑‍✈️ 
-3. [Transmitter and Flight Controller Setup](https://github.com/AlessandroAU/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup) :seat:
-4. [Binding](https://github.com/AlessandroAU/ExpressLRS/wiki/Binding) [🛫](https://github.com/AlessandroAU/ExpressLRS/wiki/_Binding-Phrases)
-
-## Custom Hardware 
-
-### Transmitters
-
-- [TTGO LoRa Version 1 and 2](https://github.com/AlessandroAU/ExpressLRS/wiki/Supported-Off-The-Shelf-Hardware#ttgo-lora-v1) 📶 
-- [DIY TX](Building-an-Esp-based-Tx) :artificial_satellite: 
-
-### Recievers
-
-- [DIY RX](Building-an-Esp-Rx) :satellite:
-
-### Advanced
-
-- [Adding an ESP Backpack](https://github.com/AlessandroAU/ExpressLRS/wiki/ESP-Backpack-Addon) :tent:
-
-## Videos
-
-We have some [📼 to share](https://github.com/AlessandroAU/ExpressLRS/wiki/ExpressLRS-Videos) showing various milestones achievements and range testing - [please have a look](https://github.com/AlessandroAU/ExpressLRS/wiki/ExpressLRS-Videos)! :eye:
 
 ## Contributing
 
