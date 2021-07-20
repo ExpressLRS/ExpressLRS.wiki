@@ -1,28 +1,9 @@
 # [Home](https://github.com/AlessandroAU/ExpressLRS/wiki)
 
-# [[FAQ]]
+# [FAQ](https://www.expresslrs.org/faq)
 
-# Quick Start
-- [Configurator Setup](Configurator-Setup)
-- [Flashing ExpressLRS](Flashing-ExpressLRS)
-- [OpenTX and Betaflight Setup](OpenTX-and-Betaflight-Setup)
-- [Binding](Binding)
-# Software
-- [User Defines](User-Defines)
-- [AUX Switch Config](https://github.com/ExpressLRS/ExpressLRS/wiki/Switch-Modes)
-- [Updating ELRS](https://github.com/AlessandroAU/ExpressLRS/wiki/Updating-ExpressLRS-(from-GitHub))
-- [Wi-Fi Updating](https://github.com/ExpressLRS/ExpressLRS/wiki/Wi%E2%80%90Fi-Updating)
-- [Lua script](https://github.com/ExpressLRS/ExpressLRS/wiki/OpenTX-and-Betaflight-Setup#lua-script)
-- [Disabling Readout Linux](https://github.com/ExpressLRS/ExpressLRS/wiki/Using-openocd-to-disable-Readout-Protection-on-an-R9M-or-an-R9MM)
-- [Platformio St-link fix](https://github.com/ExpressLRS/ExpressLRS/wiki/Platformio-St-link-fix)
-- [Glossary](Glossary)
-# Hardware
-- [Supported HW](Supported-Hardware)
-- [R9M Inverter Mod](https://github.com/AlessandroAU/ExpressLRS/wiki/Inverter-Mod-for-R9M-2018)
-- [R9M Fan Mod Cover](https://github.com/AlessandroAU/ExpressLRS/wiki/R9M-Fan-Mod-Cover)
-- [R9M/ELRS915TX Backpack Addon](ESP-Backpack-Addon)
-- [DIY TX](Building-an-Esp-based-Tx)
-- [DIY RX](Building-an-Esp-Rx)
+# [Website](https://www.expresslrs.org/)
+
 # Community
 - [Range Competition](Range-Competition)
 - [Videos](ExpressLRS-Videos)
@@ -32,7 +13,7 @@
 # Testing
 - [Unit Testing](Unit-Testing)
 - [CRC Testing](CRC-Testing)
-- [SMD Antenna](SMD-Antenna)
+
 # Misc Info
 [![Donate](https://img.shields.io/badge/Donate-PayPal-253B80.svg)](https://www.paypal.com/donate?hosted_button_id=FLHGG9DAFYQZU)
 ![Build Status](https://github.com/AlessandroAU/ExpressLRS/workflows/Build%20ExpressLRS/badge.svg)
