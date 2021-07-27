@@ -205,12 +205,12 @@ RSSI_CHANNEL = 15 (channel 15 is LQ)
 and if you prefer to see all Rfmode, LQ, and RSSI dBm simultaneously, you will need a custom firmware of ardupilot that has a small snippet to show RFmode, LQ, and RSSI. you can get your ardupilot .hex files for the custom firmware here:
 https://github.com/StonedDawg/ardupilot/tree/4.1devrssi/release
 
-click on the FC firmware you need, and then right click on the ```download``` button and ```save link as```.
-and set:
+click on the FC firmware you need, and then right click on the download button and save link as. and set:
 ```
 RSSI_TYPE = 3 (ReceiverProtocol)
 ```
-this custom firmware will show the ```OSD RSSI ELEMENT``` as XX.YYY.ZZZ (RFmode.LQ.RSSI in dbm). it will also bypass the ardupilot crossfire serial number check, that causes a notication message to keep popping up (CRSF: RFmode is x, rate is xx).
+this custom firmware will show the OSD LQ ELEMENT as XX.YYY (RFmode.LQ) and the OSD RSSI ELEMENT as dBm. it will also bypass the ardupilot crossfire serial number check, that causes a notication message to keep popping up (CRSF: RFmode is x, rate is xx).
+
 
 ### Congrats! You now can go fly with ExpressLRS! Tell us how it feels in the discord.
 
