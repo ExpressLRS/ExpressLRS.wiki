@@ -1,4 +1,4 @@
-This feature is in development in `master` branch starting with #724 for ExpressLRS 1.1.0.
+This feature is in development in `master` branch starting with #724 for ExpressLRS 1.1.0. To use this feature, select "Git Branch" in the Configurator and select the "master" branch, and enable the USE_DYNAMIC_POWER device option.
 
 ## Description
 
