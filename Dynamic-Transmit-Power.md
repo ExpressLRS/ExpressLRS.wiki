@@ -6,6 +6,12 @@ This feature is in development in `master` branch starting with #724 for Express
 
 ⚠️ Dynamic Power relies on telemetry. If no telemetry is received by the TX, then the power level will never change ⚠️ Keep this in mind that a sudden loss of telemetry or exceeding the RX's telemetry transmit range could limit output power to below the configured maximum.
 
+### Feature DEMO
+* Lowering/Raising power on a long-range flight: https://www.youtube.com/watch?v=Ah6h-QqM6Xs
+* LQ-based power boost: https://www.youtube.com/watch?v=SMOfxdzQIJY
+
+* Note: This video was taken with a test version. The power lowering/raising thresholds are different from the current implementation.
+
 ## Details
 
 ### Lowering Power
@@ -37,3 +43,13 @@ Because dynamic power relies on information coming back from the RX to know how 
 | 50Hz | 1:32 | 1:16 |
 
 On startup, the output power will be set to the max configured value until telemetry is received to be able to lower it. If telemetry is lost, the output power will stay at the current value until telemetry is received again. This is intended to prevent everyone's TX from blasting to max power when swapping batteries. To return to max configured power, restart the transmitter.
+
+## Experimental: A Switch Mod
+Someone may want to enable/disable this dynamic TX power feature on demand. For example, when a model is suddenly lost without single telemetry received for the power raise, or when a user prepares to enter a risky spot, the (configured) max power is needed immediately.
+
+[This fork](https://github.com/SunjunKim/ExpressLRS/tree/feature/dynamic-tx-power-with-switch) implements the following additional feature, on top of the `master` branch of the original repo. 
+
+When assigned a switch to CH16 on your radio, that switch will instantly enable/disable the dynamic TX power feature. When CH16 is set "HIGH", it disables the dynamic power and TX power is fixed to the max configured power. When CH16 is set "LOW", it restarts lowering/raising the TX power following the algorithms explained above.
+
+* Switch feature demo: https://www.youtube.com/watch?v=wdPWw2xu8Ig
+
