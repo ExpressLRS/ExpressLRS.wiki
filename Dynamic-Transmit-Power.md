@@ -10,7 +10,7 @@ This feature is in development in `master` branch starting with #724 for Express
 * Lowering/Raising power on a long-range flight: https://www.youtube.com/watch?v=Ah6h-QqM6Xs
 * LQ-based power boost: https://www.youtube.com/watch?v=SMOfxdzQIJY
 
-* Note: This video was taken with a test version. The power lowering/raising thresholds are different from the current implementation.
+Note: These videos were taken with a test version. The power lowering/raising thresholds are different from the current implementation.
 
 ## Details
 
