@@ -31,6 +31,7 @@ In addition to the slow power ramp up, there are two LQ-based conditions that wi
 
 ## Notes
 
+### Recommended Telemetry Ratio
 Because dynamic power relies on information coming back from the RX to know how to adjust the power, dynamic power is only available if the "Telemetry Ratio" is not set to Off. Any ratio will allow it to operate, but the algorithm is optimized around having at least 2x Link Statistics telemetry packets per second. Link telemetry is always available regardless of if the `ENABLE_TELEMETRY` option is used. Minimum recommended Telemetry Ratio per packet rate:
 
 | Packet Air Rate | ENABLE_TELEMETRY = Off | ENABLE_TELEMETRY = On |
@@ -44,7 +45,7 @@ Because dynamic power relies on information coming back from the RX to know how 
 
 On startup, the output power will be set to the max configured value until telemetry is received to be able to lower it. If telemetry is lost, the output power will stay at the current value until telemetry is received again. This is intended to prevent everyone's TX from blasting to max power when swapping batteries. To return to max configured power, restart the transmitter.
 
-## OpenTX Power Readout
+### OpenTX Power Readout
 The TX power telemetry is not transferred from/to RX, so there's no way to display it on OSD. Instead, readout TPWR from your radio is probably a practical workaround to check the working status of the dynamic power, as shown in the demo video.
 
 1. Firstly, set a logical switch to `|Δ|>x` / `TPWR` / `1mW` as shown in L04 in the picture. 
@@ -55,7 +56,7 @@ The TX power telemetry is not transferred from/to RX, so there's no way to displ
 
 Note: the current OpenTX has no value for 50mW power in the CRSF telemetry protocol. When TPWR displays 0mW, it is actually 50mW TX power. This will be fixed in a future OpenTX update.
 
-## Experimental: A Switch Mod
+### Experimental: A Switch Mod
 Someone may want to enable/disable this dynamic TX power feature on demand. For example, when a model is suddenly lost without single telemetry received for the power raise, or when a user prepares to enter a risky spot, the (configured) max power is needed immediately.
 
 [This fork](https://github.com/SunjunKim/ExpressLRS/tree/feature/dynamic-tx-power-with-switch) implements the following additional feature, on top of the `master` branch of the original repo. 
