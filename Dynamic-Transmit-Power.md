@@ -31,7 +31,7 @@ In addition to the slow power ramp up, there are two LQ-based conditions that wi
 
 ## Notes
 
-### Recommended Telemetry Ratio
+### Minimum Recommended Telemetry Ratio
 Because dynamic power relies on information coming back from the RX to know how to adjust the power, dynamic power is only available if the "Telemetry Ratio" is not set to Off. Any ratio will allow it to operate, but the algorithm is optimized around having at least 2x Link Statistics telemetry packets per second. Link telemetry is always available regardless of if the `ENABLE_TELEMETRY` option is used. Minimum recommended Telemetry Ratio per packet rate:
 
 | Packet Air Rate | ENABLE_TELEMETRY = Off | ENABLE_TELEMETRY = On |
