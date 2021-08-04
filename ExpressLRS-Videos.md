@@ -12,6 +12,7 @@
 * Setting VTX channels from VRX via ExpressLRS: https://www.youtube.com/watch?v=9FwjIUFY_4k
 * Binding demo [Note - binding is not yet supported via this method]: https://www.youtube.com/watch?v=gM4ij81_JEQ
 * Logging TX serial debug to a websocket: https://www.youtube.com/watch?v=jFou_fsjWbs
+* [Dynamic Transmit Power](https://github.com/ExpressLRS/ExpressLRS/wiki/Dynamic-Transmit-Power): https://www.youtube.com/watch?v=Ah6h-QqM6Xs 
 
 ## Range tests
 
