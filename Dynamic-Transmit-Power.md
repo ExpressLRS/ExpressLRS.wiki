@@ -59,7 +59,7 @@ Note: the current OpenTX has no value for 50mW power in the CRSF telemetry proto
 ### Experimental: A Switch Mod
 Someone may want to enable/disable this dynamic TX power feature on demand. For example, when a model is suddenly lost without single telemetry received for the power raise, or when a user prepares to enter a risky spot, the (configured) max power is needed immediately.
 
-[Pull request #762](https://github.com/ExpressLRS/ExpressLRS/pull/762) implements the following additional feature, on top of the `master` branch of the original repo. 
+[Pull request #762](https://github.com/ExpressLRS/ExpressLRS/pull/762) implements this additional feature.
 
 You'll need to additionally set `DYNAMIC_POWER_BOOST` in your user_defines.txt to use this experimental feature. For example:
 ```
