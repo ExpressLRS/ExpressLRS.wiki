@@ -59,9 +59,13 @@ Note: the current OpenTX has no value for 50mW power in the CRSF telemetry proto
 ### Experimental: A Switch Mod
 Someone may want to enable/disable this dynamic TX power feature on demand. For example, when a model is suddenly lost without single telemetry received for the power raise, or when a user prepares to enter a risky spot, the (configured) max power is needed immediately.
 
-[This fork](https://github.com/SunjunKim/ExpressLRS/tree/feature/dynamic-tx-power-with-switch) implements the following additional feature, on top of the `master` branch of the original repo. 
+[This pull request](https://github.com/ExpressLRS/ExpressLRS/pull/762) implements the following additional feature, on top of the `master` branch of the original repo. 
 
-When assigned a switch to CH16 on your radio, that switch will instantly enable/disable the dynamic TX power feature. When CH16 is set "HIGH", it disables the dynamic power and TX power is fixed to the max configured power. When CH16 is set "LOW", it restarts lowering/raising the TX power following the algorithms explained above.
+You'll need to additionally set `DYNAMIC_POWER_BOOST` in your user_defines.txt to use this experimental feature. For example:
+```
+-DDYNAMIC_POWER_BOOST=AUX12
+```
+
+On your radio, assign a switch to your selected AUX channel (note that the channel on your radio is the aux channel number+4, for example, AUX12 = Ch16). That switch will instantly enable/disable the dynamic TX power feature. When the value is set >=1500, TX power is fixed to the max configured power. When the value is set <1500, it restarts Dynamic Power by lowering/raising the TX power following the algorithms explained above.
 
 * Switch feature demo: https://www.youtube.com/watch?v=wdPWw2xu8Ig
-
