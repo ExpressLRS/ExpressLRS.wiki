@@ -21,6 +21,7 @@ The following table is a leaderboard of the current record holder for each packe
 | 40Km | 900M | 50HZ | 10mW | No | Snipes | https://www.youtube.com/watch?v=0QWN9qWoSYY |
 | 33Km | 2.4G | 250HZ | 100mW | No | Snipes | https://www.youtube.com/watch?v=GkOCT17a-DE |
 | 30Km | 900M | 50HZ | 1W | No | Snipes | https://www.youtube.com/watch?v=SbWvFIpVkto |
+| 10Km | 2.4G | 50HZ | 25mW | No | Padcom | https://www.youtube.com/watch?v=Fu0fHgSrOqw |
 | 10Km | 2.4G | 250HZ | 100mW | No | Snipes | https://youtu.be/dJYfWLtXVg8 |
 | 10Km | 2.4G | 50HZ | 10mW | No | Padcom | https://www.youtube.com/watch?v=8Xm_bNlywQA |
 | 6.3Km | 2.4G | 50HZ | 10mW | No | Padcom | https://www.youtube.com/watch?v=xS_HYcZSkyI |
