@@ -30,5 +30,5 @@ The following table is a leaderboard of the current record holder for each packe
 | 4.77Km | 900M | 200HZ | 250mW | No | DaBit | https://www.youtube.com/watch?v=k0lY0XwB6Ko |
 | 3Km | 2.4G (ceramic chip antenna RX) | 500HZ | 100mW | No | Spec | https://www.youtube.com/watch?v=kfa6ugX46n8 |
 | 2.28Km | 900M | 50HZ | 10mW | No | Mike Malagoli | https://www.youtube.com/watch?v=qi4OygUAZxA&t=75s |
-
+| 4.00Km | 900M | 100HZ | 500mW | No | Aaron Vergara | https://www.youtube.com/watch?v=o_DbErp85cQ |
 ## Past Standings
