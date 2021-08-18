@@ -29,6 +29,16 @@ In addition to the slow power ramp up, there are two LQ-based conditions that wi
 1. If the LQ ever drops below a hard limit. Example: LQ of 50% is received by the TX, the power will jump to max.
 2. If the LQ drops suddenly in a single telemetry update compared to the moving average. This is intended to react to flying behind a structure where the LQ suddenly takes a hit and is expected to drop further. Example: LQ is running 100% (as ExpressLRS do) and the TX receives a telemetry packet with 80% LQ, the power will jump to max.
 
+### Override via Channel
+
+To disable the dynamic power feature using a switch, enable `DYNAMIC_POWER_BOOST` in user_defines.txt with the AUX channel to use.
+```
+-DDYNAMIC_POWER_BOOST=AUX12
+```
+When this channel is HIGH (>1500us) the dynamic power feature will be disabled and the output power will be set to the configured power level. Any AUX channel AUX1-AUX12 (CH5-CH16) is supported.
+
+* Switch feature demo: https://www.youtube.com/watch?v=wdPWw2xu8Ig
+
 ## Notes
 
 ### Minimum Recommended Telemetry Ratio
@@ -54,18 +64,4 @@ The TX power telemetry is not transferred from/to RX, so there's no way to displ
 2. Next, for a readout when the power changes, set a special function triggered from the logical switch previously set, and assign `Play Value` / `TPWR` / `1x` (SF10 in the picture). When you want a readout periodically throughout a flight, choose a switch to trigger another special function, and assign `Play Value` / `TPWR` / [an interval you want] (SF11 in the picture, with 10s interval).
 ![OpenTX Special function page, SF10 is set to L04, Play Value, TPWR, 1x. SF11 is set to SB1 down, Play Value, TPWR, 10s](https://cdn.discordapp.com/attachments/738450139693449258/872521921382744074/IMG_9221.JPG)
 
-Note: the current OpenTX has no value for 50mW power in the CRSF telemetry protocol. When TPWR displays 0mW, it is actually 50mW TX power. This will be fixed in a future OpenTX update.
-
-### Experimental: A Switch Mod
-Someone may want to enable/disable this dynamic TX power feature on demand. For example, when a model is suddenly lost without single telemetry received for the power raise, or when a user prepares to enter a risky spot, the (configured) max power is needed immediately.
-
-[Pull request #762](https://github.com/ExpressLRS/ExpressLRS/pull/762) implements this additional feature.
-
-You'll need to additionally set `DYNAMIC_POWER_BOOST` in your user_defines.txt to use this experimental feature. For example:
-```
--DDYNAMIC_POWER_BOOST=AUX12
-```
-
-On your radio, assign a switch to your selected AUX channel (note that the channel on your radio is the aux channel number+4, for example, AUX12 = Ch16). That switch will instantly enable/disable the dynamic TX power feature. When the value is set >=1500, TX power is fixed to the max configured power. When the value is set <1500, it restarts Dynamic Power by lowering/raising the TX power following the algorithms explained above.
-
-* Switch feature demo: https://www.youtube.com/watch?v=wdPWw2xu8Ig
+Note: OpenTX has no value for 50mW power in the CRSF telemetry protocol. When TPWR displays 0mW, it is actually 50mW TX power.
