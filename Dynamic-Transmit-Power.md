@@ -35,7 +35,7 @@ To disable the dynamic power feature using a switch, enable `DYNAMIC_POWER_BOOST
 ```
 -DDYNAMIC_POWER_BOOST=AUX12
 ```
-When this channel is HIGH (>1500us) the dynamic power feature will be disabled and the output power will be set to the configured power level. Any AUX channel AUX1-AUX12 (CH5-CH16) is supported.
+When this channel is HIGH (>1500us) the dynamic power feature will be disabled and the output power will be set to the configured power level. Any AUX channel AUX1-AUX12 (CH5-CH16) is supported. When using AUX1–AUX8, it's also sent to FC via air so make sure there's no conflict with other functionalities.
 
 * Switch feature demo: https://www.youtube.com/watch?v=wdPWw2xu8Ig
 
