@@ -1,2 +1,0 @@
-A collection of other testing pages not cool enough to get their own sidebar item
-* [Telemetry Bandwidth](Telemetry-Bandwidth) - How much bandwidth there is at different rates and ratios, and what burst telemetry is
