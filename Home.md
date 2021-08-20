@@ -1,12 +1,6 @@
 ![Comic Sans](https://github.com/AlessandroAU/ExpressLRS/blob/a52464c7095d6dde1e0224589ebb9bfebf745def/img/wiki.png)
 
-# Welcome to the `ExpressLRS` wiki!
-
-### :hatching_chick: [Get started quickly!](https://www.expresslrs.org/quick-start/getting-started/)
-
-# [FAQ](https://expresslrs.org/faq)
-
-# [Website](https://expresslrs.org)
+# [DOCS ARE NOW ON THE WEBSITE](https://expresslrs.org)
 
 ## Tech Facts
 
