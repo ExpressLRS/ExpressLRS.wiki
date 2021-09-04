@@ -1,2 +1,2 @@
 ![Setup-Banner](https://raw.githubusercontent.com/ExpressLRS/ExpressLRS-hardware/master/img/quick-start.png)
-# [THIS PAGE HAS MOVED TO THE WEBSITE INSTEAD](https://www.expresslrs.org/quick-start/getting-started/)
+# [THIS PAGE HAS MOVED TO THE WEBSITE INSTEAD](https://www.expresslrs.org/1.0/quick-start/getting-started/)
