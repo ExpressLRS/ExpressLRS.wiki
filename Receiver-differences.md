@@ -12,9 +12,9 @@ ExpressLRS is hashtag blessed with the benefit of there being many receivers ava
 | HappyModel EP1 | :moneybag: | X | :x: | :x: | ++ | :heavy_check_mark: | :checkered_flag: |
 | HappyModel EP2 | :moneybag: | X | :x: | :x: | + | :heavy_check_mark: | :checkered_flag: |
 | HGLRC 2400RX | :moneybag::moneybag: | X | :x: | :x: | ++ | :heavy_check_mark: | :checkered_flag: | 
-| JHEMCU / HiYOUNGER EP24S | :moneybag: | X/XX | :x: | :x: | + | :heavy_check_mark: | :checkered_flag: |
-| JHEMCU / HiYOUNGER SP24S | :moneybag: | X/XX | :x: | :x: | ++ | :heavy_check_mark: | :checkered_flag: |
-| JHEMCU / HiYOUNGER RX24T | :moneybag: | XX | :heavy_check_mark: | 20dBm? | ++ | :heavy_check_mark: | :checkered_flag: | 
+| JHEMCU / HiYOUNGER EP24S | :moneybag: | X | :x: | :x: | + | :heavy_check_mark: | :checkered_flag: |
+| JHEMCU / HiYOUNGER SP24S | :moneybag: | X | :x: | :x: | ++ | :heavy_check_mark: | :checkered_flag: |
+| JHEMCU / HiYOUNGER RX24T | :moneybag::moneybag: | XX | :heavy_check_mark: | 20dBm? | ++ | :heavy_check_mark: | :checkered_flag: | 
 | Matek R24-S | :moneybag::moneybag: | XXX | :heavy_check_mark: | 23dBm | + | :heavy_check_mark: | :checkered_flag: |
 | Matek R24-D | :moneybag::moneybag: | XXX | :heavy_check_mark: | 23dBm | D | :heavy_check_mark: | :checkered_flag: |
 | Namimno Flash (ESP) | :moneybag::moneybag::moneybag: | XX | :x: | :x: | +/++ | :heavy_check_mark: | :checkered_flag: |
