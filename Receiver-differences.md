@@ -4,11 +4,17 @@ ExpressLRS is hashtag blessed with the benefit of there being many receivers ava
 | Model | Price | Size | LNA | PA | Antenna | WiFi | RTF |
 |---|---|---|---|---|---|---|---|
 | BetaFPV Nano 2.4 | :moneybag::moneybag: | XX | :heavy_check_mark: | 20dBm | ++ | :heavy_check_mark: | :checkered_flag: |
+| DIY Nano 2.4 | :moneybag: | XX | :x: | :x: | +/++/D | :heavy_check_mark: | :x: |
+| Flywoo EL24E | :moneybag: | X | :x: | :x: | + | :heavy_check_mark: | :checkered_flag: |
+| Flywoo EL24P | :moneybag: | X | :x: | :x: | ++ | :heavy_check_mark: | :checkered_flag: |
 | Ghost ATTO | :moneybag::moneybag::moneybag::moneybag: | X | :x: | :x: | ++ | :x: | :x: |
 | HappyModel PP | :moneybag::moneybag: | X | :x: | :x: | + | :x: | :checkered_flag: |
 | HappyModel EP1 | :moneybag: | X | :x: | :x: | ++ | :heavy_check_mark: | :checkered_flag: |
 | HappyModel EP2 | :moneybag: | X | :x: | :x: | + | :heavy_check_mark: | :checkered_flag: |
 | HGLRC 2400RX | :moneybag::moneybag: | X | :x: | :x: | ++ | :heavy_check_mark: | :checkered_flag: | 
+| JHEMCU / HiYOUNGER EP24S | :moneybag: | X/XX | :x: | :x: | + | :heavy_check_mark: | :checkered_flag: |
+| JHEMCU / HiYOUNGER SP24S | :moneybag: | X/XX | :x: | :x: | ++ | :heavy_check_mark: | :checkered_flag: |
+| JHEMCU / HiYOUNGER RX24T | :moneybag: | XX | :heavy_check_mark: | 20dBm? | ++ | :heavy_check_mark: | :checkered_flag: | 
 | Matek R24-S | :moneybag::moneybag: | XXX | :heavy_check_mark: | 23dBm | + | :heavy_check_mark: | :checkered_flag: |
 | Matek R24-D | :moneybag::moneybag: | XXX | :heavy_check_mark: | 23dBm | D | :heavy_check_mark: | :checkered_flag: |
 | Namimno Flash (ESP) | :moneybag::moneybag::moneybag: | XX | :x: | :x: | +/++ | :heavy_check_mark: | :checkered_flag: |
