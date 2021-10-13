@@ -15,7 +15,7 @@ ExpressLRS is hashtag blessed with the benefit of there being many receivers ava
 | JHEMCU / HiYOUNGER EP24S | :moneybag: | :balance_scale: | :x: | :x: | :whale: | :heavy_check_mark: | :checkered_flag: |
 | JHEMCU / HiYOUNGER SP24S | :moneybag: | :balance_scale: | :x: | :x: | :whale::whale: | :heavy_check_mark: | :checkered_flag: |
 | JHEMCU / HiYOUNGER RX24T | :moneybag::moneybag: | :balance_scale::balance_scale: | :heavy_check_mark: | 20dBm? | :whale::whale: | :heavy_check_mark: | :checkered_flag: | 
-| Matek R24-S | :moneybag::moneybag: | :balance_scale::balance_scale::balance_scale:| :heavy_check_mark: | 23dBm | :whale: | :heavy_check_mark: | :checkered_flag: |
+| Matek R24-S | :moneybag::moneybag: | :balance_scale::balance_scale::balance_scale:| :heavy_check_mark: | 20dBm | :whale: | :heavy_check_mark: | :checkered_flag: |
 | Matek R24-D | :moneybag::moneybag: | :balance_scale::balance_scale::balance_scale: | :heavy_check_mark: | 23dBm | :whale::whale::metal: | :heavy_check_mark: | :checkered_flag: |
 | Namimno Flash (ESP) | :moneybag::moneybag::moneybag: | :balance_scale::balance_scale: | :x: | :x: | :whale:/:whale::whale: | :heavy_check_mark: | :checkered_flag: |
 | QuadKopters Nano | :moneybag::moneybag:? | :balance_scale::balance_scale: | :x: | :x: | :whale:/:whale::whale: | :heavy_check_mark: | :checkered_flag: |
