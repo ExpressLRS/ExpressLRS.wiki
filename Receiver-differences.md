@@ -19,7 +19,7 @@ ExpressLRS is hashtag blessed with the benefit of there being many receivers ava
 | Matek R24-D | :moneybag::moneybag: | :balance_scale::balance_scale::balance_scale: | :heavy_check_mark: | 23dBm | :whale::whale::metal: | :heavy_check_mark: | :checkered_flag: |
 | Namimno Flash (ESP) | :moneybag::moneybag::moneybag: | :balance_scale::balance_scale: | :x: | :x: | :whale:/:whale::whale: | :heavy_check_mark: | :checkered_flag: |
 | QuadKopters Nano | :moneybag::moneybag:? | :balance_scale::balance_scale: | :x: | :x: | :whale:/:whale::whale: | :heavy_check_mark: | :checkered_flag: |
-| SIYI FR Mini | :moneybag::moneybag::moneybag: | :balance_scale::balance_scale: | :heavy_check_mark: | 23dBm | :whale::whale::metal: | :x: | :x: |
+| SIYI FR Mini | :moneybag::moneybag::moneybag: | :balance_scale::balance_scale::balance_scale: | :heavy_check_mark: | 23dBm | :whale::whale::metal: | :x: | :x: |
 
 ### Price
 Probably the most important thing on this list for most people. ExpressLRS receivers are very cheap because the developers give their time for free and we pass those savings on to you! Price here instead is broken into classes: dirt cheap (:moneybag:), pretty cheap (:moneybag::moneybag:), expensive for ELRS (:moneybag::moneybag::moneybag:), and Mr Moneybags (:moneybag::moneybag::moneybag::moneybag:). These refer to the refer to the retail price, not the price you can buy the equipment used.
