@@ -21,6 +21,20 @@ ExpressLRS is hashtag blessed with the benefit of there being many receivers ava
 | QuadKopters Nano | :moneybag::moneybag:? | :balance_scale::balance_scale: | :x: | :x: | :whale:/:whale::whale: | :heavy_check_mark: | :checkered_flag: |
 | SIYI FR Mini | :moneybag::moneybag::moneybag: | :balance_scale::balance_scale::balance_scale: | :heavy_check_mark: | 23dBm | :whale::whale::metal: | :x: | :x: |
 
+# Team900
+| Model | Price | Size | LNA | PA | Antenna | WiFi | RTF |
+|---|---|---|---|---|---|---|---|
+| BetaFPV Nano 900 | :moneybag::moneybag: | :balance_scale::balance_scale: | :heavy_check_mark: | :heavy_check_mark: | :whale::whale: | :x: | :heavy_check_mark: |
+| FrSky R9 | :moneybag::moneybag::moneybag: | :balance_scale::balance_scale: | :heavy_check_mark: | :heavy_check_mark: | :whale::whale: | :x: | :x: |
+| Jumper R9 Mini | :moneybag::moneybag: | :balance_scale::balance_scale: | :heavy_check_mark: | :heavy_check_mark: | :whale::whale: | :x: | :x: |
+| NamimnoRC Voyager | :moneybag::moneybag::moneybag: | :balance_scale::balance_scale: | :heavy_check_mark: | :heavy_check_mark: | :whale::whale: | :x: | :heavy_check_mark: |
+
+## Most important column
+* **Whoops / Toothpicks / Light aircraft** Size is probably the most important feature, with a light small receiver and an onboard antenna being the best choice.
+* **Racing Quads** Size is again most important. Ceramic antennas could be less easily damaged, and the reduced range of tucking it inside the frame is fine due to the short flight range. An external 2.4GHz antenna dipole is still pretty easy to fit and can be tucked away for a small improvement over the ceramic, but comes with Chance of Choppage.
+* **Freestyle Quads** Minimum size is no longer an issue so Nano-sized receivers (:balance_scale::balance_scale:) are the best bet here. A LNA is going to give you better reception behind obstacles. External antennas are a benefit as well, but you need to trade off how unobstructed the antenna will be versus getting it chopped. Diversity is of marginal benefit.
+* **Long Range** For sure you need an LNA, an external antenna, and a PA to extend the telemetry range. This isn't to say these are required for long range, 5km is achievable on a ceramic antenna receiver with no LNA/PA at 250Hz/100mW with clear line of sight. Diversity is worth a lot more here. For absolute maximum range, Team900 has a clear advantage, but Team2.4 can still reach 30km+.
+
 ### Price
 Probably the most important thing on this list for most people. ExpressLRS receivers are very cheap because the developers give their time for free and we pass those savings on to you! Price here instead is broken into classes: dirt cheap (:moneybag:), pretty cheap (:moneybag::moneybag:), expensive for ELRS (:moneybag::moneybag::moneybag:), and Mr Moneybags (:moneybag::moneybag::moneybag::moneybag:). These refer to the refer to the retail price, not the price you can buy the equipment used.
 
@@ -41,9 +55,3 @@ Many ExpressLRS receivers have integrated wifi with a short range. This is not a
 
 ### Ready To Fly
 Ready To Fly (RTF) here means that it comes with ExpressLRS from the factory and you don't have to convert it from its existing software system (like Ghost or FrSky). Sometimes this can be a detriment due to needing to solder to tiny pads or buy flashing dongles.
-
-## Most important column
-* **Whoops / Toothpicks / Light aircraft** Size is probably the most important feature, with a light small receiver and an onboard antenna being the best choice.
-* **Racing Quads** Size is again most important. Ceramic antennas could be less easily damaged, and the reduced range of tucking it inside the frame is fine due to the short flight range. An external 2.4GHz antenna dipole is still pretty easy to fit and can be tucked away for a small improvement over the ceramic, but comes with Chance of Choppage.
-* **Freestyle Quads** Minimum size is no longer an issue so Nano-sized receivers (:balance_scale::balance_scale:) are the best bet here. A LNA is going to give you better reception behind obstacles. External antennas are a benefit as well, but you need to trade off how unobstructed the antenna will be versus getting it chopped. Diversity is of marginal benefit.
-* **Long Range** For sure you need an LNA, an external antenna, and a PA to extend the telemetry range. This isn't to say these are required for long range, 5km is achievable on a ceramic antenna receiver with no LNA/PA at 250Hz/100mW with clear line of sight. Diversity is worth a lot more here. For absolute maximum range, Team900 has a clear advantage, but Team2.4 can still reach 30km+.
