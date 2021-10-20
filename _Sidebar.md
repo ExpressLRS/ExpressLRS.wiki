@@ -1,6 +1,6 @@
 # [Home](https://github.com/AlessandroAU/ExpressLRS/wiki)
 
-# [FAQ](https://www.expresslrs.org/faq)
+# [FAQ](https://www.expresslrs.org/1.0/faq)
 
 # [Website](https://www.expresslrs.org/)
 
