@@ -1,8 +1,11 @@
-This feature is in development in `master` branch starting with #724 for ExpressLRS 1.1.0. To use this feature, select "Git Branch" in the Configurator and select the "master" branch, and enable the USE_DYNAMIC_POWER device option.
+This feature is in development in `master` branch starting with #724 for ExpressLRS 2.0. To use this feature, select "Git Branch" in the Configurator and select the "master" branch. 
+
+You can set Dynamic Power via elrsV2.lua script. 
+Select `TX Power` menu, and set the `Max Power` to be the capped power level you'd like to use. Then assign `Dynamic` to be `On`, or an AUX channel you'd like to use to turn on and off the dynamic power feature on the fly (explained later).
 
 ## Description
 
-`USE_DYNAMIC_POWER` allows the TX module to *lower* its output power from the configured power level using the telemetry from the RX. The TX will lower power if the RSSI dBm is far enough above the sensitivity limit and will raise power if it is not, has a low LQ, or has a sudden drop in LQ. Advanced telemetry is not required for this feature, just a non-zero Telemetry Ratio.
+Dynamic power allows the TX module to *lower* its output power from the configured power level using the telemetry from the RX. The TX will lower power if the RSSI dBm is far enough above the sensitivity limit and will raise power if it is not, has a low LQ, or has a sudden drop in LQ. Advanced telemetry is not required for this feature, just a non-zero Telemetry Ratio.
 
 ⚠️ Dynamic Power relies on telemetry. If no telemetry is received by the TX, then the power level will never change ⚠️ Keep this in mind that a sudden loss of telemetry or exceeding the RX's telemetry transmit range could limit output power to below the configured maximum.
 
@@ -29,13 +32,8 @@ In addition to the slow power ramp up, there are two LQ-based conditions that wi
 1. If the LQ ever drops below a hard limit. Example: LQ of 50% is received by the TX, the power will jump to max.
 2. If the LQ drops suddenly in a single telemetry update compared to the moving average. This is intended to react to flying behind a structure where the LQ suddenly takes a hit and is expected to drop further. Example: LQ is running 100% (as ExpressLRS do) and the TX receives a telemetry packet with 80% LQ, the power will jump to max.
 
-### Override via Channel
-
-To disable the dynamic power feature using a switch, enable `DYNAMIC_POWER_BOOST` in user_defines.txt with the AUX channel to use.
-```
--DDYNAMIC_POWER_BOOST=AUX12
-```
-When this channel is HIGH (>1500us) the dynamic power feature will be disabled and the output power will be set to the configured power level. Any AUX channel AUX1-AUX12 (CH5-CH16) is supported. When using AUX1–AUX8, it's also sent to the FC via air so make sure there's no conflict with other functionalities.
+### Override via AUX Channel
+When this channel is HIGH (>1500us) the dynamic power feature will be disabled and the output power will be set to the configured power level. AUX channels between AUX9-AUX12 (CH13-CH16) is supported.
 
 * Switch feature demo: https://www.youtube.com/watch?v=wdPWw2xu8Ig
 
