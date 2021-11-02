@@ -26,6 +26,7 @@ ExpressLRS is hashtag blessed with the benefit of there being many receivers ava
 |---|---|---|---|---|---|---|---|
 | BetaFPV Nano 900 | :moneybag::moneybag: | :balance_scale::balance_scale: | :heavy_check_mark: | :heavy_check_mark: | :whale::whale: | :x: | :heavy_check_mark: |
 | FrSky R9 | :moneybag::moneybag::moneybag: | :balance_scale::balance_scale: | :heavy_check_mark: | :heavy_check_mark: | :whale::whale: | :x: | :x: |
+| HappyModel ES900RX | :moneybag::moneybag: | :balance_scale: | :heavy_check_mark: | :heavy_check_mark: | :whale::whale: | :heavy_check_mark: | :heavy_check_mark: |
 | Jumper R9 Mini | :moneybag::moneybag: | :balance_scale::balance_scale: | :heavy_check_mark: | :heavy_check_mark: | :whale::whale: | :x: | :x: |
 | NamimnoRC Voyager | :moneybag::moneybag::moneybag: | :balance_scale::balance_scale: | :heavy_check_mark: | :heavy_check_mark: | :whale::whale: | :x: | :heavy_check_mark: |
 
