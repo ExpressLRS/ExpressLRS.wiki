@@ -1,0 +1,14 @@
+@startuml
+note over Python, EdgeTX: reboot module while holding GPIO0 low
+Python -> EdgeTX : set pulses 0
+Python -> EdgeTX : set rfmod 0 power off
+Python -> EdgeTX : set rfmod 0 bootpin 1
+EdgeTX -> ESP32 : GPIO0 pin pulled LOW
+Python -> EdgeTX : set rfmod 0 power on
+ESP32 -> ESP32 : GPIO0 LOW on power up, start bootloader
+Python -> EdgeTX : set rfmod 0 bootpin 0
+EdgeTX -> ESP32 : GPIO0 pin pulled HIGH
+note over Python, EdgeTX: start passthrough to ESP32
+Python -> EdgeTX : serialpassthrough rfmod 0 460800
+@enduml
+

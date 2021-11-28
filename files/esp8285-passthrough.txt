@@ -1,0 +1,19 @@
+@startuml
+note over Python, EdgeTX: trigger ESP32 to reset ESP8285
+Python -> EdgeTX : set pulses 0
+Python -> EdgeTX : set rfmod 0 bootpin 1
+EdgeTX -> ESP32 : GPIO0 pin pulled LOW
+EdgeTX -> ESP8285 : GPIO0 pin pulled LOW
+ESP32 -> ESP32 : detects LOW on GPIO0
+ESP32 -> ESP8285 : Pull 8285 EN pin LOW, then HIGH to reset
+ESP8285 -> ESP8285 : GPIO0 LOW on reset, start bootloader
+ESP32 -> ESP32 : wait for HIGH on GPIO0
+Python -> EdgeTX : set rfmod 0 bootpin 0
+EdgeTX -> ESP32 : GPIO0 pin pulled HIGH
+EdgeTX -> ESP8285 : GPIO0 pin pulled HIGH
+note over ESP32, ESP8285 : start serial passthrough to ESP8285
+ESP32 -> ESP32 : run serial passthrough loop
+note over Python, ESP32: start passthrough to ESP32
+Python -> EdgeTX : serialpassthrough rfmod 0 460800
+@enduml
+
