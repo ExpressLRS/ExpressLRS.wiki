@@ -1,4 +1,5 @@
 All tests performed at constant 8.00V input, 500Hz 1:128. To estimate battery life, divide battery capacity (Wh) by Total wattage (W) from table.
+![Power Graph](https://cdn.discordapp.com/attachments/878664935624830986/923585712186613791/unknown.png)
 
 ## Taranis Q X7
 Baseline (no RF) backlight 20 0.384W, 0.360W with backlight off
