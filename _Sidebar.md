@@ -9,7 +9,7 @@
 - [Videos](ExpressLRS-Videos)
 
 # Misc Info
-[![Donate](https://img.shields.io/badge/Donate-PayPal-253B80.svg)](https://www.paypal.com/donate?hosted_button_id=FLHGG9DAFYQZU)
+[![Open Collective backers](https://img.shields.io/opencollective/all/expresslrs?label=Open%20Collective%20backers)](https://opencollective.com/expresslrs)
 ![Build Status](https://github.com/AlessandroAU/ExpressLRS/workflows/Build%20ExpressLRS/badge.svg)
 ![Release](https://img.shields.io/github/v/release/AlessandroAu/ExpressLRS?include_prereleases)
 ![Stars](https://img.shields.io/github/stars/AlessandroAU/ExpressLRS)
