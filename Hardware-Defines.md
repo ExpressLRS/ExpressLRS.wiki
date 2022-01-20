@@ -79,6 +79,31 @@ Pin used to detect button press, if used.
 #define GPIO_BUTTON_INVERTED    // If the pin is HIGH when pressed, then this should be 1 otherwise 0.
 ```
 
+# Joystick
+Analog joystick configuration values (recommended)
+```cpp
+#define GPIO_PIN_JOYSTICK       // this is an analog pin number, not a digital pin number.
+/* Joystick values              {UP, DOWN, LEFT, RIGHT, ENTER, IDLE}*/
+#define JOY_ADC_VALUES          {459, 509, 326, 182, 91, 1021}
+```
+Digital joystick configuration (NOT recommended)
+```cpp
+#define GPIO_PIN_FIVE_WAY_INPUT1    
+#define GPIO_PIN_FIVE_WAY_INPUT2     
+#define GPIO_PIN_FIVE_WAY_INPUT3     
+```
+These are combined to for a 3-bit number for the switch position where INPUT1 is the MSB and INPUT3 is the LSB 
+| Value | Position |
+|---|---|
+| 0 | |
+| 1 | |
+| 2 | INPUT_KEY_LEFT_PRESS |
+| 3 | INPUT_KEY_UP_PRESS |
+| 4 | INPUT_KEY_RIGHT_PRESS |
+| 5 | INPUT_KEY_DOWN_PRESS |
+| 6 | INPUT_KEY_OK_PRESS |
+| 7 | INPUT_KEY_NO_PRESS |
+
 # Buzzer
 Defines the pin that a buzzer is connected to, if used.
 ```cpp
