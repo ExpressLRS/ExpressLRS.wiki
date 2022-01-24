@@ -14,4 +14,4 @@
 ![Release](https://img.shields.io/github/v/release/AlessandroAu/ExpressLRS?include_prereleases)
 ![Stars](https://img.shields.io/github/stars/AlessandroAU/ExpressLRS)
 ![License](https://img.shields.io/github/license/AlessandroAU/ExpressLRS)
-[![Chat](https://img.shields.io/discord/596350022191415318)](http://discord.gg/ExpressLRS)
+[![Chat](https://img.shields.io/discord/596350022191415318)](http://discord.gg/dS6ReFY)
