@@ -77,11 +77,12 @@ EE = dest
 EE EF = extended packet dest/src
 01 = config field index, this is requesting field 00
 00 = chunk index, requesting chunk 00 of field 00
+76 = CRC
 ```
 
 ### Parameter info (0x2B)
 Response to 0x2C.
-Format `[field id] [field chunks remaining] [parent] [type] [label] [opts+value] [min] [max] [default] [units]`
+Payload is `[field index] [field chunks remaining] [parent] [type] [label] [opts+value] [min] [max] [default] [units]`
 ```
 TX: EA 21 2B EA EE                               к!+ко
 03 00 00 09 42 54 20 54 65 6C 65 6D 65 74 72 79 ....BT Telemetry
@@ -115,6 +116,30 @@ EA EE = extended packet dest/src
 00 = units (null-terminated string)
 4C = CRC
 ```
+
+### Write Parameter (0x2D)
+Write parameter is used to set a value or execute a command. Payload is `[field index] [value]` where value's length is dependent on the
+field type. The field indexes are not fixed, you can not simply set field 11 and expect it to be BIND.
+For command-type fields, the value indicates what step the command is on.
+```
+HOST: EE 06 2D EE EF 11 01 A5                         î.-îï..¥
+EE = dest
+06 = len
+2D = type
+EE EF = extended packet dest/src
+11 = config field index (this is the Bind field index for this TX)
+01 = value, step 1 since this field happens to be a COMMAND type
+A5 = CRC
+```
+
+For the above command, the response is a parameter info (0x2B) update, indicating the value has changed to 02 with a string message "Binding..."
+```
+TX: EA 1A 2B EA EE                               ê.+êî
+11 00 00 0D 42 69 6E 64 00 02 C8 42 69 6E 64 69 ....Bind..ÈBindi
+6E 67 2E 2E 2E 00                               ng....
+66
+```
+
 
 # Example loading
 A full config load from tx module's perspective
@@ -255,4 +280,23 @@ OUT: EA 1D 2B EA EE                               к.+ко
 13 00 00 0C 6D 61 73 74 65 72 20 49 53 4D 32 47 ....master ISM2G
 34 00 38 32 35 65 64 38 00                      4.825ed8.
 4A
+```
+
+### Binding Example
+```
+IN: EE 06 2D EE EF 11 01 A5                         î.-îï..¥
+
+DEBUG: Entered binding mode at freq = 12302619
+
+OUT: 1C EA 1A 2B EA EE                               .ê.+êî
+11 00 00 0D 42 69 6E 64 00 02 C8 42 69 6E 64 69 ....Bind..ÈBindi
+6E 67 2E 2E 2E 00                               ng....
+66
+
+DEBUG: Exiting binding mode
+
+IN: EE 06 2D EE EF 11 06 F1                         î.-îï..ñ
+OUT: EA 10 2B EA EE                               ê.+êî
+11 00 00 0D 42 69 6E 64 00 00 C8 00             ....Bind..È.
+9D
 ```
