@@ -1,4 +1,4 @@
-All tests performed at constant 8.00V input, 500Hz 1:128. To estimate battery life, divide battery capacity (Wh) by Total wattage (W) from table. e.g. 900mAh * 2S * 3.7V = 6.66Wh / 2.62W (for Zorro 10mW) = 2.54 hours
+All tests performed at constant 8.00V input, 500Hz 1:128. To estimate maximum theoretical battery life, divide battery capacity (Wh) by Total wattage (W) from table. e.g. 900mAh * 2S * 3.7V = 6.66Wh / 2.62W (for Zorro 10mW) = 2.54 hours
 ![Power Graph](https://cdn.discordapp.com/attachments/738450139693449258/936593602996469760/unknown.png)
 
 ## Taranis Q X7
