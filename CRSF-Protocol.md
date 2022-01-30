@@ -8,7 +8,7 @@ Destination address or "sync" byte
 * Going to the handset, CRSF_ADDRESS_RADIO_TRANSMITTER (0xEA)
 
 ### LEN
-Length of bytes that follow, including type, payload, and CRC (Payload length + 2)
+Length of bytes that follow, including type, payload, and CRC (Payload length + 2). Overall packet length is Payload length + 4 (dest, len, type, crc).
 
 ### TYPE
 CRSF_FRAMETYPE. Examples:
@@ -20,7 +20,7 @@ CRSF_FRAMETYPE. Examples:
 * CRSF_FRAMETYPE_PARAMETER_WRITE = 0x2D
 
 ### CRC
-CRC8 using poly 0xD5, includes all bytes from len to end of payload.
+CRC8 using poly 0xD5, includes all bytes from type (buffer[2]) to end of payload.
 
 ## Extended Packet Format
 To support tunneling of packets through the CRSF protocol to remote endpoints, there is an extended packet format, which includes an additional
