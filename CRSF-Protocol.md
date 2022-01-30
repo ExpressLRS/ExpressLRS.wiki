@@ -8,7 +8,7 @@ Destination address or "sync" byte
 * Going to the handset, CRSF_ADDRESS_RADIO_TRANSMITTER (0xEA)
 
 ### LEN
-Length of bytes that follow, including type, payload, and CRC (Payload length + 2). Overall packet length is Payload length + 4 (dest, len, type, crc).
+Length of bytes that follow, including type, payload, and CRC (PayloadLength+2). Overall packet length is PayloadLength+4 (dest, len, type, crc), or LEN+2 (dest, len).
 
 ### TYPE
 CRSF_FRAMETYPE. Examples:
