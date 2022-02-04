@@ -6,6 +6,8 @@ enough examples and layouts that anyone should be able to figure the rest out.
 Destination address or "sync" byte
 * Going to the transmitter module, CRSF_ADDRESS_CRSF_TRANSMITTER (0xEE)
 * Going to the handset, CRSF_ADDRESS_RADIO_TRANSMITTER (0xEA)
+* Going to the flight controller, CRSF_ADDRESS_FLIGHT_CONTROLLER (0xC8)
+* Going to the receiver (from FC), CRSF_ADDRESS_CRSF_RECEIVER (0xEC)
 
 ### LEN
 Length of bytes that follow, including type, payload, and CRC (PayloadLength+2). Overall packet length is PayloadLength+4 (dest, len, type, crc), or LEN+2 (dest, len).
