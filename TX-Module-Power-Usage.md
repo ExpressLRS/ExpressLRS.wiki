@@ -1,5 +1,5 @@
 All tests performed at constant 8.00V input, 500Hz 1:128. To estimate maximum theoretical battery life, divide battery capacity (Wh) by Total wattage (W) from table. e.g. 900mAh * 2S * 3.7V = 6.66Wh / 2.62W (for Zorro 10mW) = 2.54 hours
-![Power Graph](https://cdn.discordapp.com/attachments/738450139693449258/937719712941506590/unknown.png)
+![image](https://user-images.githubusercontent.com/677183/154974958-0dbf35c3-e8c3-459b-8617-a28a1b852a4a.png)
 
 ## Taranis Q X7
 Baseline (no RF) Backlight 20 = 0.384W, Backlight 0 = 0.360W
