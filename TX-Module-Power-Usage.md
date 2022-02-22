@@ -36,7 +36,7 @@ Backpack 0.360W idle
 | 100mW | 2.96W | 1.872W |
 | 250mW | 3.44W | 2.352W |
 
-# Effect of Telemetry Ratio
+# Effect of Module configuration
 The following tests compare the power consumption of modules with various configurations, at min/max telemetry ratios. When the module receives a telemetry packet, it does not emit RF radiation; therefore, a more frequent telemetry rate (up to 1:2) will reduce power consumption. Note: 1/128 telemetry ratio was not different from no telemetry within the accuracy of the measuring device (10 mA resolution).
 
 A bench power supply supplied the module power, regulated at 7.4V. The tests were performed on 500Hz packet rate. 
