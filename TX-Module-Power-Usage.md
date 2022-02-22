@@ -23,7 +23,7 @@ Baseline (no RF) Backlight 20 = 0.384W, Backlight 0 = 0.360W
 | 100mW | 1.240W | 0.856W |
 | 250mW (150mW actual) | 1.440W | 1.056W |
 
-## RadioMaster Zorro
+## RadioMaster Zorro 
 Baseline (no RF) Backlight 20 = 0.728W, Backlight 0 = 0.640W, Backlight 100 = 1.096W
 Backpack 0.360W idle
 
@@ -35,3 +35,54 @@ Backpack 0.360W idle
 | 50mW | 2.80W | 1.712W |
 | 100mW | 2.96W | 1.872W |
 | 250mW | 3.44W | 2.352W |
+
+# Effect of Telemetry Ratio
+The following tests compare the power consumption of modules with various configurations, at min/max telemetry ratios. When the module receives a telemetry packet, it does not emit RF radiation; therefore, a more frequent telemetry rate (up to 1:2) will reduce power consumption. Note: 1/128 telemetry ratio was not different from no telemetry within the accuracy of the measuring device (10 mA resolution).
+
+A bench power supply supplied the module power, regulated at 7.4V. The tests were performed on 500Hz packet rate. 
+
+### HappyModel ES24TX (with an additional fan always on)
+The fan consumed about 350 mW additionally. This module equips a backpack, but no OLED screen.
+
+| TX power | Telemetry Off | Telemetry 1:2 |
+|--|--|--|
+| 10 mW | 1.628 W | 1.258 W |
+| 25 mW | 1.702 W | 1.332 W |
+| 50 mW | 1.776 W | 1.406 W |
+| 100 mW | 1.924 W | 1.406 W |
+| 250 mW | 2.220 W | 1.628 W |
+
+### Namimno Flash OLED version
+The fan was turned on when >250mW power, consumed 350 mW. This module equips a backpack and an OLED screen, which is a maximally equipped one in the current market.
+
+| TX power | Telemetry Off | Telemetry 1:2 |
+|--|--|--|
+| 25 mW | 1.554 W | 1.036 W |
+| 50 mW | 1.776 W | 1.184 W |
+| 100 mW | 1.924 W | 1.258 W |
+| 250 mW | 3.108 W | 2.146 W |
+| 500 mW | 3.774 W | 2.516 W |
+| 1000 mW | 4.218 W | 2.738 W |
+
+### Vantac 2.4GHz ELRS TX
+This module has no fan, no backpack, and no OLED. This module could be considered as a bare minimum ELRS module.
+
+| TX power | Telemetry Off | Telemetry 1:2 |
+|--|--|--|
+| 10 mW | 0.740 W | 0.518 W |
+| 25 mW | 0.814 W | 0.518 W |
+| 50 mW | 0.888 W | 0.592 W |
+| 100 mW | 1.184 W | 0.740 W |
+| 250 mW | 1.628 W | 0.962 W |
+
+## Jumper Aion Nano TX
+This module has no fan, no backpack, but has an OLED screen.
+
+| TX power | Telemetry Off | Telemetry 1:2 |
+|--|--|--|
+| 10 mW | 0.888 W | 0.518 W |
+| 25 mW | 0.962 W | 0.518 W |
+| 50 mW | 1.036 W | 0.592 W |
+| 100 mW | 1.110 W | 0.666 W |
+| 250 mW | 1.480 W | 0.814 W |
+| 500 mW | 2.294 W | 1.332 W |
