@@ -75,7 +75,7 @@ This module has no fan, no backpack, and no OLED. This module could be considere
 | 100 mW | 1.184 W | 0.740 W |
 | 250 mW | 1.628 W | 0.962 W |
 
-## Jumper Aion Nano TX
+### Jumper Aion Nano TX
 This module has no fan, no backpack, but has an OLED screen.
 
 | TX power | Telemetry Off | Telemetry 1:2 |
