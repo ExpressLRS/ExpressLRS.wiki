@@ -39,7 +39,7 @@ Backpack 0.360W idle
 # Effect of Module configuration
 The following tests compare the power consumption of modules with various configurations, at min/max telemetry ratios. When the module receives a telemetry packet, it does not emit RF radiation; therefore, a more frequent telemetry rate (up to 1:2) will reduce power consumption. Note: 1/128 telemetry ratio was not different from no telemetry within the accuracy of the measuring device (10 mA resolution).
 
-A bench power supply supplied the module power, regulated at 7.4V. The tests were performed on 500Hz packet rate. 
+A bench power supply powered the modules exclusively, regulated at 7.4V. The tests were performed on 500Hz packet rate. 
 
 ### HappyModel ES24TX (with an additional fan always on)
 The fan consumed about 350 mW additionally. This module equips a backpack, but no OLED screen.
