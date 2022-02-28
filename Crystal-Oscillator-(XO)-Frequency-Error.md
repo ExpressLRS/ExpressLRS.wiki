@@ -1,10 +1,8 @@
 In ExpressLRS, the generation of RF signals relies on an external clock source, such as a crystal oscillator (XO). For example, an ExpresLRS 2.4GHz module has an SX1280/1281 RF transceiver chip with a 52 MHz XO. Theoretically, XO is expected to be 52 MHz exactly to generate an accurate 2.4GHz RF signal. However, a real-world XO has deviation for various reasons, such as manufacturing error and ambient temperature.
 
-With LoRa modulation, slight frequency errors could be compensated. For example, ExpressLRS 2.4GHz modules at 500Hz link speed allow frequency error up to 200 kHz. In other words, the cumulated error from TX/RX modules should not exceed 200 kHz.
+Real-world TX and RX modules deviate from the reference frequency, depending on the quality of XO used and circuit design. Despite that, if the frequency difference is within a certain threshold, they can communicate to each other (working pair #1 and #2 in the picture). However, the last malfunctioning TX/RX pair will not communicate. 
 
 <img width="927" alt="TX/RX frequency mismatch" src="https://user-images.githubusercontent.com/12195507/155923027-7eda810e-d874-432e-ac87-7833870f50f9.png">
-
-Real-world TX and RX modules deviate from the reference frequency, depending on the quality of XO used and circuit design. Despite that, if the frequency difference is within a certain threshold, they can communicate to each other (working pair #1 and #2 in the picture). However, the last malfunctioning TX/RX pair will not communicate.
 
 We measured the frequency deviation of RX modules from various makers and samples. In the graph, 0 is the reference frequency, and the amount of frequency deviation is shown as the bars. Closer to zero is better. More than 200 kHz deviation is considered to be *out of tolerance*.
 
