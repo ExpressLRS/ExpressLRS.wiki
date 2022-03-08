@@ -14,4 +14,9 @@ There are a few interesting points in the graph.
 2) Ambient temperature changes the operating frequency of a module. In the graph, Jumper Aion RX (blue bars) and JHEMCU #3 (yellow bars) were chilled and heated, and their operating frequencies were changed around +- 50 kHz.
 3) A few makers added extra load capacitors to XO, which lowered their operating frequencies. In this graph, Matek (pink and green bars) and Jumper (blue bars) modules were shipped with the extra load caps. Removing them shifted the frequency to the higher side.
 
-To conclude, XO frequency error is unavoidable. However, a careful circuit design and good-quality parts can control the error within the tolerable amount. Some manufacturers are known to deviate more than others (e.g., JHEMCU units, which are rebranded and sold as Flywoo, HiYounger as well). It is advised to avoid untrusty makers.
+To conclude, XO frequency error is unavoidable. However, a careful circuit design and good-quality parts can control the error within the tolerable amount.
+
+Just to note, we've had some mismatching cases as follows:
+
+ * JHEMCU (which are rebranded and sold as Flywoo, HiYounger as well) SP24S and EP24S units have frequently reported not being able to bind. (Their units tested here are bad as well)
+ * A case was reported that a Matek R24-D unit was not able to bind to HappyModel ES24TX Pro. Removing the additional caps around 52 MHz XO solved the issue.
