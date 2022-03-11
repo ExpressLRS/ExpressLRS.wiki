@@ -22,4 +22,5 @@ Just to note, we've had some mismatching cases as follows:
  * A few cases were reported that Matek R24-D (and possibly R24-S) units were not able to bind to HappyModel ES24TX Pro. Removing the additional caps around 52 MHz XO solved the issue. Jumper Aion RX Mini shares the same problem and solution.
 
 <img alt="The position of two caps to be removed" src="https://user-images.githubusercontent.com/45789971/148380518-4cf323d7-7741-4081-83c8-5e438a97b62d.png">
+
 ![jumper_aion_caps](https://user-images.githubusercontent.com/12195507/157823663-4f2f8982-0b6d-4626-b4c6-15ba4c24ffed.png)
