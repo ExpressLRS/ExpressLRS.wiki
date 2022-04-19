@@ -6,7 +6,8 @@ Real-world TX and RX modules deviate from the reference frequency, depending on 
 
 We measured the frequency deviation of RX modules from various makers and samples. In the graph, 0 is the reference frequency, and the amount of frequency deviation is shown as the bars. Closer to zero is better. More than 200 kHz deviation is considered to be *out of tolerance*.
 
-<img width="900" alt="A bar chart of frequency errors from various TX and RX modules" src="https://user-images.githubusercontent.com/12195507/159105668-76541057-8c7e-4bc6-89ed-487a11389c73.png">
+<img width="968" alt="A bar chart of frequency errors from various TX and RX modules" src="https://user-images.githubusercontent.com/12195507/163925580-58e2366f-e2ff-4cf5-aa56-9feb324f1086.png">
+
 
 There are a few interesting points in the graph.
 
