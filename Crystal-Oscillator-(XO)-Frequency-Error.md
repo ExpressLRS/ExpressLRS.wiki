@@ -27,6 +27,9 @@ Just to note, we've had some mismatching cases as follows:
 
 ![jumper_aion_caps](https://user-images.githubusercontent.com/12195507/157823663-4f2f8982-0b6d-4626-b4c6-15ba4c24ffed.png)
 
+How-to video:
+https://youtu.be/gLLw2dC4Vt8
+
 ## Recommendation to ELRS hardware manufacturers
  - For SX1280/1281, use 52 MHz XO rated 10 ppm tolerance, 10 pF load capacitance.
  - Do not add unnecessary extra load capacitors.
