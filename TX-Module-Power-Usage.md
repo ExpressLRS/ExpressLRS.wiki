@@ -48,6 +48,18 @@ Backpack 0.360W idle
 | 100mW | 2.96W | 1.872W |
 | 250mW | 3.44W | 2.352W |
 
+## RadioMaster TX12 Mk2
+Baseline (no RF) Backlight 20 = 0.48W, Backlight 0 = 0.56W, Backlight 100 = 1.04W
+
+### Internal ELRS (backlight off)
+| TX power | Total | Module only (-baseline) |
+|--|--|--|
+| 10mW | 1.76W | 1.28W |
+| 25mW | 1.84W | 1.36W |
+| 50mW | 1.84W | 1.36W |
+| 100mW | 1.92W | 1.44W |
+| 250mW | 2.08W | 1.6W |
+
 # Effect of Module configuration
 The following tests compare the power consumption of modules with various hardware configurations, at min/max telemetry ratios. When the module receives a telemetry packet, it does not emit RF radiation; therefore, a more frequent telemetry rate (up to 1:2) will reduce power consumption. Note: 1/128 telemetry ratio was not different from no telemetry within the accuracy of the measuring device (10 mA resolution).
 
