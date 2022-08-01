@@ -48,6 +48,20 @@ Backpack 0.360W idle
 | 100mW | 2.96W | 1.872W |
 | 250mW | 3.44W | 2.352W |
 
+## Jumper T-Lite V2
+Because the radio uses 1S battery, the supplied voltage was set to 4.0v. Other parameters were set the same (500Hz 1:128).
+
+Baseline (no RF) Backlight 0 = 0.392W, Backlight 50 = 0.588W, Backlight 100 = 0.820W
+
+### Internal ELRS
+| TX power | Total | Module Only |
+|--|--|--|
+| 10mW | 0.86W | 0.468W |
+| 25mW | 0.93W | 0.536W |
+| 50mW | 1.00W | 0.608W |
+| 100mW | 1.16W | 0.764W |
+
+
 # Effect of Module configuration
 The following tests compare the power consumption of modules with various hardware configurations, at min/max telemetry ratios. When the module receives a telemetry packet, it does not emit RF radiation; therefore, a more frequent telemetry rate (up to 1:2) will reduce power consumption. Note: 1/128 telemetry ratio was not different from no telemetry within the accuracy of the measuring device (10 mA resolution).
 
