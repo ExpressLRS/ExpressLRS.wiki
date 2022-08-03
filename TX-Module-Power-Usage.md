@@ -48,6 +48,18 @@ Backpack 0.360W idle
 | 100mW | 2.96W | 1.872W |
 | 250mW | 3.44W | 2.352W |
 
+## RadioMaster TX12 MarkII 
+Baseline (no RF) Backlight 20 = 0.696W, Backlight 0 = 0.632W, Backlight 100 = 1.128W
+
+### Internal ELRS
+| TX power | Total | Module Only (with backpack on) |
+|--|--|--|
+| 10mW | 2.06W | 1.36W |
+| 25mW | 2.14W | 1.45W |
+| 50mW | 2.26W | 1.57W |
+| 100mW | 2.44W | 1.74W |
+| 250mW | 2.74W | 2.05W |
+
 ## Jumper T-Lite V2
 Because the radio uses 1S battery, the supplied voltage was set to 4.0v. Other parameters were set the same (500Hz 1:128).
 
