@@ -33,3 +33,10 @@ https://youtu.be/gLLw2dC4Vt8
 ## Recommendation to ELRS hardware manufacturers
  - For SX1280/1281, use 52 MHz XO rated 10 ppm tolerance, 10 pF load capacitance.
  - Do not add unnecessary extra load capacitors.
+
+## Testing TX RX Clock Offset
+For 2.4Ghz users (900Mhz already does frequency correction), there is a way to determine the clock offset between TX and RX.
+ - Using the configurator and user defines, include the `-DDEBUG_FREQ_CORRECTION` define for both TX and RX builds of any version of ELRS past v3.0.0 (Ie, V3.0.0 RC2)
+ - After loading the new firmware on both TX and RX, go to the telemetry screen in your model settings on the TX side. Note the "RSNR" value. This is the relative difference between your TX and RX clocks.
+ - *The closer this value is to 0, the better!*. Negative means the RX clock is slower than TX, positive means that it is faster.
+ - +/- 20 ticks is nearly perfect. +/-60 ticks will still likely be completely fine, though not ideal. +/-70 ticks and further is marginal and not fit for flight. 
