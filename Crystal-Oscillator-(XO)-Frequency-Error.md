@@ -36,6 +36,31 @@ https://youtu.be/gLLw2dC4Vt8
 
 ## Testing TX RX Clock Offset
 For 2.4Ghz users (900Mhz already does frequency correction), there is a way to determine the clock offset between TX and RX.
+
+You'll need to use the [user defines section](https://www.expresslrs.org/3.0/software/user-defines/) in the configurator to add a define to enable a special debug mode. In addition to this debug mode flag, you should add any other user defines you need to get your TX/RX to connect. For example, this might look like:
+
+```# For TX ONLY!
+-DMY_BINDING_PHRASE="Squawk1200"
+-DRegulatory_Domain_ISM_2400
+-DENABLE_TELEMETRY
+-DTLM_REPORT_INTERVAL_MS=320LU
+-DFEATURE_OPENTX_SYNC
+-DLOCK_ON_FIRST_CONNECTION
+-DUART_INVERTED
+-DDEBUG_FREQ_CORRECTION
+
+# For RX ONLY!
+-DMY_BINDING_PHRASE="Squawk1200"
+-DRegulatory_Domain_ISM_2400
+-DUSE_DIVERSITY
+-DENABLE_TELEMETRY
+-DTLM_REPORT_INTERVAL_MS=320LU
+-DLOCK_ON_FIRST_CONNECTION
+-DDEBUG_FREQ_CORRECTION
+```
+
+### Procedure
+
  - Using the configurator and user defines, include the `-DDEBUG_FREQ_CORRECTION` define for both TX and RX builds of any version of ELRS past v3.0.0 (Ie, V3.0.0 RC2)
  - After loading the new firmware on both TX and RX, go to the telemetry screen in your model settings on the TX side. Note the "RSNR" value. This is the relative difference between your TX and RX clocks.
  - *The closer this value is to 0, the better!*. Negative means the RX clock is slower than TX, positive means that it is faster.
