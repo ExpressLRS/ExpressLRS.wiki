@@ -20,6 +20,7 @@ CRSF_FRAMETYPE. Examples:
 * CRSF_FRAMETYPE_PARAMETER_SETTINGS_ENTRY = 0x2B
 * CRSF_FRAMETYPE_PARAMETER_READ = 0x2C
 * CRSF_FRAMETYPE_PARAMETER_WRITE = 0x2D
+* CRSF_FRAMETYPE_COMMAND = 0x32
 
 ### CRC
 CRC8 using poly 0xD5, includes all bytes from type (buffer[2]) to end of payload.
@@ -28,6 +29,8 @@ CRC8 using poly 0xD5, includes all bytes from type (buffer[2]) to end of payload
 To support tunneling of packets through the CRSF protocol to remote endpoints, there is an extended packet format, which includes an additional
 extended dest and source as part of the payload. In this case, the LEN field is actually Payload length + 4, as the first two bytes are the
 extended dest and source. `[dest] [len] [type] [[ext dest] [ext src] [payload]] [crc8]`
+
+I _believe_ any CRSF_FRAMETYPE 0x28 or higher uses Extended Packet Format. The dest for all extended packets _might_ always be 0xc8.
 
 ## Channels Packets
 RC channels data going from the handset to the transmitter module, and going from the receiver to the flight controller use the same packet type: `CRSF_FRAMETYPE_RC_CHANNELS_PACKED` (0x16). Coming from the handset the dest should be `CRSF_ADDRESS_CRSF_TRANSMITTER` (0xEE) and coming from the receiver the dest should be `CRSF_ADDRESS_FLIGHT_CONTROLLER` (0xC8). The data is just 16x channels packed to 11 bits (LSB-first, little endian). `[dest] 0x18 0x16 [channel00:11] [channel01:11] ... [channel15:11] [crc8]`. Depending on the endianness of your platform, this struct may work to encode/decode the channels data:
@@ -54,6 +57,14 @@ typedef struct crsf_channels_s
 ```
 
 The values are CRSF channel values (0-1984). CRSF 172 represents 988us, CRSF 992 represents 1500us, and CRSF 1811 represents 2012us. Example: All channels set to 1500us (992) `ee 18 16 e0 3 1f f8 c0 7 3e f0 81 f 7c e0 3 1f f8 c0 7 3e f0 81 f 7c ad`
+
+## Command
+Commands are sent using extended CRSF_FRAMETYPE_COMMAND (0x32) type packets. The variable-length payload of these packets includes a single byte command type/realm, a single byte (?) command ID, and any data needed for the command.
+
+### Set ReceiverID / ModelID
+The ReceiverID is stored on the handset and passed to the transmitter module when a connection to it is established, which MUST BE prior to the module establishing a connection to the receiver. This is done using an extended CRSF_FRAMETYPE_COMMAND (0x32) type packet with command type CRSF (0x10) and command COMMAND_MODEL_SELECT_ID (0x05).
+
+Example: Set ReceiverID to 20 (0x14) `c8 08 32 ee ea 10 05 14 crc`.
 
 ## Config Protocol
 
