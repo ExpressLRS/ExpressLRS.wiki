@@ -16,31 +16,24 @@ So far, we have established two ways of measuring the XO frequency error: absolu
 With a custom code (commit hash `06c0efe250a87f5cc90db778f699b6fe1695e5f8`, branch location https://github.com/SunjunKim/ExpressLRS/commits/kc_cert_2.x), a TX/RX unit runs in test-tone mode. When it's flashed, the unit will generate a continuous wave at 2440 MHz. By measuring the output frequency with a spectrum analyzer (e.g., HackRF SDR), you can determine how the XO deviates from the reference frequency (2440 MHz). Within 20 ppm (=~50 kHz) absolute error over the entire working operating temperature (from -20 to 85 degC) is expected for a good unit. Up to 40 ppm error (=~100 kHz) is acceptable.
 
 ## Measuring relative XO error between a TX-RX pair
-You'll need to use the [user defines section](https://www.expresslrs.org/3.0/software/user-defines/) in the configurator to add a define to enable a special debug mode. In addition to this debug mode flag, you should add any other user defines you need to get your TX/RX to connect. For example, this might look like:
+You'll need to use "Manual mode" in the configurator to enable a special debug mode. In addition to this debug mode flag, you should add any other user defines you need to get your TX/RX to connect (check [user defines section](https://www.expresslrs.org/3.0/software/user-defines/)).
 
-```# For TX ONLY!
--DMY_BINDING_PHRASE="Squawk1200"
+For example, this might look like (which is safe to just copy-paste in general):
+
+![configurator manual_mode with freq_correction](https://user-images.githubusercontent.com/12195507/186746505-208589a7-9aae-479f-99c8-014d0514cdf7.png)
+
+```
+-DMY_BINDING_PHRASE="frequency_test"
 -DRegulatory_Domain_ISM_2400
--DENABLE_TELEMETRY
--DTLM_REPORT_INTERVAL_MS=320LU
--DFEATURE_OPENTX_SYNC
 -DLOCK_ON_FIRST_CONNECTION
 -DUART_INVERTED
--DDEBUG_FREQ_CORRECTION
-
-# For RX ONLY!
--DMY_BINDING_PHRASE="Squawk1200"
--DRegulatory_Domain_ISM_2400
--DUSE_DIVERSITY
--DENABLE_TELEMETRY
--DTLM_REPORT_INTERVAL_MS=320LU
--DLOCK_ON_FIRST_CONNECTION
+-DAUTO_WIFI_ON_INTERVAL=60
 -DDEBUG_FREQ_CORRECTION
 ```
 
-### Procedure
 
- - Using the configurator and user defines, include the `-DDEBUG_FREQ_CORRECTION` define for both TX and RX builds of any version of ELRS past v3.0.0 (Ie, V3.0.0 RC2)
+### Procedure
+ - Using the configurator and user defines, include the `-DDEBUG_FREQ_CORRECTION` define for **both TX and RX** builds of any version of ELRS past v3.0.0 (Ie, V3.0.0 RC2)
  - After loading the new firmware on both TX and RX, go to the telemetry screen in your model settings on the TX side. Note the "RSNR" value. This is the relative difference between your TX and RX clocks.
  - *The closer this value is to 0, the better!*. Negative means the RX clock is slower than TX, positive means that it is faster.
  - +/- 20 ticks is nearly perfect. +/-60 ticks will still likely be completely fine, though not ideal. +/-70 ticks and further is marginal and not fit for flight. 
