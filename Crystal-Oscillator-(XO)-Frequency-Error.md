@@ -65,6 +65,8 @@ Just to note, we've had some mismatching cases as follows:
 
 ![jumper_aion_caps](https://user-images.githubusercontent.com/12195507/157823663-4f2f8982-0b6d-4626-b4c6-15ba4c24ffed.png)
 
+![flywoo_caps](https://cdn.discordapp.com/attachments/798006228450017290/1008232318135193611/SimoneFrascarelli.jpg)
+
 How-to video:
 https://youtu.be/gLLw2dC4Vt8
 
