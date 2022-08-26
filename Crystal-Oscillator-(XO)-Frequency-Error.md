@@ -7,6 +7,10 @@ Real-world TX and RX modules deviate from the reference frequency, depending on 
 
 This issue may affect both 2.4g and 900M units. To compensate for this, 900Mhz modules do online frequency correction, which tunes the RX frequency automatically to the TX unit once connected. Even with this case, if the TX/RX frequency error is too large to make any connection,  the frequency correction won't help. 2.4g modules are more vulnerable to frequency error because they can't do frequency correction due to some technical issues, which has risks of a connection drop due to frequency drift from the change of unit temperature.
 
+## Recommendation to ELRS hardware manufacturers
+ - For SX1280/1281, **use 52 MHz XO rated 10 ppm tolerance, 10 pF load capacitance.**
+ - Do not add unnecessary extra load capacitors. If you added the extra caps for the frequency fine-tune, please **verify the frequency accuracy with your final product** (for every new batch). The detailed procedure is described in this document.
+
 # Frequency error measurement
 So far, we have established two ways of measuring the XO frequency error: absolute and relative.
 
@@ -70,6 +74,3 @@ Just to note, we've had some mismatching cases as follows:
 How-to video:
 https://youtu.be/gLLw2dC4Vt8
 
-## Recommendation to ELRS hardware manufacturers
- - For SX1280/1281, use 52 MHz XO rated 10 ppm tolerance, 10 pF load capacitance.
- - Do not add unnecessary extra load capacitors.
