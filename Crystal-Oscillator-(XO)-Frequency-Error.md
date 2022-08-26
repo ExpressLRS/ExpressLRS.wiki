@@ -42,6 +42,13 @@ For example, this might look like (which is safe to just copy-paste in general):
  - *The closer this value is to 0, the better!*. Negative means the RX clock is slower than TX, positive means that it is faster.
  - +/- 20 ticks is nearly perfect. +/-60 ticks will still likely be completely fine, though not ideal. +/-70 ticks and further is marginal and not fit for flight. 
 
+### OK, What are the measured ticks actually mean?
+The tick value that appeared in the RSNR field is a scaled value of the frequency offset, and here is the conversion formula:
+
+> $Freq_{kHz} = Tick \times 1.575$
+
+For example, if you got the tick value of 30, the frequency offset between your TX and RX is $30 \times 1.575 = +47.25_{kHz}$, and this means your receiver is generating 47.25 kHz higher frequency than your TX.
+
 ### Measuring absolute error with this method
 When one unit in the measured pair uses TCXO with good error tolerance (desirably <1 ppm) as the SX1280 clock source, the measured ticks will represent the absolute error of the counterpart unit.
 
