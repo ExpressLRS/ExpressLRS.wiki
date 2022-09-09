@@ -160,6 +160,8 @@ EA EE = extended packet dest/src
 Write parameter is used to set a value or execute a command. Payload is `[field index] [value]` where value's length is dependent on the
 field type. The field indexes are not fixed, you can not simply set field 11 and expect it to be BIND.
 For command-type fields, the value indicates what step the command is on.
+
+Note that ExpressLRS's implementation of the CRSF Config protocol assumes the client will reload all same-level settable parameters (not folders, items in sub folders, or commands) to account for any changes to other items caused by a Write Parameter.
 ```
 HOST: EE 06 2D EE EF 11 01 A5                         î.-îï..¥
 EE = dest
