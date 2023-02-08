@@ -96,7 +96,7 @@ EA EE = extended packet dest/src
 53 49 59 49 20 46 4D 33 30 00 = display name, null terminated string
 45 4C 52 53 = serial number, always "ELRS" for ExpressLRS
 00 00 00 00 = hardware version
-00 00 00 00 = software version
+00 00 00 00 = software version, all 00 for ELRSv2, 00 MAJ MIN REV for ELRSv3
 13 = number of config parameters = 19
 00 = parameter protocol version
 CA = CRC
