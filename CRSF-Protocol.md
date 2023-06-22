@@ -78,8 +78,8 @@ EE = dest
 04 = len
 28 = type
 00 EA = extended packet
-        00 = CRSF_ADDRESS_BROADCAST
-        EA = CRSF_ADDRESS_RADIO_TRANSMITTER
+        00 = CRSF_ADDRESS_BROADCAST (extended destination)
+        EA = CRSF_ADDRESS_RADIO_TRANSMITTER (extended source)
 54 = CRC
 ```
 
