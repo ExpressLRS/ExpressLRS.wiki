@@ -61,14 +61,6 @@ typedef struct crsf_channels_s
 
 The values are CRSF channel values (0-1984). CRSF 172 represents 988us, CRSF 992 represents 1500us, and CRSF 1811 represents 2012us. Example: All channels set to 1500us (992) `ee 18 16 e0 3 1f f8 c0 7 3e f0 81 f 7c e0 3 1f f8 c0 7 3e f0 81 f 7c ad`
 
-## Command
-Commands are sent using extended CRSF_FRAMETYPE_COMMAND (0x32) type packets. The variable-length payload of these packets includes a single byte command type/realm, a single byte (?) command ID, and any data needed for the command.
-
-### Set ReceiverID / ModelID
-The ReceiverID is stored on the handset and passed to the transmitter module when a connection to it is established, which MUST BE prior to the module establishing a connection to the receiver. This is done using an extended CRSF_FRAMETYPE_COMMAND (0x32) type packet with command type CRSF (0x10) and command COMMAND_MODEL_SELECT_ID (0x05).
-
-Example: Set ReceiverID to 20 (0x14) `c8 08 32 ee ea 10 05 14 crc`.
-
 ## LinkStatistics
 Packet sent to both the flight controller and handset with information about the RF link: RSSI, LQ, etc.
 ```
@@ -84,6 +76,14 @@ Packet sent to both the flight controller and handset with information about the
  * int8_t Downlink SNR ( dB )
  * Uplink is the connection from the ground to the UAV and downlink the opposite direction.
 ```
+
+## Command
+Commands are sent using extended CRSF_FRAMETYPE_COMMAND (0x32) type packets. The variable-length payload of these packets includes a single byte command type/realm, a single byte (?) command ID, and any data needed for the command.
+
+### Set ReceiverID / ModelID
+The ReceiverID is stored on the handset and passed to the transmitter module when a connection to it is established, which MUST BE prior to the module establishing a connection to the receiver. This is done using an extended CRSF_FRAMETYPE_COMMAND (0x32) type packet with command type CRSF (0x10) and command COMMAND_MODEL_SELECT_ID (0x05).
+
+Example: Set ReceiverID to 20 (0x14) `c8 08 32 ee ea 10 05 14 crc`.
 
 ## Config Protocol
 
