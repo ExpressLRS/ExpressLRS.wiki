@@ -1,5 +1,5 @@
 ## Packet Format
-All packets are in the CRSF format `[dest] [len] [type] [payload] [crc8]` with a maximum total size of 64 bytes.
+All packets are in the CRSF format `[dest] [len] [type] [payload] [crc8]` with a maximum total size of 64 bytes. Standard receiver baud is reported to be 416666 baud, Betaflight/iNav/ExpressLRS use 420000 baud (CRSF v2). ExpressLRS transmitter modules support 115200, 400000, 921600, 1.87M, 2.25M, 3.75M, 5.25M baud (automatic switching).
 
 ### DEST
 Destination address or "sync" byte
